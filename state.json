@@ -2,11 +2,11 @@
  "problems": {
   "patches-behind:reddit-experimental": {
    "first_seen": "2026-11-29T07:29:21Z",
-   "text": "reddit-experimental: MorpheApp/morphe-patches is at 2.5.0-dev.4, we offer 2.5.0-dev.3"
+   "text": "reddit-experimental: MorpheApp/morphe-patches is at 2.5.0-dev.5, we offer 2.5.0-dev.3"
   },
   "patches-behind:youtube-experimental": {
    "first_seen": "2026-11-29T07:29:21Z",
-   "text": "youtube-experimental: MorpheApp/morphe-patches is at 2.5.0-dev.4, we offer 2.5.0-dev.3"
+   "text": "youtube-experimental: MorpheApp/morphe-patches is at 2.5.0-dev.5, we offer 2.5.0-dev.3"
   }
  },
  "offers": {
