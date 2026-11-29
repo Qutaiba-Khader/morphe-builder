@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T07:52:07Z",
+  "generated": "2026-11-29T12:57:43Z",
   "repo": "Qutaiba-Khader/morphe-builder",
   "site": "https://qutaiba-khader.github.io/morphe-builder/",
   "releases": "https://github.com/Qutaiba-Khader/morphe-builder/releases",
@@ -35,7 +35,7 @@
       "brand": "morphe-dev",
       "signer": "7687718c8b2e96088ba64cfa833db63c9bb76ecf5c7dda62e65e05e37fb77603",
       "latest_version": "2026.48.0",
-      "updated": "2026-11-28T12:41:25Z",
+      "updated": "2026-11-29T12:56:30Z",
       "versions": 9,
       "api": "api/apps/reddit-experimental.json"
     },
@@ -57,7 +57,7 @@
       "brand": "ambient",
       "signer": "7687718c8b2e96088ba64cfa833db63c9bb76ecf5c7dda62e65e05e37fb77603",
       "latest_version": "1.13.1",
-      "updated": "2026-11-28T12:40:40Z",
+      "updated": "2026-11-29T12:55:17Z",
       "versions": 3,
       "api": "api/apps/stremio-tv-ambient.json"
     },
@@ -112,7 +112,7 @@
       "brand": "morphe-dev",
       "signer": "7687718c8b2e96088ba64cfa833db63c9bb76ecf5c7dda62e65e05e37fb77603",
       "latest_version": "21.47.483",
-      "updated": "2026-11-28T12:41:25Z",
+      "updated": "2026-11-29T12:56:30Z",
       "versions": 11,
       "api": "api/apps/youtube-experimental.json"
     }
