@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-30T14:53:27Z",
-  "data_generated": "2026-11-29T12:55:25Z",
+  "generated": "2026-11-30T14:54:26Z",
+  "data_generated": "2026-11-30T14:52:38Z",
   "source": {
     "repo": "nvbangg/awesome-morphe",
     "url": "https://github.com/nvbangg/awesome-morphe",
@@ -8,7 +8,7 @@
     "license": "MIT",
     "site": "https://awesome-morphe.vercel.app"
   },
-  "patch_sources": 782,
+  "patch_sources": 797,
   "apps": [
     {
       "package": "__universal__",
@@ -16,7 +16,7 @@
       "name": "Any app",
       "icon": "",
       "category": "",
-      "sources": 105,
+      "sources": 107,
       "top": [
         "MorpheApp",
         "De-Vanced",
@@ -422,6 +422,19 @@
       "built_here": []
     },
     {
+      "package": "com.adguard.android.contentblocker",
+      "file": "api/community/apps/com.adguard.android.contentblocker.json",
+      "name": "AdGuard Mini",
+      "icon": "https://play-lh.googleusercontent.com/BqeuDaXTONU8gL7vultKxaulGk51ifCHubeC7KwjFghSCD3kx3DwtfWPqwIVeZ6YX3AsyOmRghnjAQRU_vsFrw=s128-rw",
+      "category": "Tools",
+      "sources": 2,
+      "top": [
+        "GinArena",
+        "Brokenn"
+      ],
+      "built_here": []
+    },
+    {
       "package": "io.stark.admob",
       "file": "api/community/apps/io.stark.admob.json",
       "name": "AdMobile - AdMob Metrics",
@@ -771,7 +784,7 @@
       "name": "AliExpress",
       "icon": "https://play-lh.googleusercontent.com/-26EaFSeFE-GPfgjA98H_ukuK2AEN0ZlMNB9lECGJDxUSG7G20emcnXaHrM5fL2d7mCi3O825iShQvn2J0ZY=s128-rw",
       "category": "Shopping",
-      "sources": 4,
+      "sources": 3,
       "top": [
         "hxreborn",
         "AliExpress",
@@ -1248,6 +1261,30 @@
       "built_here": []
     },
     {
+      "package": "com.dark.animetailv2",
+      "file": "api/community/apps/com.dark.animetailv2.json",
+      "name": "Animetail",
+      "icon": "https://raw.githubusercontent.com/Animetailapp/Animetail/HEAD/.github/assets/icon.png",
+      "category": "",
+      "sources": 1,
+      "top": [
+        "valonsodev"
+      ],
+      "built_here": []
+    },
+    {
+      "package": "com.dark.animetailv2.debug",
+      "file": "api/community/apps/com.dark.animetailv2.debug.json",
+      "name": "Animetail (Debug)",
+      "icon": "https://raw.githubusercontent.com/Animetailapp/Animetail/HEAD/app/src/debug/res/mipmap-xxxhdpi/ic_launcher.png",
+      "category": "",
+      "sources": 1,
+      "top": [
+        "valonsodev"
+      ],
+      "built_here": []
+    },
+    {
       "package": "com.swiftsoft.anixartd",
       "file": "api/community/apps/com.swiftsoft.anixartd.json",
       "name": "Anixart",
@@ -1257,6 +1294,30 @@
       "top": [
         "Anixart",
         "Anixart"
+      ],
+      "built_here": []
+    },
+    {
+      "package": "xyz.jmir.tachiyomi.mi",
+      "file": "api/community/apps/xyz.jmir.tachiyomi.mi.json",
+      "name": "Aniyomi",
+      "icon": "https://raw.githubusercontent.com/aniyomiorg/aniyomi/HEAD/.github/assets/logo.png",
+      "category": "",
+      "sources": 1,
+      "top": [
+        "valonsodev"
+      ],
+      "built_here": []
+    },
+    {
+      "package": "xyz.jmir.tachiyomi.mi.debug",
+      "file": "api/community/apps/xyz.jmir.tachiyomi.mi.debug.json",
+      "name": "Aniyomi (Debug)",
+      "icon": "https://raw.githubusercontent.com/aniyomiorg/aniyomi/HEAD/.github/assets/logo.png",
+      "category": "",
+      "sources": 1,
+      "top": [
+        "valonsodev"
       ],
       "built_here": []
     },
@@ -1441,60 +1502,12 @@
       "built_here": []
     },
     {
-      "package": "app.komikku.beta",
-      "file": "api/community/apps/app.komikku.beta.json",
-      "name": "app.komikku.beta",
-      "icon": "",
-      "category": "",
-      "sources": 1,
-      "top": [
-        "valonsodev"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "app.mihon.debug",
-      "file": "api/community/apps/app.mihon.debug.json",
-      "name": "app.mihon.debug",
-      "icon": "",
-      "category": "",
-      "sources": 1,
-      "top": [
-        "valonsodev"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "app.tachiyomi.at",
-      "file": "api/community/apps/app.tachiyomi.at.json",
-      "name": "app.tachiyomi.at",
-      "icon": "",
-      "category": "",
-      "sources": 1,
-      "top": [
-        "valonsodev"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "app.tachiyomi.at.debug",
-      "file": "api/community/apps/app.tachiyomi.at.debug.json",
-      "name": "app.tachiyomi.at.debug",
-      "icon": "",
-      "category": "",
-      "sources": 1,
-      "top": [
-        "valonsodev"
-      ],
-      "built_here": []
-    },
-    {
       "package": "com.apple.android.music",
       "file": "api/community/apps/com.apple.android.music.json",
       "name": "Apple Music",
       "icon": "https://play-lh.googleusercontent.com/KvngbEdIpmKyn-6C1pKfZBBs_3mwS1lUfvZf6LxOg2p4ZLqAdKy9WTGSUIUR5DT4LdMkdwvqzng2rxNpLa5c=s128-rw",
       "category": "Music & Audio",
-      "sources": 9,
+      "sources": 10,
       "top": [
         "Dutch App",
         "Nich87",
@@ -2884,9 +2897,8 @@
       "name": "BlockerX",
       "icon": "https://play-lh.googleusercontent.com/fhYWvaAnqcIfUCpV7So0ztdHdzYzd-TZchm-835Mg9Dj6JnezPcJOg4xeX0jSwrcPbi1skDk_czPrNT9XiIZxw=s128-rw",
       "category": "Productivity",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Xtra Android",
         "Fluffy"
       ],
       "built_here": []
@@ -3343,6 +3355,18 @@
       "sources": 1,
       "top": [
         "Brother Fast Preview"
+      ],
+      "built_here": []
+    },
+    {
+      "package": "com.internet.tvbrowser",
+      "file": "api/community/apps/com.internet.tvbrowser.json",
+      "name": "Browser (Android TV)",
+      "icon": "https://play-lh.googleusercontent.com/nOtiyjVc4iZH-vVunOsxnqaavudpjE8zQL69BIn5Hn4eAdUhsYpIfGk-K4pbgX1q_D3llTs7H7XrZsDvgxLUbg=s128-rw",
+      "category": "Tools",
+      "sources": 1,
+      "top": [
+        "BadFella"
       ],
       "built_here": []
     },
@@ -4201,9 +4225,10 @@
       "name": "Chollometro",
       "icon": "https://play-lh.googleusercontent.com/UKYKezS7qET8m6LYmltjSObSroK7RMIZb2ofm99EKsG9qONlm_I2YrVWVbCt86I7jAnUhLV7TAhPiCCNcYArFg=s128-rw",
       "category": "Shopping",
-      "sources": 2,
+      "sources": 3,
       "top": [
         "hxreborn",
+        "Pepper",
         "HagiaHaya"
       ],
       "built_here": []
@@ -4646,30 +4671,6 @@
       "sources": 1,
       "top": [
         "Lovaion"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "com.dark.animetailv2",
-      "file": "api/community/apps/com.dark.animetailv2.json",
-      "name": "com.dark.animetailv2",
-      "icon": "",
-      "category": "",
-      "sources": 1,
-      "top": [
-        "valonsodev"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "com.dark.animetailv2.debug",
-      "file": "api/community/apps/com.dark.animetailv2.debug.json",
-      "name": "com.dark.animetailv2.debug",
-      "icon": "",
-      "category": "",
-      "sources": 1,
-      "top": [
-        "valonsodev"
       ],
       "built_here": []
     },
@@ -5483,7 +5484,7 @@
       "package": "com.feelingtouch.crossx",
       "file": "api/community/apps/com.feelingtouch.crossx.json",
       "name": "Dead Crossing",
-      "icon": "",
+      "icon": "https://imobi1.taimienphi.vn/cf/Android-icon/dead-crossing-for-android.jpg",
       "category": "",
       "sources": 1,
       "top": [
@@ -5521,8 +5522,10 @@
       "name": "Dealabs",
       "icon": "https://play-lh.googleusercontent.com/I1wFwxO6HLLkOqyylB31eyODkhn7b9TBjjLLEOU5ETq8qT4IHWv-RjC3e03No7m2Bp-zB-Bn-_19cKWkU6XROA=s128-rw",
       "category": "Shopping",
-      "sources": 1,
+      "sources": 3,
       "top": [
+        "hxreborn",
+        "Pepper",
         "HagiaHaya"
       ],
       "built_here": []
@@ -5815,9 +5818,9 @@
       "category": "Communication",
       "sources": 6,
       "top": [
-        "Seobjects Random",
         "Bettercord",
-        "JaPatch"
+        "JaPatch",
+        "Seobjects Random"
       ],
       "built_here": []
     },
@@ -6007,6 +6010,18 @@
       "built_here": []
     },
     {
+      "package": "com.dopaminetv",
+      "file": "api/community/apps/com.dopaminetv.json",
+      "name": "DopamineTV",
+      "icon": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/smartphone.svg",
+      "category": "",
+      "sources": 1,
+      "top": [
+        "Fakh"
+      ],
+      "built_here": []
+    },
+    {
       "package": "com.douban.frodo",
       "file": "api/community/apps/com.douban.frodo.json",
       "name": "Douban - 豆瓣",
@@ -6107,7 +6122,7 @@
     {
       "package": "com.meetrixonline.drawnames",
       "file": "api/community/apps/com.meetrixonline.drawnames.json",
-      "name": "drawnames | Secret Santa app",
+      "name": "DrawNames",
       "icon": "https://play-lh.googleusercontent.com/numoL6R1NG_ViNWtB5UPboiu1aI3GpulZ2clazoZMY8R1Nw1Vtwu63b3d9xS2BD8Dm_5owzTjxGob9kiuGNF=s128-rw",
       "category": "Tools",
       "sources": 1,
@@ -6463,7 +6478,7 @@
       "package": "com.eclipse.android",
       "file": "api/community/apps/com.eclipse.android.json",
       "name": "Eclipse Music",
-      "icon": "",
+      "icon": "https://eclipsemusic.app/img/icon.png",
       "category": "",
       "sources": 1,
       "top": [
@@ -6681,162 +6696,6 @@
       "built_here": []
     },
     {
-      "package": "eu.kanade.tachiyomi",
-      "file": "api/community/apps/eu.kanade.tachiyomi.json",
-      "name": "eu.kanade.tachiyomi",
-      "icon": "",
-      "category": "",
-      "sources": 1,
-      "top": [
-        "valonsodev"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "eu.kanade.tachiyomi.az",
-      "file": "api/community/apps/eu.kanade.tachiyomi.az.json",
-      "name": "eu.kanade.tachiyomi.az",
-      "icon": "",
-      "category": "",
-      "sources": 1,
-      "top": [
-        "valonsodev"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "eu.kanade.tachiyomi.az.debug",
-      "file": "api/community/apps/eu.kanade.tachiyomi.az.debug.json",
-      "name": "eu.kanade.tachiyomi.az.debug",
-      "icon": "",
-      "category": "",
-      "sources": 1,
-      "top": [
-        "valonsodev"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "eu.kanade.tachiyomi.debug",
-      "file": "api/community/apps/eu.kanade.tachiyomi.debug.json",
-      "name": "eu.kanade.tachiyomi.debug",
-      "icon": "",
-      "category": "",
-      "sources": 1,
-      "top": [
-        "valonsodev"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "eu.kanade.tachiyomi.j2k",
-      "file": "api/community/apps/eu.kanade.tachiyomi.j2k.json",
-      "name": "eu.kanade.tachiyomi.j2k",
-      "icon": "",
-      "category": "",
-      "sources": 1,
-      "top": [
-        "valonsodev"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "eu.kanade.tachiyomi.j2k.debug",
-      "file": "api/community/apps/eu.kanade.tachiyomi.j2k.debug.json",
-      "name": "eu.kanade.tachiyomi.j2k.debug",
-      "icon": "",
-      "category": "",
-      "sources": 1,
-      "top": [
-        "valonsodev"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "eu.kanade.tachiyomi.nightlyYokai",
-      "file": "api/community/apps/eu.kanade.tachiyomi.nightlyYokai.json",
-      "name": "eu.kanade.tachiyomi.nightlyYokai",
-      "icon": "",
-      "category": "",
-      "sources": 1,
-      "top": [
-        "valonsodev"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "eu.kanade.tachiyomi.s97",
-      "file": "api/community/apps/eu.kanade.tachiyomi.s97.json",
-      "name": "eu.kanade.tachiyomi.s97",
-      "icon": "",
-      "category": "",
-      "sources": 1,
-      "top": [
-        "valonsodev"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "eu.kanade.tachiyomi.s97.debug",
-      "file": "api/community/apps/eu.kanade.tachiyomi.s97.debug.json",
-      "name": "eu.kanade.tachiyomi.s97.debug",
-      "icon": "",
-      "category": "",
-      "sources": 1,
-      "top": [
-        "valonsodev"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "eu.kanade.tachiyomi.sy",
-      "file": "api/community/apps/eu.kanade.tachiyomi.sy.json",
-      "name": "eu.kanade.tachiyomi.sy",
-      "icon": "",
-      "category": "",
-      "sources": 1,
-      "top": [
-        "valonsodev"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "eu.kanade.tachiyomi.sy.debug",
-      "file": "api/community/apps/eu.kanade.tachiyomi.sy.debug.json",
-      "name": "eu.kanade.tachiyomi.sy.debug",
-      "icon": "",
-      "category": "",
-      "sources": 1,
-      "top": [
-        "valonsodev"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "eu.kanade.tachiyomi.yokai",
-      "file": "api/community/apps/eu.kanade.tachiyomi.yokai.json",
-      "name": "eu.kanade.tachiyomi.yokai",
-      "icon": "",
-      "category": "",
-      "sources": 1,
-      "top": [
-        "valonsodev"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "eu.kanade.tachiyomi.yokai.debug",
-      "file": "api/community/apps/eu.kanade.tachiyomi.yokai.debug.json",
-      "name": "eu.kanade.tachiyomi.yokai.debug",
-      "icon": "",
-      "category": "",
-      "sources": 1,
-      "top": [
-        "valonsodev"
-      ],
-      "built_here": []
-    },
-    {
       "package": "com.eurosport",
       "file": "api/community/apps/com.eurosport.json",
       "name": "Eurosport",
@@ -6888,7 +6747,7 @@
       "package": "is.shortcut",
       "file": "api/community/apps/is.shortcut.json",
       "name": "Evie Launcher",
-      "icon": "",
+      "icon": "https://image.winudf.com/v2/image1/aXMuc2hvcnRjdXRfaWNvbl8xNTU0NzUzNjIyXzAwOQ/icon.png?w=128&fakeurl=1",
       "category": "",
       "sources": 1,
       "top": [
@@ -7908,7 +7767,7 @@
     {
       "package": "com.drama.free",
       "file": "api/community/apps/com.drama.free.json",
-      "name": "FreeDrama: Short Drama & Reels",
+      "name": "FreeDrama",
       "icon": "https://play-lh.googleusercontent.com/naDFm8LzFy2OVyMrUf5vZDWlSSANqLWpjkf6oD_9Itm4UOh0NJXfKg5ruiheKxFb42nlo4Q9RSVrMZDiCfG8mw=s128-rw",
       "category": "Entertainment",
       "sources": 1,
@@ -7950,6 +7809,18 @@
       "sources": 1,
       "top": [
         "Zona"
+      ],
+      "built_here": []
+    },
+    {
+      "package": "com.eryodsoft.android.cards.tarot.lite",
+      "file": "api/community/apps/com.eryodsoft.android.cards.tarot.lite.json",
+      "name": "French Tarot",
+      "icon": "https://play-lh.googleusercontent.com/o0UfXY8Ky-7VfvE8mLYOWl4KmjxdeIt4C9oad43et4CA9OXcf9uUxGGVAY7xnr_xFS2c1LEe7sIaLm8raiT0OA=s128-rw",
+      "category": "Card",
+      "sources": 1,
+      "top": [
+        "smtgpm"
       ],
       "built_here": []
     },
@@ -8126,7 +7997,7 @@
       "package": "com.tribalfs.gmh",
       "file": "api/community/apps/com.tribalfs.gmh.json",
       "name": "Galaxy MaxHz",
-      "icon": "",
+      "icon": "https://raw.githubusercontent.com/tribalfs/GalaxyMaxHzPub/HEAD/res/icon.png",
       "category": "",
       "sources": 1,
       "top": [
@@ -8200,7 +8071,7 @@
       "name": "Gboard",
       "icon": "https://play-lh.googleusercontent.com/J4vZ82VsZjnsRsI6ckQFXlO36_52QJerqG5-HfLgHffS34I4EfoAFfNdbf6s4wBAsUEf8DOJVEDEHh5tzWbrnA=s128-rw",
       "category": "Tools",
-      "sources": 33,
+      "sources": 32,
       "top": [
         "PixelBoard",
         "Gboard",
@@ -8575,9 +8446,10 @@
       "name": "Google Messages",
       "icon": "https://play-lh.googleusercontent.com/Ndfiaudmk4fiveYNm5Gsnso8gFcvLeskQUdwgh9yNnOghIH0LN-Hth_yAMsY2TxN1u9jleiOX6Y81Wh5Vy5M=s128-rw",
       "category": "Communication",
-      "sources": 1,
+      "sources": 2,
       "top": [
-        "UserXYZ"
+        "UserXYZ",
+        "Messages"
       ],
       "built_here": []
     },
@@ -8700,7 +8572,7 @@
     {
       "package": "com.gowish.app",
       "file": "api/community/apps/com.gowish.app.json",
-      "name": "GoWish - Your Digital Wishlist",
+      "name": "GoWish",
       "icon": "https://play-lh.googleusercontent.com/svf9YSJNLEa7vHsPmA26miTYJNGJdJzwZasTKYVkIM1zqa9ME6PANpUAbFy6AOSF9JHcwDDTgK-87UtaMUvdmjg=s128-rw",
       "category": "Shopping",
       "sources": 1,
@@ -9673,7 +9545,7 @@
       "package": "in.startv.hotstartvonly",
       "file": "api/community/apps/in.startv.hotstartvonly.json",
       "name": "Hotstar TV",
-      "icon": "",
+      "icon": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/smartphone.svg",
       "category": "",
       "sources": 1,
       "top": [
@@ -9684,11 +9556,13 @@
     {
       "package": "com.tippingcanoe.hukd",
       "file": "api/community/apps/com.tippingcanoe.hukd.json",
-      "name": "Hotukdeals",
+      "name": "HotUKDeals",
       "icon": "https://play-lh.googleusercontent.com/PTX2yKRZswr3eaF6FhzjdQybZxeFv-i8hvGH0SdDCBAjaYkZRraKmld8JTriVB-GJc0IxLxAwhFV9N24DusAqg=s128-rw",
       "category": "Shopping",
-      "sources": 1,
+      "sources": 3,
       "top": [
+        "hxreborn",
+        "Pepper",
         "HagiaHaya"
       ],
       "built_here": []
@@ -10162,11 +10036,10 @@
       "name": "Infinity (Patreon)",
       "icon": "https://play-lh.googleusercontent.com/QaoqWz6FflDZQOgV6e1iLuJIjhdpE7j0IL-iJQY7FNqnR3P5qoBDgiZRVCaPTJL5vhklL2dDzWFduszqkZj_=s128-rw",
       "category": "",
-      "sources": 3,
+      "sources": 2,
       "top": [
         "Patcheddit",
-        "Reddit Client",
-        "Mben"
+        "Reddit Client"
       ],
       "built_here": []
     },
@@ -10176,7 +10049,7 @@
       "name": "Infinity for Reddit+",
       "icon": "https://play-lh.googleusercontent.com/QaoqWz6FflDZQOgV6e1iLuJIjhdpE7j0IL-iJQY7FNqnR3P5qoBDgiZRVCaPTJL5vhklL2dDzWFduszqkZj_=s128-rw",
       "category": "Social",
-      "sources": 5,
+      "sources": 4,
       "top": [
         "Patcheddit",
         "Penguin",
@@ -11355,6 +11228,18 @@
       "built_here": []
     },
     {
+      "package": "app.komikku.beta",
+      "file": "api/community/apps/app.komikku.beta.json",
+      "name": "Komikku (Beta)",
+      "icon": "https://raw.githubusercontent.com/komikku-app/komikku/HEAD/.github/readme-images/app-icon.png",
+      "category": "",
+      "sources": 1,
+      "top": [
+        "valonsodev"
+      ],
+      "built_here": []
+    },
+    {
       "package": "de.komoot.android",
       "file": "api/community/apps/de.komoot.android.json",
       "name": "komoot",
@@ -11428,6 +11313,30 @@
       "built_here": []
     },
     {
+      "package": "xyz.luft.tachiyomi.mi",
+      "file": "api/community/apps/xyz.luft.tachiyomi.mi.json",
+      "name": "Kuukiyomi",
+      "icon": "https://raw.githubusercontent.com/hastie101/kuukiyomi/HEAD/.github/readme-images/app-icon.png",
+      "category": "",
+      "sources": 1,
+      "top": [
+        "valonsodev"
+      ],
+      "built_here": []
+    },
+    {
+      "package": "xyz.luft.tachiyomi.mi.debug",
+      "file": "api/community/apps/xyz.luft.tachiyomi.mi.debug.json",
+      "name": "Kuukiyomi (Debug)",
+      "icon": "https://raw.githubusercontent.com/hastie101/kuukiyomi/HEAD/.github/readme-images/app-icon.png",
+      "category": "",
+      "sources": 1,
+      "top": [
+        "valonsodev"
+      ],
+      "built_here": []
+    },
+    {
       "package": "de.mm20.launcher2.release",
       "file": "api/community/apps/de.mm20.launcher2.release.json",
       "name": "Kvaesitso",
@@ -11485,6 +11394,18 @@
       "sources": 1,
       "top": [
         "Doom"
+      ],
+      "built_here": []
+    },
+    {
+      "package": "com.xiaomo.lastextract",
+      "file": "api/community/apps/com.xiaomo.lastextract.json",
+      "name": "Last Extract",
+      "icon": "https://play-lh.googleusercontent.com/qYX3Jjk_fq7nG9-BkaWN5e_CyzjVYezYbh4hQqkGbagYPG1w5lrcx_X0nnNdA46LK6p3qYpDqISdF3o0SqRL1CM=s128-rw",
+      "category": "Adventure",
+      "sources": 1,
+      "top": [
+        "REP-Julian"
       ],
       "built_here": []
     },
@@ -11590,7 +11511,7 @@
       "package": "org.levimc.launcher",
       "file": "api/community/apps/org.levimc.launcher.json",
       "name": "LeviLauncher",
-      "icon": "",
+      "icon": "https://raw.githubusercontent.com/LiteLDev/LeviLauncher-Android/HEAD/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "category": "",
       "sources": 1,
       "top": [
@@ -11676,7 +11597,7 @@
       "package": "com.life360.android.safetymapd",
       "file": "api/community/apps/com.life360.android.safetymapd.json",
       "name": "Life360",
-      "icon": "https://play-lh.googleusercontent.com/fDxeesjLxlPrTFyc1-_Cv7ZuGYZ-_U1zBxzL2qyv939mJR6IWnMBkahm1_GLO2b8wQ2I_nf1W6IbA0KntNPaKA=s128-rw",
+      "icon": "https://play-lh.googleusercontent.com/nQsrQf5cd6IeIhFTvVFjez12UiB1QTYYyX1UiVA448XkK--5jQYBhDuiMHtBOWrVnoldLTlnUN1x3AbCt4vflg=s128-rw",
       "category": "Lifestyle",
       "sources": 1,
       "top": [
@@ -12910,6 +12831,18 @@
       "built_here": []
     },
     {
+      "package": "app.mihon.debug",
+      "file": "api/community/apps/app.mihon.debug.json",
+      "name": "Mihon (Debug)",
+      "icon": "https://raw.githubusercontent.com/mihonapp/mihon/HEAD/fastlane/metadata/android/en-US/images/icon.png",
+      "category": "",
+      "sources": 1,
+      "top": [
+        "valonsodev"
+      ],
+      "built_here": []
+    },
+    {
       "package": "com.wangzan101.mika2",
       "file": "api/community/apps/com.wangzan101.mika2.json",
       "name": "Mika 2",
@@ -13330,7 +13263,7 @@
       "package": "com.miui.miwallpaper.moon",
       "file": "api/community/apps/com.miui.miwallpaper.moon.json",
       "name": "Moon Super Wallpaper",
-      "icon": "",
+      "icon": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/smartphone.svg",
       "category": "",
       "sources": 1,
       "top": [
@@ -13919,13 +13852,14 @@
     {
       "package": "com.tippingcanoe.mydealz",
       "file": "api/community/apps/com.tippingcanoe.mydealz.json",
-      "name": "mydealz",
+      "name": "Mydealz",
       "icon": "https://play-lh.googleusercontent.com/EegvOKg5VxHrh8lVvUNQBqQqluZMEWu5bzROWdGqdHmcziPpg6Z_LC8pn5uI2OkbkqCDK6ZUq7ehRf3y-yzL=s128-rw",
       "category": "Shopping",
-      "sources": 2,
+      "sources": 4,
       "top": [
-        "henr1klmb-patches",
-        "HagiaHaya"
+        "hxreborn",
+        "Pepper",
+        "henr1klmb-patches"
       ],
       "built_here": []
     },
@@ -14044,7 +13978,7 @@
       "package": "app.myspoti.dev",
       "file": "api/community/apps/app.myspoti.dev.json",
       "name": "MySpoti",
-      "icon": "",
+      "icon": "https://raw.githubusercontent.com/kota-zo/myspoti/HEAD/docs/brand/myspoti-logo-512.png",
       "category": "",
       "sources": 1,
       "top": [
@@ -14299,6 +14233,30 @@
       "built_here": []
     },
     {
+      "package": "tachiyomi.mangadex",
+      "file": "api/community/apps/tachiyomi.mangadex.json",
+      "name": "Neko",
+      "icon": "https://raw.githubusercontent.com/nekomangaorg/Neko/HEAD/.github/assets/logo.png",
+      "category": "",
+      "sources": 1,
+      "top": [
+        "valonsodev"
+      ],
+      "built_here": []
+    },
+    {
+      "package": "tachiyomi.mangadex.debug",
+      "file": "api/community/apps/tachiyomi.mangadex.debug.json",
+      "name": "Neko (Debug)",
+      "icon": "https://raw.githubusercontent.com/nekomangaorg/Neko/HEAD/.github/assets/logo.png",
+      "category": "",
+      "sources": 1,
+      "top": [
+        "valonsodev"
+      ],
+      "built_here": []
+    },
+    {
       "package": "com.kcstream.cing",
       "file": "api/community/apps/com.kcstream.cing.json",
       "name": "Nekopoi",
@@ -14368,6 +14326,18 @@
       "sources": 1,
       "top": [
         "Doom"
+      ],
+      "built_here": []
+    },
+    {
+      "package": "com.eakteam.networkmanager.pro",
+      "file": "api/community/apps/com.eakteam.networkmanager.pro.json",
+      "name": "NetMan: Network Tools & Utils",
+      "icon": "https://play-lh.googleusercontent.com/kTXoUZoWwxqetpeSh1mPB4AaSFHEvQo17ITGPrEY_FJTxSguqZfECJnkYXISP8yvQBnaWgnujWerUn8FP4q-Fkk=s128-rw",
+      "category": "Tools",
+      "sources": 1,
+      "top": [
+        "hxreborn"
       ],
       "built_here": []
     },
@@ -14868,7 +14838,7 @@
       "name": "Nova Launcher",
       "icon": "https://play-lh.googleusercontent.com/EihoqDPSzditTLnmP-N0GjXmbvNdnZyW7YZKxRocA_kVIsaXhM9lBlfPrJmhBcSQmiydPXgise1ZTAlOOH7ZsQ=s128-rw",
       "category": "Tools",
-      "sources": 9,
+      "sources": 10,
       "top": [
         "Doom",
         "MightyMich",
@@ -15241,6 +15211,18 @@
       "sources": 1,
       "top": [
         "Dutch App"
+      ],
+      "built_here": []
+    },
+    {
+      "package": "com.on.raft",
+      "file": "api/community/apps/com.on.raft.json",
+      "name": "On Raft",
+      "icon": "https://play-lh.googleusercontent.com/rHZPweQZOuRsORZXQHv8g9Dbjnqus2mntVie5v9U_9Zs1iEPDTFMwDYkc2dvlpM-ILkIJ9vI4_cAKR3_Meu17A=s128-rw",
+      "category": "Adventure",
+      "sources": 1,
+      "top": [
+        "@alaeddinefaouzi"
       ],
       "built_here": []
     },
@@ -15715,6 +15697,18 @@
       "built_here": []
     },
     {
+      "package": "com.piyush.music",
+      "file": "api/community/apps/com.piyush.music.json",
+      "name": "Oto Music",
+      "icon": "https://play-lh.googleusercontent.com/UsOairYqwI86IhXM__RjM1osmM530Ps-T7_d8sYTZLLGPKjtGXvQEBha37seIbcbY2J4owshM1aLsAlmqQV8zQ=s128-rw",
+      "category": "Music & Audio",
+      "sources": 1,
+      "top": [
+        "hxreborn"
+      ],
+      "built_here": []
+    },
+    {
       "package": "com.outdooractive.Outdooractive",
       "file": "api/community/apps/com.outdooractive.Outdooractive.json",
       "name": "Outdooractive",
@@ -16003,8 +15997,10 @@
       "name": "PDF Reader & Editor: Xodo",
       "icon": "https://play-lh.googleusercontent.com/AmBoaxTjw_jERw2p8YUqv52zctH_P5K9Hxb1OXBEIrKFXV_KDi4HYEQ1303G2e_cQwnIDsHR225tySjFYJCxDg=s128-rw",
       "category": "Productivity",
-      "sources": 1,
+      "sources": 3,
       "top": [
+        "Xtra Android",
+        "GinArena",
         "Hoodles"
       ],
       "built_here": []
@@ -16066,33 +16062,10 @@
       "name": "Pepper",
       "icon": "https://play-lh.googleusercontent.com/MDRtKx9SB-aF7RVGCtpnqHqB1u3uBxhE1vSYXpAaCc4F8Bcgd0bPpThXzahh_66R5je78UnwdE90CrO7bkWW=s128-rw",
       "category": "Shopping",
-      "sources": 2,
+      "sources": 3,
       "top": [
         "hxreborn",
-        "HagiaHaya"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "com.tippingcanoe.pepperpl",
-      "file": "api/community/apps/com.tippingcanoe.pepperpl.json",
-      "name": "Pepper",
-      "icon": "https://play-lh.googleusercontent.com/r3dgTK2h9kHXcSQ48k0QHQqxVnJUrJsnwX_LroKJLvlVj19Odisr5LSorTrFZTzOqsyFlF2-YDoAQmBBjAMfYw=s128-rw",
-      "category": "Shopping",
-      "sources": 1,
-      "top": [
-        "HagiaHaya"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "se.pepperdeals",
-      "file": "api/community/apps/se.pepperdeals.json",
-      "name": "Pepper",
-      "icon": "https://play-lh.googleusercontent.com/lfp5eo8SPsyFqBDl7_Wgobu_99KCiRiGhJp4rO6hLLiKkoMSywVhWxkc8AtYeNKxywYTWgQLL4VmHhOZ9Lh8yA=s128-rw",
-      "category": "Shopping",
-      "sources": 1,
-      "top": [
+        "Pepper",
         "HagiaHaya"
       ],
       "built_here": []
@@ -16100,13 +16073,42 @@
     {
       "package": "com.tippingcanoe.peppernl",
       "file": "api/community/apps/com.tippingcanoe.peppernl.json",
-      "name": "Pepper.com",
+      "name": "Pepper NL",
       "icon": "https://play-lh.googleusercontent.com/LI8G2GU_-emYHpcyzo8deETczD9tRPwHPIcdbYJSgLPVP7A_8M0vSnJAgIFlHo4h5jVpgZNJ95CSsg6e9UJofQ=s128-rw",
       "category": "Shopping",
-      "sources": 2,
+      "sources": 4,
       "top": [
-        "HagiaHaya",
-        "daqot-The-real-one"
+        "hxreborn",
+        "Pepper",
+        "HagiaHaya"
+      ],
+      "built_here": []
+    },
+    {
+      "package": "com.tippingcanoe.pepperpl",
+      "file": "api/community/apps/com.tippingcanoe.pepperpl.json",
+      "name": "Pepper PL",
+      "icon": "https://play-lh.googleusercontent.com/r3dgTK2h9kHXcSQ48k0QHQqxVnJUrJsnwX_LroKJLvlVj19Odisr5LSorTrFZTzOqsyFlF2-YDoAQmBBjAMfYw=s128-rw",
+      "category": "Shopping",
+      "sources": 3,
+      "top": [
+        "hxreborn",
+        "Pepper",
+        "HagiaHaya"
+      ],
+      "built_here": []
+    },
+    {
+      "package": "se.pepperdeals",
+      "file": "api/community/apps/se.pepperdeals.json",
+      "name": "Pepper SE",
+      "icon": "https://play-lh.googleusercontent.com/lfp5eo8SPsyFqBDl7_Wgobu_99KCiRiGhJp4rO6hLLiKkoMSywVhWxkc8AtYeNKxywYTWgQLL4VmHhOZ9Lh8yA=s128-rw",
+      "category": "Shopping",
+      "sources": 3,
+      "top": [
+        "hxreborn",
+        "Pepper",
+        "HagiaHaya"
       ],
       "built_here": []
     },
@@ -16569,7 +16571,7 @@
       "package": "com.google.android.apps.nexuslauncher",
       "file": "api/community/apps/com.google.android.apps.nexuslauncher.json",
       "name": "Pixel Launcher",
-      "icon": "",
+      "icon": "https://image.winudf.com/v2/image/Y29tLmdvb2dsZS5hbmRyb2lkLmFwcHMubmV4dXNsYXVuY2hlcl9pY29uXzE1MTQ4NjE4NDVfMDQw/icon.png?w=128&fakeurl=1",
       "category": "",
       "sources": 1,
       "top": [
@@ -17148,8 +17150,10 @@
       "name": "Preisjäger",
       "icon": "https://play-lh.googleusercontent.com/tY1q69sVK14pIvEt9aWtAWDkOabRPq0_zSeOrk6HtMXqMrpTX1TzmGO9Yv68xBY223Rny5YKHG1UKbZIo0sndw=s128-rw",
       "category": "Shopping",
-      "sources": 1,
+      "sources": 3,
       "top": [
+        "hxreborn",
+        "Pepper",
         "HagiaHaya"
       ],
       "built_here": []
@@ -17323,8 +17327,10 @@
       "name": "PromoDescuentos",
       "icon": "https://play-lh.googleusercontent.com/4MwyILQXUZe9Kf7pHnOTVNO8bCz4Mdr0mqk87y0MN3sqbkWnYI734PYM-omI4kTilSWFznQq-MiAyxtZBmzivg=s128-rw",
       "category": "Shopping",
-      "sources": 1,
+      "sources": 3,
       "top": [
+        "hxreborn",
+        "Pepper",
         "HagiaHaya"
       ],
       "built_here": []
@@ -17504,6 +17510,18 @@
       "sources": 1,
       "top": [
         "hxreborn"
+      ],
+      "built_here": []
+    },
+    {
+      "package": "com.gamevil.punchhero.glo",
+      "file": "api/community/apps/com.gamevil.punchhero.glo.json",
+      "name": "Punch Hero",
+      "icon": "",
+      "category": "",
+      "sources": 1,
+      "top": [
+        "REP-Julian"
       ],
       "built_here": []
     },
@@ -18685,9 +18703,10 @@
       "name": "Runna",
       "icon": "https://play-lh.googleusercontent.com/NNuHUeaxbDmyqZRWAao-iE5kgqE-NSr-v_RxJ15vzmdqTQrUuMwFJl_TOGqRB5h_kRHqA63Kc6uZ25rDvMYxXA=s128-rw",
       "category": "Health & Fitness",
-      "sources": 1,
+      "sources": 2,
       "top": [
-        "Beyonder"
+        "Beyonder",
+        "Madusha"
       ],
       "built_here": []
     },
@@ -19951,7 +19970,7 @@
       "package": "fyi.slot.konkr",
       "file": "api/community/apps/fyi.slot.konkr.json",
       "name": "slot.",
-      "icon": "",
+      "icon": "https://raw.githubusercontent.com/Baggio94/slot-for-android/HEAD/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "category": "",
       "sources": 1,
       "top": [
@@ -20578,11 +20597,11 @@
       "name": "Spotify",
       "icon": "https://play-lh.googleusercontent.com/IzQgYCcnCFCD08GR-3bdtcT8xzOvrNkC84avGT5CwTX2VIqmTmKKJcP_Cd4JoBOdmCMlTndlOzV6hrthg2fOWA=s128-rw",
       "category": "Music & Audio",
-      "sources": 17,
+      "sources": 21,
       "top": [
         "Spicetify Android",
         "chirag127",
-        "Oyasumi"
+        "Proteus"
       ],
       "built_here": []
     },
@@ -21322,10 +21341,10 @@
       "built_here": []
     },
     {
-      "package": "tachiyomi.mangadex",
-      "file": "api/community/apps/tachiyomi.mangadex.json",
-      "name": "tachiyomi.mangadex",
-      "icon": "",
+      "package": "eu.kanade.tachiyomi",
+      "file": "api/community/apps/eu.kanade.tachiyomi.json",
+      "name": "Tachiyomi",
+      "icon": "https://img.iconpusher.com/eu.kanade.tachiyomi/f0e4076022c4eb367369b80025faeebe.png",
       "category": "",
       "sources": 1,
       "top": [
@@ -21334,10 +21353,130 @@
       "built_here": []
     },
     {
-      "package": "tachiyomi.mangadex.debug",
-      "file": "api/community/apps/tachiyomi.mangadex.debug.json",
-      "name": "tachiyomi.mangadex.debug",
-      "icon": "",
+      "package": "eu.kanade.tachiyomi.debug",
+      "file": "api/community/apps/eu.kanade.tachiyomi.debug.json",
+      "name": "Tachiyomi (Debug)",
+      "icon": "https://img.iconpusher.com/eu.kanade.tachiyomi/f0e4076022c4eb367369b80025faeebe.png",
+      "category": "",
+      "sources": 1,
+      "top": [
+        "valonsodev"
+      ],
+      "built_here": []
+    },
+    {
+      "package": "app.tachiyomi.at",
+      "file": "api/community/apps/app.tachiyomi.at.json",
+      "name": "TachiyomiAT",
+      "icon": "https://raw.githubusercontent.com/mannu691/TachiyomiAT/HEAD/.github/assets/logo.png",
+      "category": "",
+      "sources": 1,
+      "top": [
+        "valonsodev"
+      ],
+      "built_here": []
+    },
+    {
+      "package": "app.tachiyomi.at.debug",
+      "file": "api/community/apps/app.tachiyomi.at.debug.json",
+      "name": "TachiyomiAT (Debug)",
+      "icon": "https://raw.githubusercontent.com/mannu691/TachiyomiAT/HEAD/.github/assets/logo.png",
+      "category": "",
+      "sources": 1,
+      "top": [
+        "valonsodev"
+      ],
+      "built_here": []
+    },
+    {
+      "package": "eu.kanade.tachiyomi.az",
+      "file": "api/community/apps/eu.kanade.tachiyomi.az.json",
+      "name": "TachiyomiAZ",
+      "icon": "https://raw.githubusercontent.com/az4521/TachiyomiAZ/HEAD/.github/readme-images/app-icon.png",
+      "category": "",
+      "sources": 1,
+      "top": [
+        "valonsodev"
+      ],
+      "built_here": []
+    },
+    {
+      "package": "eu.kanade.tachiyomi.az.debug",
+      "file": "api/community/apps/eu.kanade.tachiyomi.az.debug.json",
+      "name": "TachiyomiAZ (Debug)",
+      "icon": "https://raw.githubusercontent.com/az4521/TachiyomiAZ/HEAD/app/src/debug/res/mipmap-xxxhdpi/ic_launcher.png",
+      "category": "",
+      "sources": 1,
+      "top": [
+        "valonsodev"
+      ],
+      "built_here": []
+    },
+    {
+      "package": "eu.kanade.tachiyomi.j2k",
+      "file": "api/community/apps/eu.kanade.tachiyomi.j2k.json",
+      "name": "TachiyomiJ2K",
+      "icon": "https://raw.githubusercontent.com/Jays2Kings/tachiyomiJ2K/HEAD/.github/readme-images/app-icon.png",
+      "category": "",
+      "sources": 1,
+      "top": [
+        "valonsodev"
+      ],
+      "built_here": []
+    },
+    {
+      "package": "eu.kanade.tachiyomi.j2k.debug",
+      "file": "api/community/apps/eu.kanade.tachiyomi.j2k.debug.json",
+      "name": "TachiyomiJ2K (Debug)",
+      "icon": "https://raw.githubusercontent.com/Jays2Kings/tachiyomiJ2K/HEAD/.github/readme-images/app-icon.png",
+      "category": "",
+      "sources": 1,
+      "top": [
+        "valonsodev"
+      ],
+      "built_here": []
+    },
+    {
+      "package": "eu.kanade.tachiyomi.s97",
+      "file": "api/community/apps/eu.kanade.tachiyomi.s97.json",
+      "name": "TachiyomiS97",
+      "icon": "https://raw.githubusercontent.com/Saud-97/TachiyomiS97/HEAD/.github/readme-images/app-icon.png",
+      "category": "",
+      "sources": 1,
+      "top": [
+        "valonsodev"
+      ],
+      "built_here": []
+    },
+    {
+      "package": "eu.kanade.tachiyomi.s97.debug",
+      "file": "api/community/apps/eu.kanade.tachiyomi.s97.debug.json",
+      "name": "TachiyomiS97 (Debug)",
+      "icon": "https://raw.githubusercontent.com/Saud-97/TachiyomiS97/HEAD/.github/readme-images/app-icon.png",
+      "category": "",
+      "sources": 1,
+      "top": [
+        "valonsodev"
+      ],
+      "built_here": []
+    },
+    {
+      "package": "eu.kanade.tachiyomi.sy",
+      "file": "api/community/apps/eu.kanade.tachiyomi.sy.json",
+      "name": "TachiyomiSY",
+      "icon": "https://raw.githubusercontent.com/jobobby04/TachiyomiSY/HEAD/.github/readme-images/app-icon.png",
+      "category": "",
+      "sources": 1,
+      "top": [
+        "valonsodev"
+      ],
+      "built_here": []
+    },
+    {
+      "package": "eu.kanade.tachiyomi.sy.debug",
+      "file": "api/community/apps/eu.kanade.tachiyomi.sy.debug.json",
+      "name": "TachiyomiSY (Debug)",
+      "icon": "https://raw.githubusercontent.com/jobobby04/TachiyomiSY/HEAD/app/src/debug/res/mipmap-xxxhdpi/ic_launcher.png",
       "category": "",
       "sources": 1,
       "top": [
@@ -21968,7 +22107,7 @@
       "package": "com.ss.android.ugc.trill",
       "file": "api/community/apps/com.ss.android.ugc.trill.json",
       "name": "TikTok (Asia)",
-      "icon": "",
+      "icon": "https://play-lh.googleusercontent.com/U07AzIaLq2iMqMCMtnM5iiSrzy7__SmOkD5qeH1vWy745-0rCv6LbSRuyjlDN-4s8EDW1UkHJPrrpd5jYNNkgA=s128-rw",
       "category": "",
       "sources": 1,
       "top": [
@@ -22055,10 +22194,9 @@
       "name": "TimeTree",
       "icon": "https://play-lh.googleusercontent.com/R1viWXg4ap3tDG2UDL0v09SjhSmBW1qzwdaXTVk5ulGSJP_5Hl6psEeB2bQpUHCJ8T7XodJcTIuE29U4rNBPtg=s128-rw",
       "category": "Productivity",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "TimeTree Ad Remover",
-        "Blelle"
+        "TimeTree Ad Remover"
       ],
       "built_here": []
     },
@@ -22776,7 +22914,7 @@
       "name": "Twitch",
       "icon": "https://play-lh.googleusercontent.com/JHCM4AIyomRp6Lo2-5ugoznlGdsZmNnejVN8DLvtWFHShcz8YRgUE170f1CyOfrleYbtFL2g8tQ3VqlQNAgqoA=s128-rw",
       "category": "Entertainment",
-      "sources": 13,
+      "sources": 14,
       "top": [
         "ajstrick81",
         "Hooman",
@@ -22790,7 +22928,7 @@
       "name": "Twitter",
       "icon": "https://play-lh.googleusercontent.com/IsLsCD4eLC2CYvlkgTI6Z5TROj0BJIBgUF7BZ5eliTzyyTjqG_mbofeG4kw2s7oG_JZMSi5ErLz_qsDi169C8w=s128-rw",
       "category": "News & Magazines",
-      "sources": 21,
+      "sources": 23,
       "top": [
         "Piko",
         "X Shim",
@@ -22814,7 +22952,7 @@
       "package": "ua.kino",
       "file": "api/community/apps/ua.kino.json",
       "name": "UAKino",
-      "icon": "",
+      "icon": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/smartphone.svg",
       "category": "",
       "sources": 1,
       "top": [
@@ -22878,10 +23016,9 @@
       "name": "Ultimate USB",
       "icon": "https://play-lh.googleusercontent.com/KfoSg6mRuLJaJJfYllYX0l_8QvEV7bsf-R16dSsO6DcxMppopj8D8Yo6b-VHJWdMzNxFbMn_2uc_QPH24ykc=s128-rw",
       "category": "Tools",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Lain",
-        "BadFella"
+        "Lain"
       ],
       "built_here": []
     },
@@ -23105,7 +23242,7 @@
     {
       "package": "com.vbook.android",
       "file": "api/community/apps/com.vbook.android.json",
-      "name": "vBook – Novel & Book Reader",
+      "name": "vBook",
       "icon": "https://play-lh.googleusercontent.com/QACpTXr6qt8sdLH-hMRpnOITxUa37cYq-dA7pfkYjSKMeGcd-bogueLJe37CjDOWPqxfPVIoZqldRsUIEYeE6A=s128-rw",
       "category": "Books & Reference",
       "sources": 1,
@@ -23461,8 +23598,9 @@
       "name": "VK Video",
       "icon": "https://play-lh.googleusercontent.com/anTn7Xu1mAnUyEfE582QykZ7iX4Od6UKFw0mSQBt8EUyo5wjOq_rDwSpxUkVVNW995_gVD50FrQWugG355ly2Q=s128-rw",
       "category": "Entertainment",
-      "sources": 2,
+      "sources": 3,
       "top": [
+        "VK Video",
         "RU Apps",
         "Patches VK Video"
       ],
@@ -23594,9 +23732,10 @@
       "name": "VPN Gate",
       "icon": "https://play-lh.googleusercontent.com/79Q266gifrq0sHAhSLlPk2Bur1fgWIZJW-B4vWPpoEcvlIOCFIFooR7OV3qXhWMNJbE8MTTmtIoHwWUYj0hLVA=s128-rw",
       "category": "Tools",
-      "sources": 1,
+      "sources": 2,
       "top": [
-        "Zdrgon"
+        "Zdrgon",
+        "V1b3Harshal"
       ],
       "built_here": []
     },
@@ -23815,6 +23954,18 @@
       "sources": 1,
       "top": [
         "Hoodles"
+      ],
+      "built_here": []
+    },
+    {
+      "package": "net.smartlauncher.wallpaperstudio",
+      "file": "api/community/apps/net.smartlauncher.wallpaperstudio.json",
+      "name": "Wallpaper Studio",
+      "icon": "https://play-lh.googleusercontent.com/EyJgJ6PH_4RcAJu62FN8pMDrm0-uxOUFgzaa5MOMQHJ1monm-bkeC2XKHeQoXUvXfKLMoaq-zSrc4qAyzM39=s128-rw",
+      "category": "Personalization",
+      "sources": 1,
+      "top": [
+        "MrCool"
       ],
       "built_here": []
     },
@@ -24499,10 +24650,11 @@
       "name": "WPS Office",
       "icon": "https://play-lh.googleusercontent.com/IrviqpGmCduI8CYHUyUVPa2V4a8e1FOxO8tYCUUvaYSHGhih4BdPyjtInBf8SZokbpT6-NImQP6-BM2rQu_UgA=s128-rw",
       "category": "Productivity",
-      "sources": 2,
+      "sources": 3,
       "top": [
         "GinArena",
-        "Hoodles"
+        "Hoodles",
+        "HaiGH-Space"
       ],
       "built_here": []
     },
@@ -24748,15 +24900,28 @@
       "built_here": []
     },
     {
+      "package": "net.xmind.doughnut",
+      "file": "api/community/apps/net.xmind.doughnut.json",
+      "name": "Xmind: Mind Map & Brainstorm",
+      "icon": "https://play-lh.googleusercontent.com/kCcAk6A3_VjlL12FgGQbMuii35X1YUrXFpM5ttOag4YCngIoMqBdnR1S7kBbTYy4zBQTe4w4ZWkKhIPL3Xubsw=s128-rw",
+      "category": "Productivity",
+      "sources": 1,
+      "top": [
+        "Patches"
+      ],
+      "built_here": []
+    },
+    {
       "package": "io.supercent.weaponrpg",
       "file": "api/community/apps/io.supercent.weaponrpg.json",
       "name": "XP Hero",
       "icon": "https://play-lh.googleusercontent.com/ar-oRoBtoJXIBCzL_QV4w5r7RJhCrRSHl1Hggi_hsy16yL55kCJyG96TqJF-kAQNwk7FfZG0BoBMK57Pe9t-Bg=s128-rw",
       "category": "Role Playing",
-      "sources": 2,
+      "sources": 3,
       "top": [
         "Lopikss",
-        "Lopikss"
+        "Lopikss",
+        "REP-Julian"
       ],
       "built_here": []
     },
@@ -24844,54 +25009,6 @@
         "RU Apps",
         "ImmortalZeus",
         "TikTok Lite"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "xyz.jmir.tachiyomi.mi",
-      "file": "api/community/apps/xyz.jmir.tachiyomi.mi.json",
-      "name": "xyz.jmir.tachiyomi.mi",
-      "icon": "",
-      "category": "",
-      "sources": 1,
-      "top": [
-        "valonsodev"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "xyz.jmir.tachiyomi.mi.debug",
-      "file": "api/community/apps/xyz.jmir.tachiyomi.mi.debug.json",
-      "name": "xyz.jmir.tachiyomi.mi.debug",
-      "icon": "",
-      "category": "",
-      "sources": 1,
-      "top": [
-        "valonsodev"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "xyz.luft.tachiyomi.mi",
-      "file": "api/community/apps/xyz.luft.tachiyomi.mi.json",
-      "name": "xyz.luft.tachiyomi.mi",
-      "icon": "",
-      "category": "",
-      "sources": 1,
-      "top": [
-        "valonsodev"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "xyz.luft.tachiyomi.mi.debug",
-      "file": "api/community/apps/xyz.luft.tachiyomi.mi.debug.json",
-      "name": "xyz.luft.tachiyomi.mi.debug",
-      "icon": "",
-      "category": "",
-      "sources": 1,
-      "top": [
-        "valonsodev"
       ],
       "built_here": []
     },
@@ -25147,11 +25264,47 @@
       "package": "com.youneedabudget.ynab.app.market",
       "file": "api/community/apps/com.youneedabudget.ynab.app.market.json",
       "name": "YNAB Classic",
-      "icon": "",
+      "icon": "https://apk.gold/icons:bz02cjQ5dngmbD00dGUmaD1wbmcmZj1HbGk5MCZpPTA",
       "category": "",
       "sources": 1,
       "top": [
         "Classic Budget Plus"
+      ],
+      "built_here": []
+    },
+    {
+      "package": "eu.kanade.tachiyomi.yokai",
+      "file": "api/community/apps/eu.kanade.tachiyomi.yokai.json",
+      "name": "Yokai",
+      "icon": "https://raw.githubusercontent.com/null2264/yokai/HEAD/.github/readme-images/app-icon.webp",
+      "category": "",
+      "sources": 1,
+      "top": [
+        "valonsodev"
+      ],
+      "built_here": []
+    },
+    {
+      "package": "eu.kanade.tachiyomi.yokai.debug",
+      "file": "api/community/apps/eu.kanade.tachiyomi.yokai.debug.json",
+      "name": "Yokai (Debug)",
+      "icon": "https://raw.githubusercontent.com/null2264/yokai/HEAD/app/src/debug/res/mipmap-xxxhdpi/ic_launcher.webp",
+      "category": "",
+      "sources": 1,
+      "top": [
+        "valonsodev"
+      ],
+      "built_here": []
+    },
+    {
+      "package": "eu.kanade.tachiyomi.nightlyYokai",
+      "file": "api/community/apps/eu.kanade.tachiyomi.nightlyYokai.json",
+      "name": "Yokai (Nightly)",
+      "icon": "https://raw.githubusercontent.com/null2264/yokai/HEAD/app/src/nightly/res/mipmap-xxxhdpi/ic_launcher.webp",
+      "category": "",
+      "sources": 1,
+      "top": [
+        "valonsodev"
       ],
       "built_here": []
     },
@@ -25164,6 +25317,18 @@
       "sources": 1,
       "top": [
         "Mobile"
+      ],
+      "built_here": []
+    },
+    {
+      "package": "com.plusw.youcaster",
+      "file": "api/community/apps/com.plusw.youcaster.json",
+      "name": "YouCaster",
+      "icon": "https://play-lh.googleusercontent.com/TWl7EEh2AVPNBSypTHcL4WIkll078LEsBzKWkLye-VbDUcdlEcxTTEFR_w6Rh0dN-7QYKeD5nOg4EkaY_MtanSM=s128-rw",
+      "category": "Music & Audio",
+      "sources": 1,
+      "top": [
+        "BadFella"
       ],
       "built_here": []
     },
@@ -25185,9 +25350,10 @@
       "name": "Your Calendar Widget",
       "icon": "https://play-lh.googleusercontent.com/XpO9v9k9KBfJFK70c8wCUyl1mI0goCnJhRY7dhMDgggD7gZfrQihsbuzfZs00hfSxU1R9leUSLLiuLkM24ixjw=s128-rw",
       "category": "Productivity",
-      "sources": 1,
+      "sources": 2,
       "top": [
-        "o0b"
+        "o0b",
+        "Yuna Calendar"
       ],
       "built_here": []
     },
@@ -25209,7 +25375,7 @@
       "name": "YouTube",
       "icon": "https://play-lh.googleusercontent.com/QNmuZQc9I6Zbe3mWnSr0hycnENqGFCI5p3yE29Hkxtf22T0IWS6zTrpxULLyyjWpB7ONAXDsDQXnXcVWokl3eg=s128-rw",
       "category": "Video Players & Editors",
-      "sources": 48,
+      "sources": 50,
       "top": [
         "MorpheApp",
         "RVX",
@@ -25253,7 +25419,7 @@
       "name": "YouTube Music",
       "icon": "https://play-lh.googleusercontent.com/MyptZXmcCyF59phIWPsNCfHq6zSO_ojEdw_4rMYYWPOGdikSjqeOXcoszBZ053VYpINe5K7ZR9KV1nkFWgxdOw=s128-rw",
       "category": "Music & Audio",
-      "sources": 39,
+      "sources": 40,
       "top": [
         "MorpheApp",
         "RVX",
@@ -25594,11 +25760,23 @@
       "package": "jp.futabanet.gaugau.app",
       "file": "api/community/apps/jp.futabanet.gaugau.app.json",
       "name": "がうがう",
-      "icon": "https://play-lh.googleusercontent.com/0HM7e3JaBTlwqyGyL8CZAq_-tVzEMVAiqht7e5dBfsfC-WIgQkgP8hlhnYDkY9bd1fJeApIpWdnxAN3zWwDf=s128-rw",
+      "icon": "https://play-lh.googleusercontent.com/VWnxTpYTAAKZqVrSRXqqvg9S8DB5ZTF151oNtGKs8ldnIaQu3BHhVr862pNYubtiXTqTwHdWb7Dp0x6A-fOftg=s128-rw",
       "category": "Comics",
       "sources": 1,
       "top": [
         "GauGau Extras"
+      ],
+      "built_here": []
+    },
+    {
+      "package": "jp.nicovideo.android",
+      "file": "api/community/apps/jp.nicovideo.android.json",
+      "name": "ニコニコ動画-アニメ、映画、ボカロが見放題の動画配信アプリ",
+      "icon": "https://play-lh.googleusercontent.com/-rpZ1aBTPaA9N-56-YakHMDMd5eRKJ1Z7wCHFTGZrAnvxl7eYJOXip5V3VRIWJtQ1gN9L-ngDAzk5fF5c7KX=s128-rw",
+      "category": "Video Players & Editors",
+      "sources": 1,
+      "top": [
+        "AL-SMILEPATCH"
       ],
       "built_here": []
     },

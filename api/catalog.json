@@ -1,9 +1,9 @@
 {
-  "generated": "2026-11-29T12:55:06Z",
-  "cli": "morphe-desktop-2.4.0-all.jar",
+  "generated": "2026-11-30T14:52:17Z",
+  "cli": "morphe-desktop-2.5.0-all.jar",
   "sources": {
     "github:MorpheApp/morphe-patches@dev": {
-      "patch_count": 270,
+      "patch_count": 278,
       "universal_patches": [
         "Change installer source",
         "Clone app",
@@ -731,6 +731,10 @@
               "default": true
             },
             {
+              "name": "Shorts action buttons",
+              "default": true
+            },
+            {
               "name": "Shorts autoplay",
               "default": true
             },
@@ -838,6 +842,10 @@
               "default": true
             },
             {
+              "name": "Comment emoji reply",
+              "default": true
+            },
+            {
               "name": "Copy text",
               "default": true
             },
@@ -850,7 +858,15 @@
               "default": true
             },
             {
+              "name": "Customize navigation bar",
+              "default": true
+            },
+            {
               "name": "Customize post layout",
+              "default": true
+            },
+            {
+              "name": "Default video quality",
               "default": true
             },
             {
@@ -875,6 +891,14 @@
             },
             {
               "name": "Disable screenshot popup",
+              "default": true
+            },
+            {
+              "name": "Disable trackers",
+              "default": true
+            },
+            {
+              "name": "Double-tap to upvote",
               "default": true
             },
             {
@@ -911,10 +935,6 @@
             },
             {
               "name": "Full-screen reply",
-              "default": true
-            },
-            {
-              "name": "Glass navigation bar",
               "default": true
             },
             {
@@ -979,6 +999,10 @@
             },
             {
               "name": "Hide sidebar components",
+              "default": true
+            },
+            {
+              "name": "Hide suspension banner",
               "default": true
             },
             {
@@ -1058,6 +1082,10 @@
               "default": true
             },
             {
+              "name": "Repost button downloads",
+              "default": true
+            },
+            {
               "name": "Sanitize sharing links",
               "default": true
             },
@@ -1098,6 +1126,10 @@
               "default": true
             },
             {
+              "name": "Theme",
+              "default": true
+            },
+            {
               "name": "Video playback speed",
               "default": true
             }
@@ -1105,7 +1137,7 @@
         }
       },
       "url": "https://github.com/MorpheApp/morphe-patches",
-      "version": "v2.5.0-dev.5",
+      "version": "v2.5.0-dev.7",
       "spec": "dev",
       "used_by": [
         {
@@ -2744,7 +2776,7 @@
         }
       },
       "url": "https://github.com/RookieEnough/De-Vanced",
-      "version": "v1.6.5",
+      "version": "v1.6.6",
       "spec": "latest",
       "used_by": [
         {
