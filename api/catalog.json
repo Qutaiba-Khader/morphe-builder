@@ -1,9 +1,9 @@
 {
-  "generated": "2026-11-30T14:52:17Z",
+  "generated": "2026-12-01T22:12:32Z",
   "cli": "morphe-desktop-2.5.0-all.jar",
   "sources": {
     "github:MorpheApp/morphe-patches@dev": {
-      "patch_count": 278,
+      "patch_count": 282,
       "universal_patches": [
         "Change installer source",
         "Clone app",
@@ -89,6 +89,10 @@
             },
             {
               "name": "Disable swipe to change track",
+              "default": true
+            },
+            {
+              "name": "Discord Rich Presence",
               "default": true
             },
             {
@@ -459,6 +463,10 @@
               "default": true
             },
             {
+              "name": "Enable Shorts scrolling in incognito",
+              "default": true
+            },
+            {
               "name": "Exit fullscreen mode",
               "default": true
             },
@@ -743,10 +751,6 @@
               "default": true
             },
             {
-              "name": "Skip live Shorts",
-              "default": true
-            },
-            {
               "name": "Skip silence",
               "default": true
             },
@@ -846,12 +850,20 @@
               "default": true
             },
             {
+              "name": "Content-type filter",
+              "default": true
+            },
+            {
               "name": "Copy text",
               "default": true
             },
             {
               "name": "Custom branding name for Reddit",
               "default": false
+            },
+            {
+              "name": "Custom Feeds sidebar row",
+              "default": true
             },
             {
               "name": "Custom font",
@@ -919,6 +931,10 @@
             },
             {
               "name": "Feed media max height",
+              "default": true
+            },
+            {
+              "name": "Finer text size",
               "default": true
             },
             {
@@ -1137,7 +1153,7 @@
         }
       },
       "url": "https://github.com/MorpheApp/morphe-patches",
-      "version": "v2.5.0-dev.7",
+      "version": "v2.5.0-dev.8",
       "spec": "dev",
       "used_by": [
         {
@@ -2289,7 +2305,7 @@
         }
       },
       "url": "https://github.com/Qutaiba-Khader/stremio-ambient-patches",
-      "version": "v0.3.2",
+      "version": "v0.3.3",
       "spec": "latest",
       "used_by": [
         {
@@ -2321,7 +2337,7 @@
         }
       },
       "url": "https://github.com/Qutaiba-Khader/stremio-subs-patches",
-      "version": "v0.7.4",
+      "version": "v0.7.5",
       "spec": "latest",
       "used_by": [
         {
