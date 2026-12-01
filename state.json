@@ -1,5 +1,22 @@
 {
- "problems": {},
+ "problems": {
+  "patches-behind:stremio-phone": {
+   "first_seen": "2026-12-01T02:07:21Z",
+   "text": "stremio-phone: Qutaiba-Khader/stremio-subs-patches is at 0.7.5, we offer 0.7.4"
+  },
+  "patches-behind:stremio-tv": {
+   "first_seen": "2026-12-01T02:07:21Z",
+   "text": "stremio-tv: Qutaiba-Khader/stremio-subs-patches is at 0.7.5, we offer 0.7.4"
+  },
+  "patches-behind:stremio-tv-ambient": {
+   "first_seen": "2026-12-01T02:07:21Z",
+   "text": "stremio-tv-ambient: Qutaiba-Khader/stremio-ambient-patches is at 0.3.3, we offer 0.3.2"
+  },
+  "patches-behind:stremio-tv-replace": {
+   "first_seen": "2026-12-01T02:07:21Z",
+   "text": "stremio-tv-replace: Qutaiba-Khader/stremio-subs-patches is at 0.7.5, we offer 0.7.4"
+  }
+ },
  "offers": {
   "reddit": {
    "text": "2026.40.0.2.4.0",

@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-11-30T14:54:31Z",
+ "checked_at": "2026-12-01T02:07:21Z",
  "offered": {
   "stremio-tv-ambient": {
    "version": "1.13.1",
@@ -39,5 +39,10 @@
   }
  },
  "problems": [],
- "waiting": []
+ "waiting": [
+  "stremio-phone: Qutaiba-Khader/stremio-subs-patches is at 0.7.5, we offer 0.7.4",
+  "stremio-tv-ambient: Qutaiba-Khader/stremio-ambient-patches is at 0.3.3, we offer 0.3.2",
+  "stremio-tv-replace: Qutaiba-Khader/stremio-subs-patches is at 0.7.5, we offer 0.7.4",
+  "stremio-tv: Qutaiba-Khader/stremio-subs-patches is at 0.7.5, we offer 0.7.4"
+ ]
 }
