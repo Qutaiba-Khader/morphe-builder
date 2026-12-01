@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-01T06:27:19Z",
+ "checked_at": "2026-12-01T22:03:03Z",
  "offered": {
   "stremio-phone": {
    "version": "2.6.1",
@@ -39,5 +39,8 @@
   }
  },
  "problems": [],
- "waiting": []
+ "waiting": [
+  "reddit-experimental: MorpheApp/morphe-patches is at 2.5.0-dev.8, we offer 2.5.0-dev.7",
+  "youtube-experimental: MorpheApp/morphe-patches is at 2.5.0-dev.8, we offer 2.5.0-dev.7"
+ ]
 }
