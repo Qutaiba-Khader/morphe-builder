@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T02:59:18Z",
+  "generated": "2026-12-01T06:26:29Z",
   "repo": "Qutaiba-Khader/morphe-builder",
   "id": "stremio-tv-replace",
   "name": "Stremio TV Replacement",
@@ -8,32 +8,32 @@
   "builds": [
     {
       "version": "1.13.1",
-      "tag": "26.11.27-subs",
-      "published": "2026-11-27T00:17:43Z",
+      "tag": "26.12.01-subs",
+      "published": "2026-12-01T06:25:13Z",
       "prerelease": false,
-      "release_url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/tag/26.11.27-subs",
+      "release_url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/tag/26.12.01-subs",
       "patches": [
         {
-          "file": "Qutaiba-Khader/patches-0.7.4.mpp",
-          "version": "0.7.4"
+          "file": "Qutaiba-Khader/patches-0.7.5.mpp",
+          "version": "0.7.5"
         }
       ],
       "cli": {
-        "file": "MorpheApp/morphe-desktop-2.4.0-all.jar",
-        "version": "2.4.0"
+        "file": "MorpheApp/morphe-desktop-2.5.0-all.jar",
+        "version": "2.5.0"
       },
       "files": [
         {
           "arch": "armeabi-v7a",
-          "size": 74114556,
-          "sha256": "cc3d26f9d7692893b012416f2dd8ccbf1b0d293ef36807049bc004110ee285f8",
-          "downloads": 157,
-          "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.11.27-subs/stremio-tv-replacement-subs-v1.13.1-armeabi-v7a.apk",
+          "size": 74114557,
+          "sha256": "b8ec5e27ed5180773ed65f163f5d15f5401bb43600dca50bd24cf3e65b394fad",
+          "downloads": 0,
+          "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.12.01-subs/stremio-tv-replacement-subs-v1.13.1-armeabi-v7a.apk",
           "name": "stremio-tv-replacement-subs-v1.13.1-armeabi-v7a.apk"
         }
       ],
-      "rebuilds": 2,
-      "update_version": "1.13.1.0.7.4"
+      "rebuilds": 3,
+      "update_version": "1.13.1.0.7.5"
     },
     {
       "version": "1.13.0",
@@ -56,7 +56,7 @@
           "arch": "armeabi-v7a",
           "size": 74065324,
           "sha256": "e42fe0208fae6cb518c70ce7ca9b7e12e40503d663fee5eff5778ed689fbe2e7",
-          "downloads": 110,
+          "downloads": 111,
           "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.11.24-subs/stremio-tv-replacement-subs-v1.13.0-armeabi-v7a.apk",
           "name": "stremio-tv-replacement-subs-v1.13.0-armeabi-v7a.apk"
         }
@@ -84,7 +84,7 @@
           "arch": "armeabi-v7a",
           "size": 73028246,
           "sha256": "d60bd640b5c09b6306dbdfebb74e5396983733d6b9249d78cb94ad47aac7b1bf",
-          "downloads": 745,
+          "downloads": 746,
           "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.11.06-subs/stremio-tv-replacement-subs-v1.12.1-armeabi-v7a.apk",
           "name": "stremio-tv-replacement-subs-v1.12.1-armeabi-v7a.apk"
         }
@@ -116,7 +116,7 @@
           "arch": "armeabi-v7a",
           "size": 73408639,
           "sha256": "6729ef063a2c1c9cf4c8e60de1e4d2f3a5220533ea7d4ce07702f20b2b369a94",
-          "downloads": 404,
+          "downloads": 405,
           "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.10.28-subs/stremio-tv-replacement-subs-v1.12.0-armeabi-v7a.apk",
           "name": "stremio-tv-replacement-subs-v1.12.0-armeabi-v7a.apk"
         }
@@ -148,7 +148,7 @@
           "arch": "armeabi-v7a",
           "size": 94102368,
           "sha256": "bb7e4f43199927b4b1d34e50bffea72956b338ab3b134b065a5fece9d429f269",
-          "downloads": 363,
+          "downloads": 364,
           "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.10.26-subs/stremio-tv-replacement-subs-v1.11.3-armeabi-v7a.apk",
           "name": "stremio-tv-replacement-subs-v1.11.3-armeabi-v7a.apk"
         }
