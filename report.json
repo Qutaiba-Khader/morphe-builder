@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-03T03:12:57Z",
+ "checked_at": "2026-12-03T07:24:52Z",
  "offered": {
   "stremio-tv-ambient": {
    "version": "1.13.1",
@@ -41,6 +41,10 @@
  "problems": [],
  "waiting": [
   "reddit-experimental: MorpheApp/morphe-patches is at 2.5.0-dev.9, we offer 2.5.0-dev.8",
+  "stremio-phone: Qutaiba-Khader/stremio-subs-patches is at 0.7.6, we offer 0.7.5",
+  "stremio-tv-ambient: Qutaiba-Khader/stremio-ambient-patches is at 0.3.4, we offer 0.3.3",
+  "stremio-tv-replace: Qutaiba-Khader/stremio-subs-patches is at 0.7.6, we offer 0.7.5",
+  "stremio-tv: Qutaiba-Khader/stremio-subs-patches is at 0.7.6, we offer 0.7.5",
   "youtube-experimental: MorpheApp/morphe-patches is at 2.5.0-dev.9, we offer 2.5.0-dev.8"
  ]
 }
