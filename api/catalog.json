@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-01T22:12:32Z",
-  "cli": "morphe-desktop-2.5.0-all.jar",
+  "generated": "2026-12-03T03:24:45Z",
+  "cli": "morphe-desktop-2.6.2-all.jar",
   "sources": {
     "github:MorpheApp/morphe-patches@dev": {
-      "patch_count": 282,
+      "patch_count": 284,
       "universal_patches": [
         "Change installer source",
         "Clone app",
@@ -169,6 +169,10 @@
             },
             {
               "name": "Network proxy",
+              "default": false
+            },
+            {
+              "name": "Open Spotify links",
               "default": false
             },
             {
@@ -1146,6 +1150,10 @@
               "default": true
             },
             {
+              "name": "Video picture-in-picture",
+              "default": true
+            },
+            {
               "name": "Video playback speed",
               "default": true
             }
@@ -1153,7 +1161,7 @@
         }
       },
       "url": "https://github.com/MorpheApp/morphe-patches",
-      "version": "v2.5.0-dev.8",
+      "version": "v2.5.0-dev.9",
       "spec": "dev",
       "used_by": [
         {
