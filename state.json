@@ -1,28 +1,12 @@
 {
  "problems": {
+  "ci-failed:build (morphe-dev) / run (Reddit-Experimental)": {
+   "first_seen": "2026-12-03T12:19:58Z",
+   "text": "the build failed: build (morphe-dev) / run (Reddit-Experimental)"
+  },
   "patches-behind:reddit-experimental": {
    "first_seen": "2026-12-03T03:12:57Z",
-   "text": "reddit-experimental: MorpheApp/morphe-patches is at 2.5.0-dev.9, we offer 2.5.0-dev.8"
-  },
-  "patches-behind:stremio-phone": {
-   "first_seen": "2026-12-03T07:24:52Z",
-   "text": "stremio-phone: Qutaiba-Khader/stremio-subs-patches is at 0.7.6, we offer 0.7.5"
-  },
-  "patches-behind:stremio-tv": {
-   "first_seen": "2026-12-03T07:24:52Z",
-   "text": "stremio-tv: Qutaiba-Khader/stremio-subs-patches is at 0.7.6, we offer 0.7.5"
-  },
-  "patches-behind:stremio-tv-ambient": {
-   "first_seen": "2026-12-03T07:24:52Z",
-   "text": "stremio-tv-ambient: Qutaiba-Khader/stremio-ambient-patches is at 0.3.4, we offer 0.3.3"
-  },
-  "patches-behind:stremio-tv-replace": {
-   "first_seen": "2026-12-03T07:24:52Z",
-   "text": "stremio-tv-replace: Qutaiba-Khader/stremio-subs-patches is at 0.7.6, we offer 0.7.5"
-  },
-  "patches-behind:youtube-experimental": {
-   "first_seen": "2026-12-03T03:12:57Z",
-   "text": "youtube-experimental: MorpheApp/morphe-patches is at 2.5.0-dev.9, we offer 2.5.0-dev.8"
+   "text": "reddit-experimental: MorpheApp/morphe-patches is at 2.5.0-dev.10, we offer 2.5.0-dev.8"
   }
  },
  "offers": {
@@ -37,17 +21,17 @@
    "package": "com.reddit.frontpage.morphe"
   },
   "stremio-phone": {
-   "text": "2.6.1.0.7.5",
+   "text": "2.6.1.0.7.6",
    "version": "2.6.1",
    "package": "com.stremio.one.subs.phone"
   },
   "stremio-tv": {
-   "text": "1.13.1.0.7.5",
+   "text": "1.13.1.0.7.6",
    "version": "1.13.1",
    "package": "com.stremio.one.subs"
   },
   "stremio-tv-replace": {
-   "text": "1.13.1.0.7.5",
+   "text": "1.13.1.0.7.6",
    "version": "1.13.1",
    "package": "com.stremio.one"
   },
@@ -62,12 +46,12 @@
    "package": "app.morphe.android.youtube"
   },
   "youtube-experimental": {
-   "text": "21.47.483.2.5.0.8",
+   "text": "21.47.483.2.5.0.10",
    "version": "21.47.483",
    "package": "app.morphe.android.youtube.dev"
   },
   "stremio-tv-ambient": {
-   "text": "1.13.1.0.3.3",
+   "text": "1.13.1.0.3.4",
    "version": "1.13.1",
    "package": "com.stremio.one.ambient"
   }

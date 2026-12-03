@@ -1,29 +1,29 @@
 {
- "checked_at": "2026-12-03T08:06:11Z",
+ "checked_at": "2026-12-03T12:19:58Z",
  "offered": {
+  "stremio-phone": {
+   "version": "2.6.1",
+   "tag": "26.12.03-subs"
+  },
+  "stremio-tv": {
+   "version": "1.13.1",
+   "tag": "26.12.03-subs"
+  },
+  "stremio-tv-replace": {
+   "version": "1.13.1",
+   "tag": "26.12.03-subs"
+  },
   "stremio-tv-ambient": {
    "version": "1.13.1",
-   "tag": "26.12.02-ambient"
+   "tag": "26.12.03-ambient"
+  },
+  "youtube-experimental": {
+   "version": "21.47.483",
+   "tag": "26.12.03-morphe-dev"
   },
   "reddit-experimental": {
    "version": "2026.48.0",
    "tag": "26.12.02-morphe-dev"
-  },
-  "youtube-experimental": {
-   "version": "21.47.483",
-   "tag": "26.12.02-morphe-dev"
-  },
-  "stremio-phone": {
-   "version": "2.6.1",
-   "tag": "26.12.01-subs"
-  },
-  "stremio-tv": {
-   "version": "1.13.1",
-   "tag": "26.12.01-subs"
-  },
-  "stremio-tv-replace": {
-   "version": "1.13.1",
-   "tag": "26.12.01-subs"
   },
   "reddit": {
    "version": "2026.40.0",
@@ -38,13 +38,10 @@
    "tag": "26.11.11-metra"
   }
  },
- "problems": [],
+ "problems": [
+  "the build failed: build (morphe-dev) / run (Reddit-Experimental)"
+ ],
  "waiting": [
-  "reddit-experimental: MorpheApp/morphe-patches is at 2.5.0-dev.9, we offer 2.5.0-dev.8",
-  "stremio-phone: Qutaiba-Khader/stremio-subs-patches is at 0.7.6, we offer 0.7.5",
-  "stremio-tv-ambient: Qutaiba-Khader/stremio-ambient-patches is at 0.3.4, we offer 0.3.3",
-  "stremio-tv-replace: Qutaiba-Khader/stremio-subs-patches is at 0.7.6, we offer 0.7.5",
-  "stremio-tv: Qutaiba-Khader/stremio-subs-patches is at 0.7.6, we offer 0.7.5",
-  "youtube-experimental: MorpheApp/morphe-patches is at 2.5.0-dev.9, we offer 2.5.0-dev.8"
+  "reddit-experimental: MorpheApp/morphe-patches is at 2.5.0-dev.10, we offer 2.5.0-dev.8"
  ]
 }
