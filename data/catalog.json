@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-03T03:24:45Z",
-  "cli": "morphe-desktop-2.6.2-all.jar",
+  "generated": "2026-12-04T04:57:14Z",
+  "cli": "morphe-desktop-2.6.3-all.jar",
   "sources": {
     "github:MorpheApp/morphe-patches@dev": {
-      "patch_count": 284,
+      "patch_count": 288,
       "universal_patches": [
         "Change installer source",
         "Clone app",
@@ -14,6 +14,7 @@
       "packages": {
         "com.google.android.apps.youtube.music": {
           "versions": [
+            "9.35.54",
             "9.30.53",
             "9.20.53",
             "9.15.51"
@@ -172,7 +173,11 @@
               "default": false
             },
             {
-              "name": "Open Spotify links",
+              "name": "No automatic mix",
+              "default": true
+            },
+            {
+              "name": "Open other music player links",
               "default": false
             },
             {
@@ -283,6 +288,7 @@
         },
         "com.google.android.youtube": {
           "versions": [
+            "21.35.448",
             "21.30.216",
             "21.28.208",
             "21.23.492",
@@ -584,6 +590,10 @@
             },
             {
               "name": "Loop video",
+              "default": true
+            },
+            {
+              "name": "Mark as watched",
               "default": true
             },
             {
@@ -942,6 +952,10 @@
               "default": true
             },
             {
+              "name": "Fix NSFW warnings and unintended reveals",
+              "default": true
+            },
+            {
               "name": "Flair filters",
               "default": true
             },
@@ -1082,6 +1096,14 @@
               "default": true
             },
             {
+              "name": "Permanently disable NSFW content",
+              "default": true
+            },
+            {
+              "name": "Post quick buttons",
+              "default": true
+            },
+            {
               "name": "Post side panel",
               "default": true
             },
@@ -1099,10 +1121,6 @@
             },
             {
               "name": "Remove subreddit dialog",
-              "default": true
-            },
-            {
-              "name": "Repost button downloads",
               "default": true
             },
             {
@@ -1161,7 +1179,7 @@
         }
       },
       "url": "https://github.com/MorpheApp/morphe-patches",
-      "version": "v2.5.0-dev.9",
+      "version": "v2.5.0-dev.11",
       "spec": "dev",
       "used_by": [
         {
@@ -2313,7 +2331,7 @@
         }
       },
       "url": "https://github.com/Qutaiba-Khader/stremio-ambient-patches",
-      "version": "v0.3.3",
+      "version": "v0.3.4",
       "spec": "latest",
       "used_by": [
         {
@@ -2345,7 +2363,7 @@
         }
       },
       "url": "https://github.com/Qutaiba-Khader/stremio-subs-patches",
-      "version": "v0.7.5",
+      "version": "v0.7.6",
       "spec": "latest",
       "used_by": [
         {
