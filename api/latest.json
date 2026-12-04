@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T04:57:50Z",
+  "generated": "2026-12-04T08:06:21Z",
   "repo": "Qutaiba-Khader/morphe-builder",
   "apps": {
     "stremio-phone": {
@@ -38,7 +38,7 @@
           "arch": "arm64-v8a",
           "size": 78529182,
           "sha256": "503397103a959c526c7d261800588dd9a18e2d66bf795fd8f0421b4878fc1279",
-          "downloads": 11,
+          "downloads": 22,
           "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.12.03-subs/stremio-phone-clone-subs-v2.6.1-arm64-v8a.apk",
           "name": "stremio-phone-clone-subs-v2.6.1-arm64-v8a.apk"
         }
@@ -82,7 +82,7 @@
           "arch": "armeabi-v7a",
           "size": 74184245,
           "sha256": "57dbcff9817b6d37604ec22713ed0406bc0a58eec2bbcc1dc1e729675b10a159",
-          "downloads": 8,
+          "downloads": 19,
           "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.12.03-subs/stremio-tv-clone-subs-v1.13.1-armeabi-v7a.apk",
           "name": "stremio-tv-clone-subs-v1.13.1-armeabi-v7a.apk"
         }
@@ -121,7 +121,7 @@
           "arch": "armeabi-v7a",
           "size": 74114557,
           "sha256": "3a063c9c4d75e547eae714c2e13a0b45032f443d45c339e5518eb51228823e7c",
-          "downloads": 9,
+          "downloads": 20,
           "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.12.03-subs/stremio-tv-replacement-subs-v1.13.1-armeabi-v7a.apk",
           "name": "stremio-tv-replacement-subs-v1.13.1-armeabi-v7a.apk"
         }
@@ -170,7 +170,7 @@
           "arch": "armeabi-v7a",
           "size": 74864243,
           "sha256": "45a6ed9e347bf3b2fcd1ea268bdf0bd26a480572eb3a5a039bf315007fb52034",
-          "downloads": 8,
+          "downloads": 19,
           "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.12.03-ambient/stremio-tv-ambient-ambient-v1.13.1-armeabi-v7a.apk",
           "name": "stremio-tv-ambient-ambient-v1.13.1-armeabi-v7a.apk"
         }
@@ -209,7 +209,7 @@
           "arch": "all",
           "size": 152321290,
           "sha256": "200d8bcc10be37e7a366a61098a99ed378c03c6d71e149cc8c9f79db8d253734",
-          "downloads": 9,
+          "downloads": 19,
           "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.12.03-morphe-dev/youtube-experimental-morphe-dev-v21.47.483-all.apk",
           "name": "youtube-experimental-morphe-dev-v21.47.483-all.apk"
         }
@@ -248,7 +248,7 @@
           "arch": "all",
           "size": 93352063,
           "sha256": "427a3c744e580a14275f5c9b1098d7f50b4f9d3c2d2ec58b9b35cfbfb1564da7",
-          "downloads": 32,
+          "downloads": 43,
           "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.12.02-morphe-dev/reddit-experimental-morphe-dev-v2026.48.0-all.apk",
           "name": "reddit-experimental-morphe-dev-v2026.48.0-all.apk"
         }
@@ -287,7 +287,7 @@
           "arch": "all",
           "size": 96784428,
           "sha256": "42a955d32e727e70753422866a72c0b32aa552e4ddab2a962834b1f2f4cc8a91",
-          "downloads": 228,
+          "downloads": 239,
           "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.11.26-morphe/reddit-morphe-v2026.40.0-all.apk",
           "name": "reddit-morphe-v2026.40.0-all.apk"
         }
@@ -326,7 +326,7 @@
           "arch": "all",
           "size": 140221928,
           "sha256": "ea8a8b57bb22e1cff3840a273c5c1e93a6b620f25acd3790c03925e5f30784a7",
-          "downloads": 223,
+          "downloads": 233,
           "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.11.26-morphe/youtube-morphe-v21.30.216-all.apk",
           "name": "youtube-morphe-v21.30.216-all.apk"
         }
@@ -365,7 +365,7 @@
           "arch": "all",
           "size": 499793747,
           "sha256": "a7748220e4ee9198ff597fdc850d0ef5270ce8d13fb5353eb6fef19c6e78d448",
-          "downloads": 868,
+          "downloads": 879,
           "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.11.11-metra/tiktok-metra-v47.4.3-all.apk",
           "name": "tiktok-metra-v47.4.3-all.apk"
         }
