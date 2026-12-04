@@ -1,11 +1,40 @@
 {
-  "generated": "2026-12-04T08:54:31Z",
+  "generated": "2026-12-04T18:42:33Z",
   "repo": "Qutaiba-Khader/morphe-builder",
   "id": "youtube",
   "name": "YouTube",
   "package": "app.morphe.android.youtube",
   "brand": "Morphe",
   "builds": [
+    {
+      "version": "21.35.448",
+      "tag": "26.12.04-morphe",
+      "published": "2026-12-04T18:41:08Z",
+      "prerelease": false,
+      "release_url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/tag/26.12.04-morphe",
+      "patches": [
+        {
+          "file": "MorpheApp/patches-2.5.0.mpp",
+          "version": "2.5.0"
+        }
+      ],
+      "cli": {
+        "file": "MorpheApp/morphe-desktop-2.6.3-all.jar",
+        "version": "2.6.3"
+      },
+      "files": [
+        {
+          "arch": "all",
+          "size": 143245047,
+          "sha256": "9ec34656761e16fa381e70d647465183f6060b80e34cdb8922b8b2a46d87f0ca",
+          "downloads": 0,
+          "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.12.04-morphe/youtube-morphe-v21.35.448-all.apk",
+          "name": "youtube-morphe-v21.35.448-all.apk"
+        }
+      ],
+      "rebuilds": 1,
+      "update_version": "21.35.448.2.5.0"
+    },
     {
       "version": "21.30.216",
       "tag": "26.11.26-morphe",
@@ -27,13 +56,12 @@
           "arch": "all",
           "size": 140221928,
           "sha256": "ea8a8b57bb22e1cff3840a273c5c1e93a6b620f25acd3790c03925e5f30784a7",
-          "downloads": 241,
+          "downloads": 248,
           "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.11.26-morphe/youtube-morphe-v21.30.216-all.apk",
           "name": "youtube-morphe-v21.30.216-all.apk"
         }
       ],
-      "rebuilds": 7,
-      "update_version": "21.30.216.2.4.0"
+      "rebuilds": 7
     },
     {
       "version": "21.20.405",
@@ -56,7 +84,7 @@
           "arch": "all",
           "size": 134306872,
           "sha256": "4b14c1ee5333e211ab2ecfb6fe1cc50b82713ca73f51c34dc4af9d79a22a57ff",
-          "downloads": 453,
+          "downloads": 454,
           "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.10.24-morphe/youtube-morphe-v21.20.405-all.apk",
           "name": "youtube-morphe-v21.20.405-all.apk"
         }
@@ -84,7 +112,7 @@
           "arch": "all",
           "size": 129522216,
           "sha256": "3957cf547e0839089fda4f6978919a4e55bcda8e2f6ec7bead048aa7c39b7020",
-          "downloads": 453,
+          "downloads": 454,
           "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.10.06-morphe/youtube-morphe-v21.16.256-all.apk",
           "name": "youtube-morphe-v21.16.256-all.apk"
         }
@@ -112,7 +140,7 @@
           "arch": "all",
           "size": 128343109,
           "sha256": "14ff2b94685d3c8ca36ec17d9ce22c9cabd10d2961ef34b970e0afe24de93ae9",
-          "downloads": 437,
+          "downloads": 438,
           "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.09.20-morphe/youtube-morphe-v21.13.164-all.apk",
           "name": "youtube-morphe-v21.13.164-all.apk"
         }
