@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-04T21:21:17Z",
+ "checked_at": "2026-12-04T21:34:12Z",
  "offered": {
   "stremio-phone": {
    "version": "2.6.1",
@@ -38,8 +38,6 @@
    "tag": "26.11.11-metra"
   }
  },
- "problems": [
-  "the release flow tests ended failure on the newest code"
- ],
+ "problems": [],
  "waiting": []
 }
