@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-04T04:56:59Z",
+ "checked_at": "2026-12-04T07:56:52Z",
  "offered": {
   "stremio-phone": {
    "version": "2.6.1",
@@ -39,10 +39,14 @@
   }
  },
  "problems": [
-  "reddit-experimental: MorpheApp/morphe-patches is at 2.5.0-dev.11, we offer 2.5.0-dev.8",
+  "reddit-experimental: MorpheApp/morphe-patches is at 2.5.0-dev.12, we offer 2.5.0-dev.8",
   "the build failed: build (morphe-dev) / run (Reddit-Experimental)"
  ],
  "waiting": [
-  "youtube-experimental: MorpheApp/morphe-patches is at 2.5.0-dev.11, we offer 2.5.0-dev.10"
+  "stremio-phone: Qutaiba-Khader/stremio-subs-patches is at 0.7.7, we offer 0.7.6",
+  "stremio-tv-ambient: Qutaiba-Khader/stremio-ambient-patches is at 0.3.5, we offer 0.3.4",
+  "stremio-tv-replace: Qutaiba-Khader/stremio-subs-patches is at 0.7.7, we offer 0.7.6",
+  "stremio-tv: Qutaiba-Khader/stremio-subs-patches is at 0.7.7, we offer 0.7.6",
+  "youtube-experimental: MorpheApp/morphe-patches is at 2.5.0-dev.12, we offer 2.5.0-dev.10"
  ]
 }

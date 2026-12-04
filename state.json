@@ -6,11 +6,27 @@
   },
   "patches-behind:reddit-experimental": {
    "first_seen": "2026-12-03T03:12:57Z",
-   "text": "reddit-experimental: MorpheApp/morphe-patches is at 2.5.0-dev.11, we offer 2.5.0-dev.8"
+   "text": "reddit-experimental: MorpheApp/morphe-patches is at 2.5.0-dev.12, we offer 2.5.0-dev.8"
+  },
+  "patches-behind:stremio-phone": {
+   "first_seen": "2026-12-04T07:56:52Z",
+   "text": "stremio-phone: Qutaiba-Khader/stremio-subs-patches is at 0.7.7, we offer 0.7.6"
+  },
+  "patches-behind:stremio-tv": {
+   "first_seen": "2026-12-04T07:56:52Z",
+   "text": "stremio-tv: Qutaiba-Khader/stremio-subs-patches is at 0.7.7, we offer 0.7.6"
+  },
+  "patches-behind:stremio-tv-ambient": {
+   "first_seen": "2026-12-04T07:56:52Z",
+   "text": "stremio-tv-ambient: Qutaiba-Khader/stremio-ambient-patches is at 0.3.5, we offer 0.3.4"
+  },
+  "patches-behind:stremio-tv-replace": {
+   "first_seen": "2026-12-04T07:56:52Z",
+   "text": "stremio-tv-replace: Qutaiba-Khader/stremio-subs-patches is at 0.7.7, we offer 0.7.6"
   },
   "patches-behind:youtube-experimental": {
    "first_seen": "2026-12-04T04:56:59Z",
-   "text": "youtube-experimental: MorpheApp/morphe-patches is at 2.5.0-dev.11, we offer 2.5.0-dev.10"
+   "text": "youtube-experimental: MorpheApp/morphe-patches is at 2.5.0-dev.12, we offer 2.5.0-dev.10"
   }
  },
  "offers": {
