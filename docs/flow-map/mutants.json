@@ -38,14 +38,26 @@
  {
   "id": "G-CHECK-all-bundles",
   "file": "src/scripts/matrix.py",
-  "find": "if named and not all(n.endswith",
-  "replace": "if named and not any(n.endswith"
+  "find": "on_it = [n.endswith(f\"-{expected.lower()}\") for n in named]",
+  "replace": "on_it = [True for n in named]"
  },
  {
   "id": "G-CHECK-retry-day",
   "file": "src/scripts/matrix.py",
-  "find": "if behind and datetime.now(UTC) - datetime.fromisoformat(our_date) > RETRY_AFTER:",
+  "find": "if behind and (missed or datetime.now(UTC) - datetime.fromisoformat(our_date) > RETRY_AFTER):",
   "replace": "if behind:"
+ },
+ {
+  "id": "G-CHECK-missed-release",
+  "file": "src/scripts/matrix.py",
+  "find": "missed = bool(behind) and len(behind) >= len(judged)",
+  "replace": "missed = False"
+ },
+ {
+  "id": "G-CHECK-two-own-bundles",
+  "file": "src/scripts/matrix.py",
+  "find": "(any(on_it) if own_sources > 1 else all(on_it))",
+  "replace": "all(on_it)"
  },
  {
   "id": "G-FALLBACK-floor",

@@ -10,7 +10,7 @@ python3 tools/flow/flowmap.py update    # mechanical update: line numbers, skele
 ```
 
 <!-- TOTALS:START -->
-**Last clean pass 2026-12-05 00:14:56 +0300:** 182 paths, 0 gate tests · lines 1784/2070 (86.2%) · branches 630/804 (78.4%) · 3 justified, 0 unjustified.
+**Last clean pass 2026-12-05 00:20:57 +0300:** 183 paths, 0 gate tests · lines 1786/2072 (86.2%) · branches 630/804 (78.4%) · 3 justified, 0 unjustified.
 <!-- TOTALS:END -->
 
 ## Areas

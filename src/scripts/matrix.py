@@ -134,8 +134,12 @@ def _apps_behind(brand: str, apps: list[AppEntry], source: str, expected: str, r
         # The APK's own line says which bundles it has; older releases only list the release's.
         line = next((ln for ln in notes.splitlines() if f"/{stem}-v" in ln and "<!-- patches:" in ln), "")
         named = re.findall(rf"{re.escape(org)}/([^,\s]+)\.mpp", line) or re.findall(rf"`{re.escape(org)}/([^`]+)\.mpp`", notes)
-        # all, not any: jobs that straddle a patch release leave two bundles in the notes
-        if named and not all(n.endswith(f"-{expected.lower()}") for n in named):
+        # all, not any: jobs that straddle a patch release leave two bundles in the notes — unless the app takes more than
+        # one bundle from this owner (Stremio-TV-Ambient: the ambient patches 0.3.5 and the subtitle patches 0.7.7, both
+        # "patches-<version>.mpp", so the names cannot say which is which): then the wanted version must be among them
+        own_sources = sum(1 for src in app.patches if src.split(":", 1)[-1].split("/", 1)[0].lower() == org)
+        on_it = [n.endswith(f"-{expected.lower()}") for n in named]
+        if named and not (any(on_it) if own_sources > 1 else all(on_it)):
             behind.append(app.table)
         elif re.search(rf"» {re.escape(app.app_name.lower())}\b.*\(wanted ", notes):
             behind.append(app.table)  # it was built on a lower version because the wanted one could not be downloaded

@@ -1079,6 +1079,18 @@ class Check(unittest.TestCase):
         old = release("t-subs", [TV_NEW, PHONE_NEW], published=at(30), body=notes)
         self.assertEqual(self.run_check(apps, self.answers(tag="v0.7.0", upstream_date=upstream, ours=[recent])), [])
         self.assertEqual(self.run_check(apps, self.answers(tag="v0.7.0", upstream_date=upstream, ours=[old])), ["subs"])
+    # P-REL-36c
+    def test_P_REL_36c_an_app_with_two_bundles_of_one_owner_is_on_the_wanted_one_when_it_is_among_them(self):
+        # Stremio-TV-Ambient takes the ambient patches 0.3.5 and the subtitle patches 0.7.7 — both "Qutaiba-Khader/patches-…"
+        two = {"github:Qutaiba-Khader/stremio-ambient-patches": {"version": "latest", "include": [], "exclude": []},
+               "github:Qutaiba-Khader/stremio-subs-patches": {"version": "latest", "include": [], "exclude": []}}
+        app = entry(table="Stremio-TV-Ambient", name="Stremio TV Clone", patches=two)
+        notes = f"- 🟢 » Stremio TV Clone: [`1.12.1`]({DL}/t-subs/{TV_NEW}) <!-- patches: Qutaiba-Khader/patches-0.3.5.mpp,Qutaiba-Khader/patches-0.7.7.mpp -->\n"
+        rel = release("26.12.04-subs", [TV_NEW], body=notes)
+        src = "github:Qutaiba-Khader/stremio-ambient-patches"
+        self.assertEqual(matrix._apps_behind("subs", [app], src, "0.3.5", [rel]), [], "the wanted 0.3.5 is among its bundles")
+        self.assertEqual(matrix._apps_behind("subs", [app], src, "0.3.6", [rel]), ["Stremio-TV-Ambient"], "a newer ambient release is still found")
+        self.assertEqual(matrix._apps_behind("subs", [entry()], "github:Qutaiba-Khader/stremio-subs-patches", "0.7.7", [rel]), ["Stremio-TV"], "one own bundle: all must be the wanted one")
     # P-REL-36b
     def test_P_REL_36b_a_patch_release_the_last_build_missed_builds_at_once(self):
         # 2026-12-04: the patch release went out seconds before our release did, built on the older patches — its date is
