@@ -263,9 +263,15 @@ def check_builds_needed(force_all: bool = False) -> None:
                 if has_apps and (behind is None or behind or keyed):
                     brands_to_build.append(brand)
                     continue
-            # A retry at most once a day, so one app that cannot build does not rebuild its brand every run.
-            if behind and datetime.now(UTC) - datetime.fromisoformat(our_date) > RETRY_AFTER:
-                epr(f"Not on the wanted patches or version: {', '.join(behind)}: building brand '{brand}'")
+            # A retry at most once a day, so one app that cannot build does not rebuild its brand every run. When NONE of the
+            # brand's apps is on the wanted patches it is not an app that failed but a patch release the last build missed
+            # (2026-12-04: MorpheApp 2.5.0 published 26 s before our dev release built on 2.5.0-dev.12 went out, so its date
+            # looked older than ours): that builds at once.
+            judged = [a for a in entries_by_brand[brand] if not a.changelog_keywords]
+            missed = bool(behind) and len(behind) >= len(judged)
+            if behind and (missed or datetime.now(UTC) - datetime.fromisoformat(our_date) > RETRY_AFTER):
+                why = "none of its apps is on" if missed else "not on"
+                epr(f"{why} the wanted patches or version ({expected}): {', '.join(behind)}: building brand '{brand}'")
                 brands_to_build.append(brand)
         for brand, apps in entries_by_brand.items():
             if brand not in brands_to_build and any("stremio" in a.dl_urls for a in apps) and _stremio_needs_build(repo, brand, apps, net):

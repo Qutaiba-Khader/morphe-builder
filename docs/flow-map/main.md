@@ -44,6 +44,7 @@ One row per path, one test per row. The test's name or text holds the ID. "If it
 | P-REL-34 | release flow | a new patch release builds | as named | `test_P_REL_34_a_new_patch_release_builds` | src/core/apk_version.py, gen_site.py, verify_apk.py, release_check.py |
 | P-REL-35 | release flow | a new stremio version builds | as named | `test_P_REL_35_a_new_stremio_version_builds` | src/core/apk_version.py, gen_site.py, verify_apk.py, release_check.py |
 | P-REL-36 | release flow | a failed app is retried at most once a day | as named | `test_P_REL_36_a_failed_app_is_retried_at_most_once_a_day` | src/core/apk_version.py, gen_site.py, verify_apk.py, release_check.py |
+| P-REL-36b | release flow | a patch release the last build missed (published seconds before our release, every app on the older patches) builds at once | as named | `test_P_REL_36b_a_patch_release_the_last_build_missed_builds_at_once` | src/scripts/matrix.py |
 | P-REL-37 | release flow | a failed comparison starts nothing | as named | `test_P_REL_37_a_failed_comparison_starts_nothing` | src/core/apk_version.py, gen_site.py, verify_apk.py, release_check.py |
 | P-REL-38 | release flow | our newest release is found in any list order | as named | `test_P_REL_38_our_newest_release_is_found_in_any_list_order` | src/core/apk_version.py, gen_site.py, verify_apk.py, release_check.py |
 | P-REL-39 | release flow | expected bundle is what a build would use | as named | `test_P_REL_39_expected_bundle_is_what_a_build_would_use` | src/core/apk_version.py, gen_site.py, verify_apk.py, release_check.py |

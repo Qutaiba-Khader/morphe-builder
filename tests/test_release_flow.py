@@ -1068,12 +1068,26 @@ class Check(unittest.TestCase):
         self.assertEqual(self.run_check([entry()], self.answers(feed="1.12.2")), ["subs"])
     # P-REL-36
     def test_P_REL_36_a_failed_app_is_retried_at_most_once_a_day(self):
+        # two apps: the phone built on the new patches, the TV did not (it failed) — retried once a day, not every run
+        now = datetime.now(UTC)
+        notes = (f"- 🟢 » Stremio TV Clone: [`1.12.1`]({DL}/t-subs/{TV_NEW}) <!-- patches: Qutaiba-Khader/patches-0.6.0.mpp -->\n"
+                 f"- 🟢 » Stremio Phone Clone: [`2.5.1`]({DL}/t-subs/{PHONE_NEW}) <!-- patches: Qutaiba-Khader/patches-0.7.0.mpp -->\n")
+        at = lambda h: (now - timedelta(hours=h)).strftime("%Y-%m-%dT%H:%M:%SZ")  # noqa: E731
+        apps = [entry(), entry(table="Stremio-Phone", name="Stremio Phone Clone", urls={})]
+        upstream = at(40)
+        recent = release("t-subs", [TV_NEW, PHONE_NEW], published=at(2), body=notes)
+        old = release("t-subs", [TV_NEW, PHONE_NEW], published=at(30), body=notes)
+        self.assertEqual(self.run_check(apps, self.answers(tag="v0.7.0", upstream_date=upstream, ours=[recent])), [])
+        self.assertEqual(self.run_check(apps, self.answers(tag="v0.7.0", upstream_date=upstream, ours=[old])), ["subs"])
+    # P-REL-36b
+    def test_P_REL_36b_a_patch_release_the_last_build_missed_builds_at_once(self):
+        # 2026-12-04: the patch release went out seconds before our release did, built on the older patches — its date is
+        # older than ours, every app is on the old patches: not a failed app, a missed release
         now = datetime.now(UTC)
         recent = release("t-subs", [TV_NEW], published=(now - timedelta(hours=2)).strftime("%Y-%m-%dT%H:%M:%SZ"))
-        old = release("t-subs", [TV_NEW], published=(now - timedelta(hours=30)).strftime("%Y-%m-%dT%H:%M:%SZ"))
-        upstream = (now - timedelta(hours=40)).strftime("%Y-%m-%dT%H:%M:%SZ")
-        self.assertEqual(self.run_check([entry()], self.answers(tag="v0.7.0", upstream_date=upstream, ours=[recent])), [])
-        self.assertEqual(self.run_check([entry()], self.answers(tag="v0.7.0", upstream_date=upstream, ours=[old])), ["subs"])
+        upstream = (now - timedelta(hours=2, seconds=26)).strftime("%Y-%m-%dT%H:%M:%SZ")
+        self.assertEqual(self.run_check([entry()], self.answers(tag="v0.7.0", upstream_date=upstream, ours=[recent])), ["subs"])
+        self.assertEqual(self.run_check([entry()], self.answers(tag="v0.6.0", upstream_date=upstream, ours=[recent])), [], "on the wanted patches: nothing")
     # P-REL-37
     def test_P_REL_37_a_failed_comparison_starts_nothing(self):
         answers = self.answers()
