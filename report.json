@@ -1,6 +1,22 @@
 {
- "checked_at": "2026-12-05T20:50:23Z",
+ "checked_at": "2026-12-05T22:39:14Z",
  "offered": {
+  "stremio-phone": {
+   "version": "2.6.1",
+   "tag": "26.12.05-subs"
+  },
+  "stremio-tv": {
+   "version": "1.13.1",
+   "tag": "26.12.05-subs"
+  },
+  "stremio-tv-replace": {
+   "version": "1.13.1",
+   "tag": "26.12.05-subs"
+  },
+  "stremio-tv-ambient": {
+   "version": "1.13.1",
+   "tag": "26.12.05-ambient"
+  },
   "reddit-experimental": {
    "version": "2026.49.0",
    "tag": "26.12.05-morphe-dev"
@@ -8,18 +24,6 @@
   "youtube-experimental": {
    "version": "21.47.483",
    "tag": "26.12.05-morphe-dev"
-  },
-  "stremio-phone": {
-   "version": "2.6.1",
-   "tag": "26.12.04-subs"
-  },
-  "stremio-tv": {
-   "version": "1.13.1",
-   "tag": "26.12.04-subs"
-  },
-  "stremio-tv-replace": {
-   "version": "1.13.1",
-   "tag": "26.12.04-subs"
   },
   "reddit": {
    "version": "2026.40.0",
@@ -29,20 +33,11 @@
    "version": "21.35.448",
    "tag": "26.12.04-morphe"
   },
-  "stremio-tv-ambient": {
-   "version": "1.13.1",
-   "tag": "26.12.04-ambient"
-  },
   "tiktok": {
    "version": "47.4.3",
    "tag": "26.11.11-metra"
   }
  },
  "problems": [],
- "waiting": [
-  "stremio-phone: Qutaiba-Khader/stremio-subs-patches is at 0.7.8, we offer 0.7.7",
-  "stremio-tv-ambient: Qutaiba-Khader/stremio-ambient-patches is at 0.3.6, we offer 0.3.5",
-  "stremio-tv-replace: Qutaiba-Khader/stremio-subs-patches is at 0.7.8, we offer 0.7.7",
-  "stremio-tv: Qutaiba-Khader/stremio-subs-patches is at 0.7.8, we offer 0.7.7"
- ]
+ "waiting": []
 }
