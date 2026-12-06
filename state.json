@@ -1,14 +1,5 @@
 {
- "problems": {
-  "patches-behind:reddit-experimental": {
-   "first_seen": "2026-12-06T12:42:33Z",
-   "text": "reddit-experimental: MorpheApp/morphe-patches is at 2.6.0-dev.2, we offer 2.6.0-dev.1"
-  },
-  "patches-behind:youtube-experimental": {
-   "first_seen": "2026-12-06T12:42:33Z",
-   "text": "youtube-experimental: MorpheApp/morphe-patches is at 2.6.0-dev.2, we offer 2.6.0-dev.1"
-  }
- },
+ "problems": {},
  "offers": {
   "reddit": {
    "text": "2026.40.0.2.5.0",
@@ -16,7 +7,7 @@
    "package": "com.reddit.frontpage"
   },
   "reddit-experimental": {
-   "text": "2026.49.0.2.6.0.1",
+   "text": "2026.49.0.2.6.0.2",
    "version": "2026.49.0",
    "package": "com.reddit.frontpage.morphe"
   },
@@ -46,8 +37,8 @@
    "package": "app.morphe.android.youtube"
   },
   "youtube-experimental": {
-   "text": "21.47.483.2.6.0.1",
-   "version": "21.47.483",
+   "text": "21.49.124.2.6.0.2",
+   "version": "21.49.124",
    "package": "app.morphe.android.youtube.dev"
   },
   "stremio-tv-ambient": {
