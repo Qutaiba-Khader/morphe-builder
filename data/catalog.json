@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-05T12:54:10Z",
+  "generated": "2026-12-06T12:51:58Z",
   "cli": "morphe-desktop-2.6.3-all.jar",
   "sources": {
     "github:MorpheApp/morphe-patches@dev": {
-      "patch_count": 293,
+      "patch_count": 297,
       "universal_patches": [
         "Change installer source",
         "Clone app",
@@ -32,11 +32,11 @@
               "default": true
             },
             {
-              "name": "App refresh rate",
+              "name": "Animated artwork",
               "default": true
             },
             {
-              "name": "Apple Music animated artwork",
+              "name": "App refresh rate",
               "default": true
             },
             {
@@ -241,6 +241,10 @@
             },
             {
               "name": "Scrobbling",
+              "default": true
+            },
+            {
+              "name": "Settings assistant",
               "default": true
             },
             {
@@ -755,6 +759,10 @@
               "default": true
             },
             {
+              "name": "Settings assistant",
+              "default": true
+            },
+            {
               "name": "Settings menu filter",
               "default": true
             },
@@ -1150,6 +1158,10 @@
               "default": true
             },
             {
+              "name": "Settings assistant",
+              "default": true
+            },
+            {
               "name": "Settings in sidebar",
               "default": true
             },
@@ -1159,6 +1171,10 @@
             },
             {
               "name": "Show flairs in home feed",
+              "default": true
+            },
+            {
+              "name": "Snap feed scrolling",
               "default": true
             },
             {
@@ -1197,7 +1213,7 @@
         }
       },
       "url": "https://github.com/MorpheApp/morphe-patches",
-      "version": "v2.6.0-dev.1",
+      "version": "v2.6.0-dev.2",
       "spec": "dev",
       "used_by": [
         {
@@ -2441,7 +2457,7 @@
         }
       },
       "url": "https://github.com/Qutaiba-Khader/stremio-ambient-patches",
-      "version": "v0.3.5",
+      "version": "v0.3.6",
       "spec": "latest",
       "used_by": [
         {
@@ -2473,7 +2489,7 @@
         }
       },
       "url": "https://github.com/Qutaiba-Khader/stremio-subs-patches",
-      "version": "v0.7.7",
+      "version": "v0.7.8",
       "spec": "latest",
       "used_by": [
         {
