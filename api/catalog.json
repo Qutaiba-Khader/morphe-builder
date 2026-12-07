@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-06T12:51:58Z",
+  "generated": "2026-12-07T14:38:21Z",
   "cli": "morphe-desktop-2.6.3-all.jar",
   "sources": {
     "github:MorpheApp/morphe-patches@dev": {
-      "patch_count": 297,
+      "patch_count": 299,
       "universal_patches": [
         "Change installer source",
         "Clone app",
@@ -443,6 +443,10 @@
               "default": true
             },
             {
+              "name": "Disable post history",
+              "default": true
+            },
+            {
               "name": "Disable QUIC protocol",
               "default": true
             },
@@ -820,6 +824,10 @@
             },
             {
               "name": "Ungroup notifications",
+              "default": true
+            },
+            {
+              "name": "Video bookmarks",
               "default": true
             },
             {
@@ -1213,7 +1221,7 @@
         }
       },
       "url": "https://github.com/MorpheApp/morphe-patches",
-      "version": "v2.6.0-dev.2",
+      "version": "v2.6.0-dev.4",
       "spec": "dev",
       "used_by": [
         {
@@ -3549,16 +3557,20 @@
       ]
     },
     "github:crimera/piko": {
-      "patch_count": 140,
+      "patch_count": 201,
       "universal_patches": [],
       "packages": {
         "com.instagram.android": {
           "versions": [
-            "452.1.0.53.64"
+            "456.0.0.53.78"
           ],
           "patches": [
             {
               "name": "Add settings",
+              "default": true
+            },
+            {
+              "name": "Change app icon",
               "default": true
             },
             {
@@ -3571,6 +3583,10 @@
             },
             {
               "name": "Copy comment",
+              "default": true
+            },
+            {
+              "name": "Custom emoji font",
               "default": true
             },
             {
@@ -3646,6 +3662,10 @@
               "default": true
             },
             {
+              "name": "Disable swipe-up quick reactions",
+              "default": true
+            },
+            {
               "name": "Disable typing status",
               "default": true
             },
@@ -3699,6 +3719,10 @@
             },
             {
               "name": "Hide notes tray",
+              "default": true
+            },
+            {
+              "name": "Hide Reels comment bar",
               "default": true
             },
             {
@@ -3770,6 +3794,10 @@
               "default": true
             },
             {
+              "name": "Pause Reels watch history",
+              "default": true
+            },
+            {
               "name": "Recommended flags",
               "default": true
             },
@@ -3795,6 +3823,10 @@
             },
             {
               "name": "Save media comment",
+              "default": true
+            },
+            {
+              "name": "Send keyboard GIFs",
               "default": true
             },
             {
@@ -3825,6 +3857,10 @@
         },
         "com.twitter.android": {
           "versions": [
+            "12.48.1-prod.01",
+            "12.47.0-prod.01",
+            "12.46.1-prod.01",
+            "12.45.1-prod.01",
             "12.19.1-release.0"
           ],
           "patches": [
@@ -3965,6 +4001,10 @@
               "default": false
             },
             {
+              "name": "Fix 20 photos support",
+              "default": true
+            },
+            {
               "name": "Force enable translate",
               "default": true
             },
@@ -4069,6 +4109,218 @@
               "default": true
             },
             {
+              "name": "NewX: Browse tweet object",
+              "default": false
+            },
+            {
+              "name": "NewX: Client-side bookmark folders",
+              "default": true
+            },
+            {
+              "name": "NewX: Clone",
+              "default": false
+            },
+            {
+              "name": "NewX: Crash logs",
+              "default": true
+            },
+            {
+              "name": "NewX: Custom font",
+              "default": true
+            },
+            {
+              "name": "NewX: Custom sharing domain",
+              "default": true
+            },
+            {
+              "name": "NewX: Customize drawer items",
+              "default": true
+            },
+            {
+              "name": "NewX: Customize inline actions",
+              "default": true
+            },
+            {
+              "name": "NewX: Customize media menu items",
+              "default": true
+            },
+            {
+              "name": "NewX: Customize navigation bar",
+              "default": true
+            },
+            {
+              "name": "NewX: Customize post menu items",
+              "default": true
+            },
+            {
+              "name": "NewX: Customize profile tabs",
+              "default": true
+            },
+            {
+              "name": "NewX: Customize timeline tabs",
+              "default": true
+            },
+            {
+              "name": "NewX: Disable automatic timeline refresh",
+              "default": true
+            },
+            {
+              "name": "NewX: Disable blur effects",
+              "default": true
+            },
+            {
+              "name": "NewX: Disable video player scrolling",
+              "default": true
+            },
+            {
+              "name": "NewX: Enable quality-of-life feature flags",
+              "default": true
+            },
+            {
+              "name": "NewX: Feature switch overrides",
+              "default": true
+            },
+            {
+              "name": "NewX: Filter For You by topic",
+              "default": true
+            },
+            {
+              "name": "NewX: Filter posts by keyword",
+              "default": true
+            },
+            {
+              "name": "NewX: Gallery profile Photos tab",
+              "default": true
+            },
+            {
+              "name": "NewX: Hide AI-generated posts",
+              "default": true
+            },
+            {
+              "name": "NewX: Hide compose button",
+              "default": true
+            },
+            {
+              "name": "NewX: Hide Discover more",
+              "default": true
+            },
+            {
+              "name": "NewX: Hide new posts pill",
+              "default": true
+            },
+            {
+              "name": "NewX: Hide post author actions",
+              "default": true
+            },
+            {
+              "name": "NewX: Hide post dividers",
+              "default": false
+            },
+            {
+              "name": "NewX: Hide post reply bar",
+              "default": true
+            },
+            {
+              "name": "NewX: Hide posts by verified account type",
+              "default": true
+            },
+            {
+              "name": "NewX: Hide premium upsell",
+              "default": true
+            },
+            {
+              "name": "NewX: Hide Spaces bar",
+              "default": true
+            },
+            {
+              "name": "NewX: Hide timeline tabs bar",
+              "default": true
+            },
+            {
+              "name": "NewX: Hide Videos for you",
+              "default": true
+            },
+            {
+              "name": "NewX: Hide who to follow",
+              "default": true
+            },
+            {
+              "name": "NewX: Inline download button",
+              "default": true
+            },
+            {
+              "name": "NewX: Open canonical URLs",
+              "default": true
+            },
+            {
+              "name": "NewX: Permanent share links",
+              "default": true
+            },
+            {
+              "name": "NewX: Redirect downloads to chosen folder",
+              "default": true
+            },
+            {
+              "name": "NewX: Remove ads",
+              "default": true
+            },
+            {
+              "name": "NewX: Remove share tracking parameters",
+              "default": true
+            },
+            {
+              "name": "NewX: Restore pinned home tab",
+              "default": true
+            },
+            {
+              "name": "NewX: Restore timeline position",
+              "default": true
+            },
+            {
+              "name": "NewX: Restore Twitter branding",
+              "default": false
+            },
+            {
+              "name": "NewX: Server error logging",
+              "default": false
+            },
+            {
+              "name": "NewX: Set default media tab",
+              "default": true
+            },
+            {
+              "name": "NewX: Set default profile post sorting",
+              "default": true
+            },
+            {
+              "name": "NewX: Set default reply sorting",
+              "default": true
+            },
+            {
+              "name": "NewX: Show poll results",
+              "default": true
+            },
+            {
+              "name": "NewX: Show sensitive media",
+              "default": true
+            },
+            {
+              "name": "NewX: Theme",
+              "default": true
+            },
+            {
+              "name": "NewX: Translator",
+              "default": true
+            },
+            {
+              "name": "NewX: Unlock color customization",
+              "default": true
+            },
+            {
+              "name": "NewX: Unlock downloads",
+              "default": true
+            },
+            {
               "name": "No shortened URL",
               "default": true
             },
@@ -4125,6 +4377,10 @@
               "default": true
             },
             {
+              "name": "Spoof client version",
+              "default": true
+            },
+            {
               "name": "Support external downloader",
               "default": true
             }
@@ -4132,7 +4388,7 @@
         }
       },
       "url": "https://github.com/crimera/piko",
-      "version": "v3.11.1",
+      "version": "v3.12.0",
       "spec": "latest",
       "used_by": [
         {
