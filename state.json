@@ -1,5 +1,10 @@
 {
- "problems": {},
+ "problems": {
+  "feed-behind:stremio-tv-ambient": {
+   "first_seen": "2026-12-07T22:45:34Z",
+   "text": "stremio-tv-ambient: Stremio publishes 1.14.0, we offer 1.13.1"
+  }
+ },
  "offers": {
   "reddit": {
    "text": "2026.40.0.2.5.0",
@@ -12,18 +17,18 @@
    "package": "com.reddit.frontpage.morphe"
   },
   "stremio-phone": {
-   "text": "2.6.1.0.7.8",
-   "version": "2.6.1",
+   "text": "2.7.0.0.7.8",
+   "version": "2.7.0",
    "package": "com.stremio.one.subs.phone"
   },
   "stremio-tv": {
-   "text": "1.13.1.0.7.8",
-   "version": "1.13.1",
+   "text": "1.14.0.0.7.8",
+   "version": "1.14.0",
    "package": "com.stremio.one.subs"
   },
   "stremio-tv-replace": {
-   "text": "1.13.1.0.7.8",
-   "version": "1.13.1",
+   "text": "1.14.0.0.7.8",
+   "version": "1.14.0",
    "package": "com.stremio.one"
   },
   "tiktok": {

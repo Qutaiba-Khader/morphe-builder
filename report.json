@@ -1,6 +1,18 @@
 {
- "checked_at": "2026-12-07T14:40:08Z",
+ "checked_at": "2026-12-07T22:45:34Z",
  "offered": {
+  "stremio-phone": {
+   "version": "2.7.0",
+   "tag": "26.12.07-subs"
+  },
+  "stremio-tv": {
+   "version": "1.14.0",
+   "tag": "26.12.07-subs"
+  },
+  "stremio-tv-replace": {
+   "version": "1.14.0",
+   "tag": "26.12.07-subs"
+  },
   "reddit-experimental": {
    "version": "2026.49.0",
    "tag": "26.12.07-morphe-dev"
@@ -8,18 +20,6 @@
   "youtube-experimental": {
    "version": "21.49.124",
    "tag": "26.12.07-morphe-dev"
-  },
-  "stremio-phone": {
-   "version": "2.6.1",
-   "tag": "26.12.05-subs"
-  },
-  "stremio-tv": {
-   "version": "1.13.1",
-   "tag": "26.12.05-subs"
-  },
-  "stremio-tv-replace": {
-   "version": "1.13.1",
-   "tag": "26.12.05-subs"
   },
   "stremio-tv-ambient": {
    "version": "1.13.1",
@@ -39,5 +39,7 @@
   }
  },
  "problems": [],
- "waiting": []
+ "waiting": [
+  "stremio-tv-ambient: Stremio publishes 1.14.0, we offer 1.13.1"
+ ]
 }
