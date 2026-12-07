@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T22:44:27Z",
+  "generated": "2026-12-07T22:54:48Z",
   "repo": "Qutaiba-Khader/morphe-builder",
   "id": "youtube-experimental",
   "name": "YouTube Experimental",
@@ -27,7 +27,7 @@
           "arch": "all",
           "size": 155429314,
           "sha256": "2510eb44be3a5fccc06cef0ce8e28c718ef160d0fac9bf6a36e8b6de4f03265b",
-          "downloads": 15,
+          "downloads": 24,
           "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.12.07-morphe-dev/youtube-experimental-morphe-dev-v21.49.124-all.apk",
           "name": "youtube-experimental-morphe-dev-v21.49.124-all.apk"
         }

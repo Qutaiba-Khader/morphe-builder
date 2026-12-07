@@ -1,11 +1,48 @@
 {
-  "generated": "2026-12-07T22:44:27Z",
+  "generated": "2026-12-07T22:54:48Z",
   "repo": "Qutaiba-Khader/morphe-builder",
   "id": "stremio-tv-ambient",
   "name": "Stremio TV Ambient",
   "package": "com.stremio.one.ambient",
   "brand": "ambient",
   "builds": [
+    {
+      "version": "1.14.0",
+      "tag": "26.12.07-ambient",
+      "published": "2026-12-07T22:53:33Z",
+      "prerelease": false,
+      "release_url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/tag/26.12.07-ambient",
+      "patches": [
+        {
+          "file": "Qutaiba-Khader/patches-0.3.6.mpp",
+          "version": "0.3.6"
+        },
+        {
+          "file": "Qutaiba-Khader/patches-0.7.8.mpp",
+          "version": "0.7.8"
+        },
+        {
+          "file": "MorpheApp/patches-2.5.0.mpp",
+          "version": "2.5.0"
+        }
+      ],
+      "cli": {
+        "file": "MorpheApp/morphe-desktop-2.6.3-all.jar",
+        "version": "2.6.3"
+      },
+      "files": [
+        {
+          "arch": "armeabi-v7a",
+          "size": 75023985,
+          "sha256": "84a2b7dccd69d5499fe9dc39004675971b901d93cf0f4edb1998b9b9082aa42b",
+          "downloads": 0,
+          "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.12.07-ambient/stremio-tv-ambient-ambient-v1.14.0-armeabi-v7a.apk",
+          "name": "stremio-tv-ambient-ambient-v1.14.0-armeabi-v7a.apk"
+        }
+      ],
+      "rebuilds": 1,
+      "update_version": "1.14.0.0.3.6"
+    },
     {
       "version": "1.13.1",
       "tag": "26.12.05-ambient",
@@ -35,13 +72,12 @@
           "arch": "armeabi-v7a",
           "size": 74860145,
           "sha256": "b1cba7d936aac4ca82f568eb5062d97651bac2efa4a5447ed5794ece017f90f2",
-          "downloads": 66,
+          "downloads": 75,
           "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.12.05-ambient/stremio-tv-ambient-ambient-v1.13.1-armeabi-v7a.apk",
           "name": "stremio-tv-ambient-ambient-v1.13.1-armeabi-v7a.apk"
         }
       ],
-      "rebuilds": 11,
-      "update_version": "1.13.1.0.3.6"
+      "rebuilds": 11
     },
     {
       "version": "1.13.0",
