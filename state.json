@@ -1,10 +1,5 @@
 {
- "problems": {
-  "feed-behind:stremio-tv-ambient": {
-   "first_seen": "2026-12-07T22:45:34Z",
-   "text": "stremio-tv-ambient: Stremio publishes 1.14.0, we offer 1.13.1"
-  }
- },
+ "problems": {},
  "offers": {
   "reddit": {
    "text": "2026.40.0.2.5.0",
@@ -47,8 +42,8 @@
    "package": "app.morphe.android.youtube.dev"
   },
   "stremio-tv-ambient": {
-   "text": "1.13.1.0.3.6",
-   "version": "1.13.1",
+   "text": "1.14.0.0.3.6",
+   "version": "1.14.0",
    "package": "com.stremio.one.ambient"
   }
  }
