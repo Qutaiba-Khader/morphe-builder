@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-07T14:38:21Z",
+  "generated": "2026-12-08T15:09:15Z",
   "cli": "morphe-desktop-2.6.3-all.jar",
   "sources": {
     "github:MorpheApp/morphe-patches@dev": {
-      "patch_count": 299,
+      "patch_count": 300,
       "universal_patches": [
         "Change installer source",
         "Clone app",
@@ -400,6 +400,10 @@
             },
             {
               "name": "Custom player overlay opacity",
+              "default": true
+            },
+            {
+              "name": "Daily video limit",
               "default": true
             },
             {
@@ -1221,7 +1225,7 @@
         }
       },
       "url": "https://github.com/MorpheApp/morphe-patches",
-      "version": "v2.6.0-dev.4",
+      "version": "v2.6.0-dev.6",
       "spec": "dev",
       "used_by": [
         {
