@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-08T15:09:15Z",
+  "generated": "2026-12-09T17:36:29Z",
   "cli": "morphe-desktop-2.6.3-all.jar",
   "sources": {
     "github:MorpheApp/morphe-patches@dev": {
-      "patch_count": 300,
+      "patch_count": 303,
       "universal_patches": [
         "Change installer source",
         "Clone app",
@@ -133,6 +133,10 @@
             },
             {
               "name": "GmsCore support",
+              "default": true
+            },
+            {
+              "name": "Gradient effects",
               "default": true
             },
             {
@@ -475,6 +479,10 @@
               "default": true
             },
             {
+              "name": "Discord Rich Presence",
+              "default": true
+            },
+            {
               "name": "Double tap to seek",
               "default": true
             },
@@ -700,6 +708,10 @@
             },
             {
               "name": "Playlist button",
+              "default": true
+            },
+            {
+              "name": "Playlist cleanup",
               "default": true
             },
             {
@@ -958,11 +970,7 @@
               "default": true
             },
             {
-              "name": "Download all from gallery",
-              "default": true
-            },
-            {
-              "name": "Download location",
+              "name": "Downloads",
               "default": true
             },
             {
@@ -1186,6 +1194,10 @@
               "default": true
             },
             {
+              "name": "Show post text in feed",
+              "default": true
+            },
+            {
               "name": "Snap feed scrolling",
               "default": true
             },
@@ -1225,7 +1237,7 @@
         }
       },
       "url": "https://github.com/MorpheApp/morphe-patches",
-      "version": "v2.6.0-dev.6",
+      "version": "v2.6.0-dev.7",
       "spec": "dev",
       "used_by": [
         {
