@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-09T06:24:06Z",
+ "checked_at": "2026-12-09T11:25:27Z",
  "offered": {
   "reddit-experimental": {
    "version": "2026.49.0",
@@ -39,5 +39,8 @@
   }
  },
  "problems": [],
- "waiting": []
+ "waiting": [
+  "reddit-experimental: MorpheApp/morphe-patches is at 2.6.0-dev.7, we offer 2.6.0-dev.6",
+  "youtube-experimental: MorpheApp/morphe-patches is at 2.6.0-dev.7, we offer 2.6.0-dev.6"
+ ]
 }
