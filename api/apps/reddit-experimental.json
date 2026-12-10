@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T17:37:06Z",
+  "generated": "2026-12-10T00:36:00Z",
   "repo": "Qutaiba-Khader/morphe-builder",
   "id": "reddit-experimental",
   "name": "Reddit Experimental",
@@ -8,14 +8,14 @@
   "builds": [
     {
       "version": "2026.49.0",
-      "tag": "26.12.08-morphe-dev",
-      "published": "2026-12-08T21:44:11Z",
+      "tag": "26.12.10-morphe-dev",
+      "published": "2026-12-10T00:34:46Z",
       "prerelease": true,
-      "release_url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/tag/26.12.08-morphe-dev",
+      "release_url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/tag/26.12.10-morphe-dev",
       "patches": [
         {
-          "file": "MorpheApp/patches-2.6.0-dev.6.mpp",
-          "version": "2.6.0-dev.6"
+          "file": "MorpheApp/patches-2.6.0-dev.7.mpp",
+          "version": "2.6.0-dev.7"
         }
       ],
       "cli": {
@@ -25,15 +25,15 @@
       "files": [
         {
           "arch": "all",
-          "size": 94699664,
-          "sha256": "5adb9636f902b646916be31ecfa59a9631ebb936960802dedf380409395341c5",
-          "downloads": 26,
-          "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.12.08-morphe-dev/reddit-experimental-morphe-dev-v2026.49.0-all.apk",
+          "size": 94695543,
+          "sha256": "fa304a343081408d1f98be1b79a7c3b5ddae1ee0039553c8de2ae464d119255d",
+          "downloads": 0,
+          "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.12.10-morphe-dev/reddit-experimental-morphe-dev-v2026.49.0-all.apk",
           "name": "reddit-experimental-morphe-dev-v2026.49.0-all.apk"
         }
       ],
-      "rebuilds": 5,
-      "update_version": "2026.49.0.2.6.0.6"
+      "rebuilds": 6,
+      "update_version": "2026.49.0.2.6.0.7"
     },
     {
       "version": "2026.48.0",

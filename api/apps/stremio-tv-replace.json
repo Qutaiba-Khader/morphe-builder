@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T17:37:06Z",
+  "generated": "2026-12-10T00:36:00Z",
   "repo": "Qutaiba-Khader/morphe-builder",
   "id": "stremio-tv-replace",
   "name": "Stremio TV Replacement",
@@ -27,7 +27,7 @@
           "arch": "armeabi-v7a",
           "size": 74274302,
           "sha256": "d091ff7a7fe1345179728d3085eeb59e7ac4b05f5971940e5666e5b21e630b6f",
-          "downloads": 77,
+          "downloads": 83,
           "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.12.07-subs/stremio-tv-replacement-subs-v1.14.0-armeabi-v7a.apk",
           "name": "stremio-tv-replacement-subs-v1.14.0-armeabi-v7a.apk"
         }

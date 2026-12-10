@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T17:37:06Z",
+  "generated": "2026-12-10T00:36:00Z",
   "repo": "Qutaiba-Khader/morphe-builder",
   "id": "stremio-tv-ambient",
   "name": "Stremio TV Ambient",
@@ -35,7 +35,7 @@
           "arch": "armeabi-v7a",
           "size": 75023985,
           "sha256": "84a2b7dccd69d5499fe9dc39004675971b901d93cf0f4edb1998b9b9082aa42b",
-          "downloads": 67,
+          "downloads": 73,
           "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.12.07-ambient/stremio-tv-ambient-ambient-v1.14.0-armeabi-v7a.apk",
           "name": "stremio-tv-ambient-ambient-v1.14.0-armeabi-v7a.apk"
         }

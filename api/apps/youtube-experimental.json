@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T17:37:06Z",
+  "generated": "2026-12-10T00:36:00Z",
   "repo": "Qutaiba-Khader/morphe-builder",
   "id": "youtube-experimental",
   "name": "YouTube Experimental",
@@ -8,14 +8,14 @@
   "builds": [
     {
       "version": "21.49.124",
-      "tag": "26.12.08-morphe-dev",
-      "published": "2026-12-08T21:44:11Z",
+      "tag": "26.12.10-morphe-dev",
+      "published": "2026-12-10T00:34:46Z",
       "prerelease": true,
-      "release_url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/tag/26.12.08-morphe-dev",
+      "release_url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/tag/26.12.10-morphe-dev",
       "patches": [
         {
-          "file": "MorpheApp/patches-2.6.0-dev.6.mpp",
-          "version": "2.6.0-dev.6"
+          "file": "MorpheApp/patches-2.6.0-dev.7.mpp",
+          "version": "2.6.0-dev.7"
         }
       ],
       "cli": {
@@ -25,15 +25,15 @@
       "files": [
         {
           "arch": "all",
-          "size": 155555865,
-          "sha256": "0fc1ed0ecd243835e00a8d003be29e725d912f5be31bdd736b7743458f4a4708",
-          "downloads": 26,
-          "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.12.08-morphe-dev/youtube-experimental-morphe-dev-v21.49.124-all.apk",
+          "size": 155744572,
+          "sha256": "d1b8c2fb35eb24c7742a48a0861735240784c2c442816ae405ad10df4a4870e9",
+          "downloads": 0,
+          "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.12.10-morphe-dev/youtube-experimental-morphe-dev-v21.49.124-all.apk",
           "name": "youtube-experimental-morphe-dev-v21.49.124-all.apk"
         }
       ],
-      "rebuilds": 3,
-      "update_version": "21.49.124.2.6.0.6"
+      "rebuilds": 4,
+      "update_version": "21.49.124.2.6.0.7"
     },
     {
       "version": "21.47.483",
