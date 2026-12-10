@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T17:36:29Z",
+  "generated": "2026-12-10T19:12:15Z",
   "cli": "morphe-desktop-2.6.3-all.jar",
   "sources": {
     "github:MorpheApp/morphe-patches@dev": {
@@ -15,7 +15,6 @@
         "com.google.android.apps.youtube.music": {
           "versions": [
             "9.35.54",
-            "9.30.53",
             "9.15.51"
           ],
           "patches": [
@@ -37,6 +36,10 @@
             },
             {
               "name": "App refresh rate",
+              "default": true
+            },
+            {
+              "name": "Casting",
               "default": true
             },
             {
@@ -268,10 +271,6 @@
               "default": false
             },
             {
-              "name": "Sonos Cast",
-              "default": true
-            },
-            {
               "name": "SoundProof",
               "default": true
             },
@@ -304,7 +303,6 @@
         "com.google.android.youtube": {
           "versions": [
             "21.35.448",
-            "21.30.216",
             "21.28.208",
             "21.23.492",
             "20.26.46"
@@ -871,7 +869,6 @@
         "com.reddit.frontpage": {
           "versions": [
             "2026.40.0",
-            "2026.37.0",
             "2026.24.0",
             "2026.10.0",
             "2024.02.0"
@@ -1237,7 +1234,7 @@
         }
       },
       "url": "https://github.com/MorpheApp/morphe-patches",
-      "version": "v2.6.0-dev.7",
+      "version": "v2.6.0-dev.9",
       "spec": "dev",
       "used_by": [
         {
