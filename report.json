@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-11T11:27:05Z",
+ "checked_at": "2026-12-11T15:08:48Z",
  "offered": {
   "reddit-experimental": {
    "version": "2026.50.0",
@@ -39,5 +39,10 @@
   }
  },
  "problems": [],
- "waiting": []
+ "waiting": [
+  "stremio-phone: Stremio publishes 2.7.1, we offer 2.7.0",
+  "stremio-tv-ambient: Stremio publishes 1.14.1, we offer 1.14.0",
+  "stremio-tv-replace: Stremio publishes 1.14.1, we offer 1.14.0",
+  "stremio-tv: Stremio publishes 1.14.1, we offer 1.14.0"
+ ]
 }
