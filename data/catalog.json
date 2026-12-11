@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-10T19:12:15Z",
-  "cli": "morphe-desktop-2.6.3-all.jar",
+  "generated": "2026-12-11T20:26:03Z",
+  "cli": "morphe-desktop-2.7.0-all.jar",
   "sources": {
     "github:MorpheApp/morphe-patches@dev": {
-      "patch_count": 303,
+      "patch_count": 306,
       "universal_patches": [
         "Change installer source",
         "Clone app",
@@ -542,6 +542,10 @@
             },
             {
               "name": "Glass menus",
+              "default": true
+            },
+            {
+              "name": "Glass thumbnail badges",
               "default": true
             },
             {
@@ -1163,6 +1167,10 @@
               "default": true
             },
             {
+              "name": "Rounded post cards",
+              "default": true
+            },
+            {
               "name": "Sanitize sharing links",
               "default": true
             },
@@ -1207,6 +1215,10 @@
               "default": true
             },
             {
+              "name": "Subreddit filters",
+              "default": true
+            },
+            {
               "name": "Swipe up for comments",
               "default": true
             },
@@ -1234,7 +1246,7 @@
         }
       },
       "url": "https://github.com/MorpheApp/morphe-patches",
-      "version": "v2.6.0-dev.9",
+      "version": "v2.6.0-dev.10",
       "spec": "dev",
       "used_by": [
         {
