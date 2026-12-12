@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-12T22:10:48Z",
+ "checked_at": "2026-12-12T22:17:25Z",
  "offered": {
   "stremio-phone": {
    "version": "2.7.1",
@@ -39,7 +39,5 @@
   }
  },
  "problems": [],
- "waiting": [
-  "stremio-tv-ambient: Qutaiba-Khader/stremio-ambient-patches is at 0.3.7, we offer 0.3.6"
- ]
+ "waiting": []
 }
