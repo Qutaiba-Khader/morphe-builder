@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-12T09:52:16Z",
-  "data_generated": "2026-12-11T20:26:25Z",
+  "generated": "2026-12-12T19:15:45Z",
+  "data_generated": "2026-12-12T19:15:34Z",
   "source": {
     "repo": "nvbangg/awesome-morphe",
     "url": "https://github.com/nvbangg/awesome-morphe",
@@ -8,7 +8,7 @@
     "license": "MIT",
     "site": "https://awesome-morphe.vercel.app"
   },
-  "patch_sources": 901,
+  "patch_sources": 905,
   "apps": [
     {
       "package": "__universal__",
@@ -413,6 +413,18 @@
       "built_here": []
     },
     {
+      "package": "com.androxus.touchthenotch",
+      "file": "api/community/apps/com.androxus.touchthenotch.json",
+      "name": "Action Notch",
+      "icon": "https://play-lh.googleusercontent.com/WY343VRffxv-RjDKft4MeqGraZUQrkiYBsM3SGwJTL5nT-l3h851nlaYae8imAP6RyAe49jqezOcqFkhsOlFHA=s128-rw",
+      "category": "Tools",
+      "sources": 1,
+      "top": [
+        "RimiPatches"
+      ],
+      "built_here": []
+    },
+    {
       "package": "be.persgroep.android.news.mobilead",
       "file": "api/community/apps/be.persgroep.android.news.mobilead.json",
       "name": "AD",
@@ -568,7 +580,7 @@
       "name": "Advanced Download Manager",
       "icon": "https://play-lh.googleusercontent.com/E_HmG2bArUd4Ke1sVW7uUmFicY0UENJcVBAVqnHp_SLfF7qCuv_n_klf-Jl37KlWbE39J8Svc6lx4vUENt4ayBw=s128-rw",
       "category": "Tools",
-      "sources": 4,
+      "sources": 5,
       "top": [
         "Hooman",
         "Loki",
@@ -609,18 +621,6 @@
       "sources": 1,
       "top": [
         "Aidan"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "com.medprescricao",
-      "file": "api/community/apps/com.medprescricao.json",
-      "name": "Afya Whitebook",
-      "icon": "https://play-lh.googleusercontent.com/a-_HQllWg-c4aJW9JUZ7F92RtITRHqethIob3Ml9s5gIE297AMtipzArbzwEBsg-J-UPcGiYqC2rDXV8Ay2RXQ=s128-rw",
-      "category": "Medical",
-      "sources": 1,
-      "top": [
-        "ColfF"
       ],
       "built_here": []
     },
@@ -1270,6 +1270,18 @@
       "built_here": []
     },
     {
+      "package": "com.androxus.batterymeter",
+      "file": "api/community/apps/com.androxus.batterymeter.json",
+      "name": "AmpereFlow: Battery Charging",
+      "icon": "https://play-lh.googleusercontent.com/RgWhAMavZTEpzyVDqG2OcPrQhOHmcK7TR2UYG5-9Ig7F7Cns9YTx7-TviTDYpQVtZxlLGh8M8EC5kh5RuWP5UQ=s128-rw",
+      "category": "Tools",
+      "sources": 1,
+      "top": [
+        "RimiPatches"
+      ],
+      "built_here": []
+    },
+    {
       "package": "com.techyonic.textbasedrpg",
       "file": "api/community/apps/com.techyonic.textbasedrpg.json",
       "name": "An Elmwood Trail",
@@ -1396,7 +1408,7 @@
       "package": "com.rovio.angrybirds",
       "file": "api/community/apps/com.rovio.angrybirds.json",
       "name": "Angry Birds Classic",
-      "icon": "",
+      "icon": "https://image.winudf.com/v2/image1/Y29tLnJvdmlvLmFuZ3J5YmlyZHNfaWNvbl8xNTU0OTk0ODg3XzA4NA/icon.png?w=128&fakeurl=1",
       "category": "",
       "sources": 1,
       "top": [
@@ -2227,7 +2239,7 @@
       "package": "com.aurora.store",
       "file": "api/community/apps/com.aurora.store.json",
       "name": "Aurora Store",
-      "icon": "",
+      "icon": "https://raw.githubusercontent.com/AuroraOSS/AuroraStore/HEAD/fastlane/metadata/android/en-US/images/icon.png",
       "category": "",
       "sources": 1,
       "top": [
@@ -2275,7 +2287,7 @@
       "package": "net.noople.autotransfer.lite",
       "file": "api/community/apps/net.noople.autotransfer.lite.json",
       "name": "Auto Transfer",
-      "icon": "",
+      "icon": "https://image.winudf.com/v2/image1/bmV0Lm5vb3BsZS5hdXRvdHJhbnNmZXIubGl0ZV9pY29uXzE1NjMwOTE5NjhfMDUy/icon.png?w=128&fakeurl=1",
       "category": "",
       "sources": 1,
       "top": [
@@ -2713,7 +2725,7 @@
       "package": "ir.nasim",
       "file": "api/community/apps/ir.nasim.json",
       "name": "Bale",
-      "icon": "",
+      "icon": "https://image.winudf.com/v2/image1/aXIubmFzaW1faWNvbl8xNTUzNzg3ODg5XzA4Ng/icon.png?w=128&fakeurl=1",
       "category": "",
       "sources": 1,
       "top": [
@@ -2863,7 +2875,7 @@
       "package": "com.sumyapplications.bluetooth.earphone",
       "file": "api/community/apps/com.sumyapplications.bluetooth.earphone.json",
       "name": "BatteryPods",
-      "icon": "https://play-lh.googleusercontent.com/JX6vKXernce59eCJ033qXWqu3NDryxBp4Y_TuuCn3A9oWq_I_hL06FJQK1gYNOVrkOVr-cevOm04VREtBAVXtg=s128-rw",
+      "icon": "https://play-lh.googleusercontent.com/Iq8kWjCCnecrWi5X58O-0_xGqJdCjjQsbT2e6M0FT4bv15vdFY7KpY2hbasWAS9iErT7k5Xf0kCpWVT8ZPN-Cs8=s128-rw",
       "category": "Music & Audio",
       "sources": 1,
       "top": [
@@ -3652,10 +3664,9 @@
       "name": "BoldVoice",
       "icon": "https://play-lh.googleusercontent.com/aI9iST-qg6yYNkWYnxBzvuG4lqV-QymRJCBswy3AXNJP1URYOe4OyZaLXB62k6KOLKtnrCRH9vlCc6HAJCTl6A=s128-rw",
       "category": "Education",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
-        "BadFella"
+        "Doom"
       ],
       "built_here": []
     },
@@ -3889,8 +3900,8 @@
       "category": "Communication",
       "sources": 8,
       "top": [
-        "bufferk",
         "Heval",
+        "bufferk",
         "Brave and universal"
       ],
       "built_here": []
@@ -4122,8 +4133,8 @@
       "sources": 4,
       "top": [
         "Hoodles",
-        "Trimpsuz",
-        "hakim Letterboxd"
+        "kasimeka",
+        "Trimpsuz"
       ],
       "built_here": []
     },
@@ -6571,7 +6582,7 @@
       "name": "Discord",
       "icon": "https://play-lh.googleusercontent.com/w2DdjDHGSj3DQElQQM0_J3PsNsALS-WD3CBeH0aXOYceR-F3aT02gFonhoFzz-Tc9ec8Dx9cLqh48-tzIFcP=s128-rw",
       "category": "Communication",
-      "sources": 10,
+      "sources": 11,
       "top": [
         "Bettercord",
         "Nich87",
@@ -7925,7 +7936,7 @@
       "package": "com.fctv77.app",
       "file": "api/community/apps/com.fctv77.app.json",
       "name": "FCTV33",
-      "icon": "",
+      "icon": "https://www.metatvapk.com/wp-content/uploads/2025/10/FCTV33-Icon-N4AC.png",
       "category": "",
       "sources": 1,
       "top": [
@@ -7942,18 +7953,6 @@
       "sources": 1,
       "top": [
         "hxreborn"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "com.nononsenseapps.feeder",
-      "file": "api/community/apps/com.nononsenseapps.feeder.json",
-      "name": "Feeder",
-      "icon": "https://play-lh.googleusercontent.com/HYZ9kNe4jBtnNLV8FmFVE7WeOIL0wiXarEZqCsoCstIdBZI1-9YO2h7AgOvfjLFJoSrnHAmGeNcJ4GbpCeOG8w=s128-rw",
-      "category": "",
-      "sources": 1,
-      "top": [
-        "Penguin"
       ],
       "built_here": []
     },
@@ -8681,6 +8680,18 @@
       "built_here": []
     },
     {
+      "package": "com.foxit.mobile.pdf.lite",
+      "file": "api/community/apps/com.foxit.mobile.pdf.lite.json",
+      "name": "Foxit PDF Editor",
+      "icon": "https://play-lh.googleusercontent.com/FlxJ1nPxOLWPqiNAVh54NWHT0J7lxizvtYgtNyHQOjjV15rIcxm53eAfE6kOQMAcvfI76l0BFcPwEdXkbkT1qA=s128-rw",
+      "category": "Productivity",
+      "sources": 1,
+      "top": [
+        "HaiGH-Space"
+      ],
+      "built_here": []
+    },
+    {
       "package": "com.fengiiley.frlegends",
       "file": "api/community/apps/com.fengiiley.frlegends.json",
       "name": "FR Legends",
@@ -9023,7 +9034,7 @@
       "name": "Gboard",
       "icon": "https://play-lh.googleusercontent.com/J4vZ82VsZjnsRsI6ckQFXlO36_52QJerqG5-HfLgHffS34I4EfoAFfNdbf6s4wBAsUEf8DOJVEDEHh5tzWbrnA=s128-rw",
       "category": "Tools",
-      "sources": 44,
+      "sources": 46,
       "top": [
         "PixelBoard",
         "Gboard",
@@ -9147,7 +9158,7 @@
       "package": "com.miui.miwallpaper.geometry",
       "file": "api/community/apps/com.miui.miwallpaper.geometry.json",
       "name": "Geometry Super Wallpaper",
-      "icon": "",
+      "icon": "https://mobileosupdates.com/wp-content/themes/miuidownload/icons/com.miui.miwallpaper.geometry.webp",
       "category": "",
       "sources": 1,
       "top": [
@@ -9239,8 +9250,8 @@
       "sources": 3,
       "top": [
         "hxreborn",
-        "FYFIX",
-        "Wagg13Patch_Morphe"
+        "Wagg13Patch_Morphe",
+        "FYFIX"
       ],
       "built_here": []
     },
@@ -9540,7 +9551,7 @@
       "package": "app.morphe.android.apps.photos",
       "file": "api/community/apps/app.morphe.android.apps.photos.json",
       "name": "Google Photos (Morphe)",
-      "icon": "",
+      "icon": "https://play-lh.googleusercontent.com/kErBTF4VcGwhtKbCr80Bs2R1lNZiYkHbKcf1i3ZF6dg_5LqDAlCI4wU-nzwvo7PAbxeBXM_tv1hc11gr4aIIW-Q=s128-rw",
       "category": "",
       "sources": 1,
       "top": [
@@ -10516,7 +10527,7 @@
       "package": "com.phoenix.read",
       "file": "api/community/apps/com.phoenix.read.json",
       "name": "Hongguo",
-      "icon": "",
+      "icon": "https://file.market.xiaomi.com/thumbnail/PNG/l114/AppStore/0cab7e25780ec42f09b7cc6dace971d7269775fd6",
       "category": "",
       "sources": 1,
       "top": [
@@ -11490,7 +11501,7 @@
       "package": "com.ion.tv",
       "file": "api/community/apps/com.ion.tv.json",
       "name": "Ion TV",
-      "icon": "",
+      "icon": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/smartphone.svg",
       "category": "",
       "sources": 1,
       "top": [
@@ -11833,11 +11844,11 @@
       "name": "JioHotstar",
       "icon": "https://play-lh.googleusercontent.com/02xiO0ptbXjD8NR3sbS2StP1P9aytDN56dDR15zqM_i66Vwq5W_hD-98CoFxvRVoUS4uV_xMSv-iQh3nQFeDeQ=s128-rw",
       "category": "Entertainment",
-      "sources": 3,
+      "sources": 4,
       "top": [
         "Chiggi",
         "Brokenn",
-        "FYFIX"
+        "aapam"
       ],
       "built_here": []
     },
@@ -13152,11 +13163,10 @@
       "name": "Locket Widget",
       "icon": "https://play-lh.googleusercontent.com/MQtmse1-bW3IeWEuE-O8_Wy7W88TX06chguC34wE6R9HL1ft5l2zJ0YB8gRX0z-w_Bka1OObCwO4UuNVbPMvKg=s128-rw",
       "category": "Social",
-      "sources": 3,
+      "sources": 2,
       "top": [
         "KazeXor",
-        "toidicakhia",
-        "Akira"
+        "toidicakhia"
       ],
       "built_here": []
     },
@@ -13633,7 +13643,7 @@
       "package": "com.miui.miwallpaper.mars",
       "file": "api/community/apps/com.miui.miwallpaper.mars.json",
       "name": "Mars Super Wallpaper",
-      "icon": "",
+      "icon": "https://mobileosupdates.com/wp-content/themes/miuidownload/icons/com.miui.miwallpaper.mars.webp",
       "category": "",
       "sources": 1,
       "top": [
@@ -14511,7 +14521,7 @@
       "package": "demigos.com.mobilism",
       "file": "api/community/apps/demigos.com.mobilism.json",
       "name": "Mobilism",
-      "icon": "",
+      "icon": "https://img.iconpusher.com/demigos.com.mobilism/785aadec5bbe4ade4d757bd88f6e72d4.png",
       "category": "",
       "sources": 2,
       "top": [
@@ -14734,7 +14744,7 @@
       "package": "app.morphe.manager",
       "file": "api/community/apps/app.morphe.manager.json",
       "name": "Morphe Manager",
-      "icon": "",
+      "icon": "https://raw.githubusercontent.com/MorpheApp/morphe-manager/HEAD/assets/morphe_logo_with_frame.svg",
       "category": "",
       "sources": 1,
       "top": [
@@ -15902,6 +15912,18 @@
       "built_here": []
     },
     {
+      "package": "com.ysy.app.firewall",
+      "file": "api/community/apps/com.ysy.app.firewall.json",
+      "name": "NetWall - No VPN/ROOT Firewall",
+      "icon": "https://play-lh.googleusercontent.com/meuEcOG127ZyfgS0BnakAhiYH7SkOecSRohju0LpXvzhRK2--pixgGZgJnszt8n1MSTZ0Iq4s2Y1OtoCmk8P=s128-rw",
+      "category": "Tools",
+      "sources": 1,
+      "top": [
+        "Brokenn"
+      ],
+      "built_here": []
+    },
+    {
       "package": "net.techet.netanalyzerlite.an",
       "file": "api/community/apps/net.techet.netanalyzerlite.an.json",
       "name": "Network Analyzer",
@@ -16010,6 +16032,20 @@
         "Mobile",
         "TV",
         "TV"
+      ],
+      "built_here": []
+    },
+    {
+      "package": "com.twitter.android",
+      "file": "api/community/apps/com.twitter.android.json",
+      "name": "NewX",
+      "icon": "https://play-lh.googleusercontent.com/IsLsCD4eLC2CYvlkgTI6Z5TROj0BJIBgUF7BZ5eliTzyyTjqG_mbofeG4kw2s7oG_JZMSi5ErLz_qsDi169C8w=s128-rw",
+      "category": "News & Magazines",
+      "sources": 26,
+      "top": [
+        "Piko",
+        "X Shim",
+        "Nich87"
       ],
       "built_here": []
     },
@@ -17199,7 +17235,7 @@
     {
       "package": "com.openrice.android",
       "file": "api/community/apps/com.openrice.android.json",
-      "name": "OpenRice",
+      "name": "OpenRice 開飯喇",
       "icon": "https://play-lh.googleusercontent.com/3EvWTH8KGemR3k5lYeN2kpnPgL-3kW2W7-yqf-eLrZhUnSK_PUUxpaZ-VxpyZtMEN6RMykMgKgNZYZzPoB-0=s128-rw",
       "category": "Food & Drink",
       "sources": 1,
@@ -18327,7 +18363,7 @@
       "name": "Pixel Camera",
       "icon": "https://play-lh.googleusercontent.com/boOY2KNmAAJVT_Rmiu-mg85qCyORmXDAng1pPZuAOnOpqqvBM3lBsVvpWOvrk0zjmkSUn9kpRutkcmSkv61E=s128-rw",
       "category": "Photography",
-      "sources": 5,
+      "sources": 6,
       "top": [
         "Pixel Camera 1.1.6",
         "Pixel Camera",
@@ -19113,7 +19149,7 @@
       "top": [
         "Morning Entree",
         "Saiesh",
-        "Dutch App"
+        "Hyzor"
       ],
       "built_here": []
     },
@@ -19324,7 +19360,7 @@
       "package": "com.gamevil.punchhero.glo",
       "file": "api/community/apps/com.gamevil.punchhero.glo.json",
       "name": "Punch Hero",
-      "icon": "",
+      "icon": "https://img.utdstc.com/icon/501/90e/50190ebe89acf4eacde7e0d1ad5caaa5dd228f7607e0ff12c8dccbb703360824:128",
       "category": "",
       "sources": 3,
       "top": [
@@ -19781,7 +19817,7 @@
       "package": "com.rblive.app",
       "file": "api/community/apps/com.rblive.app.json",
       "name": "RBTV+",
-      "icon": "",
+      "icon": "https://www.metatvapk.com/wp-content/uploads/2024/12/image-126.png",
       "category": "",
       "sources": 1,
       "top": [
@@ -19919,7 +19955,7 @@
       "name": "Reddit",
       "icon": "https://play-lh.googleusercontent.com/8FVS0kvM60JwqZWRNzBIlwrZZxJa8vpli8IWaaTo8QXRe1PHmCNJ8UpWoXkGPV3jKEaTY2OVAeYoisOnGJXY=s128-rw",
       "category": "Social",
-      "sources": 34,
+      "sources": 36,
       "top": [
         "MorpheApp",
         "Adobo",
@@ -21092,7 +21128,7 @@
       "package": "com.miui.miwallpaper.saturn",
       "file": "api/community/apps/com.miui.miwallpaper.saturn.json",
       "name": "Saturn Super Wallpaper",
-      "icon": "",
+      "icon": "https://mobileosupdates.com/wp-content/themes/miuidownload/icons/com.miui.miwallpaper.saturn.webp",
       "category": "",
       "sources": 1,
       "top": [
@@ -21916,6 +21952,18 @@
       "built_here": []
     },
     {
+      "package": "com.northcube.sleepcycle",
+      "file": "api/community/apps/com.northcube.sleepcycle.json",
+      "name": "Sleep Cycle",
+      "icon": "https://play-lh.googleusercontent.com/9S0oQiNt1RS-yh7K-7Wcta7yBpwEt0-IDyheyu76h0FaGEUf2jf3diyZXkqbxjGg93LtrQQ7JDkHyd2WJbDs=s128-rw",
+      "category": "Health & Fitness",
+      "sources": 1,
+      "top": [
+        "RimiPatches"
+      ],
+      "built_here": []
+    },
+    {
       "package": "net.relaxio.sleepo",
       "file": "api/community/apps/net.relaxio.sleepo.json",
       "name": "Sleepa",
@@ -22144,7 +22192,7 @@
       "package": "com.snaptube.premium",
       "file": "api/community/apps/com.snaptube.premium.json",
       "name": "Snaptube",
-      "icon": "",
+      "icon": "https://image.winudf.com/v2/user/admin/YWRtaW5fc25hcHR1YmVpY29uLnBuZ18xNTgyNDcyOTgyMTA2/icon.png?w=128&fakeurl=1",
       "category": "",
       "sources": 3,
       "top": [
@@ -22183,7 +22231,7 @@
       "package": "com.miui.miwallpaper.snowmountain",
       "file": "api/community/apps/com.miui.miwallpaper.snowmountain.json",
       "name": "Snow Mountain Super Wallpaper",
-      "icon": "",
+      "icon": "https://image.winudf.com/v2/image1/Y29tLm1pdWkubWl3YWxscGFwZXIuc25vd21vdW50YWluXzE3NDc2ODQwMTdfMDUy/icon.png?w=128&fakeurl=1",
       "category": "",
       "sources": 1,
       "top": [
@@ -22664,6 +22712,18 @@
       "built_here": []
     },
     {
+      "package": "com.spotify.musia",
+      "file": "api/community/apps/com.spotify.musia.json",
+      "name": "Spotify (BYD Multi Patcher)",
+      "icon": "",
+      "category": "",
+      "sources": 1,
+      "top": [
+        "BYD app"
+      ],
+      "built_here": []
+    },
+    {
       "package": "com.spotify.tv.android",
       "file": "api/community/apps/com.spotify.tv.android.json",
       "name": "Spotify (TV)",
@@ -22702,7 +22762,7 @@
     {
       "package": "com.shuowang.stamina",
       "file": "api/community/apps/com.shuowang.stamina.json",
-      "name": "Stamina: Triathlon Training",
+      "name": "Stamina Triathlon Training",
       "icon": "https://play-lh.googleusercontent.com/23J4G-6pB_45mLozo-uqAUX-p_AQJyt1YndAsLPDTgo_Zhfu_u_W0Q33lCnLkGzqo9ATv6xGOdIBGS3aaaWTc2g=s128-rw",
       "category": "Sports",
       "sources": 1,
@@ -23794,8 +23854,8 @@
       "category": "Tools",
       "sources": 2,
       "top": [
-        "RimiPatches",
-        "Wagg13Patch_Morphe"
+        "Wagg13Patch_Morphe",
+        "RimiPatches"
       ],
       "built_here": []
     },
@@ -24300,7 +24360,7 @@
       "package": "com.dattatech.thenotch",
       "file": "api/community/apps/com.dattatech.thenotch.json",
       "name": "TheNotch",
-      "icon": "",
+      "icon": "https://image.winudf.com/v2/image1/Y29tLmRhdHRhdGVjaC50aGVub3RjaF9pY29uXzE3OTE3Mjk5NDJfMDA5/icon.png?w=128&fakeurl=1",
       "category": "",
       "sources": 1,
       "top": [
@@ -24392,8 +24452,8 @@
       "category": "Productivity",
       "sources": 2,
       "top": [
-        "FYFIX",
-        "BadFella"
+        "BadFella",
+        "FYFIX"
       ],
       "built_here": []
     },
@@ -25044,8 +25104,8 @@
       "sources": 8,
       "top": [
         "Binarymend",
-        "bufferk",
-        "Heval"
+        "Heval",
+        "bufferk"
       ],
       "built_here": []
     },
@@ -25309,27 +25369,13 @@
       "package": "tv.twitch.android.app",
       "file": "api/community/apps/tv.twitch.android.app.json",
       "name": "Twitch",
-      "icon": "https://play-lh.googleusercontent.com/JHCM4AIyomRp6Lo2-5ugoznlGdsZmNnejVN8DLvtWFHShcz8YRgUE170f1CyOfrleYbtFL2g8tQ3VqlQNAgqoA=s128-rw",
+      "icon": "https://play-lh.googleusercontent.com/ii5k3zcHiswGTgLkaQJDUm_nVBR_mo8u_M2M7oPWYuQWm8aviaSLd_ldf8PO_U1-lOdVLzZ6DARs_UxMG9sL=s128-rw",
       "category": "Entertainment",
       "sources": 16,
       "top": [
         "ajstrick81",
         "Hooman",
         "Lurk"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "com.twitter.android",
-      "file": "api/community/apps/com.twitter.android.json",
-      "name": "Twitter",
-      "icon": "https://play-lh.googleusercontent.com/IsLsCD4eLC2CYvlkgTI6Z5TROj0BJIBgUF7BZ5eliTzyyTjqG_mbofeG4kw2s7oG_JZMSi5ErLz_qsDi169C8w=s128-rw",
-      "category": "News & Magazines",
-      "sources": 26,
-      "top": [
-        "Piko",
-        "X Shim",
-        "Nich87"
       ],
       "built_here": []
     },
@@ -25436,7 +25482,7 @@
       "package": "com.nhncorp.skundeadgr",
       "file": "api/community/apps/com.nhncorp.skundeadgr.json",
       "name": "Undead Slayer",
-      "icon": "",
+      "icon": "https://image.winudf.com/v2/user/admin/YWRtaW5fdW5kZWFkLXNsYXllci11bmRlYWQtc2xheWVyLWljbi5qcGdfMTcxNzc1Mzc3MzI5NA/icon.png?w=128&fakeurl=1",
       "category": "",
       "sources": 1,
       "top": [
@@ -26231,7 +26277,7 @@
       "package": "vomic.v1",
       "file": "api/community/apps/vomic.v1.json",
       "name": "vomic漫",
-      "icon": "",
+      "icon": "https://file.market.xiaomi.com/thumbnail/PNG/l114/AppStore/026d87ff56b0542f7ad77897ea32aa111e0f101d5",
       "category": "",
       "sources": 1,
       "top": [
@@ -26243,7 +26289,7 @@
       "package": "com.vphoneos.titan",
       "file": "api/community/apps/com.vphoneos.titan.json",
       "name": "VPhoneOS (website version)",
-      "icon": "",
+      "icon": "https://image.winudf.com/v2/image1/ZGV2X2ltYWdlXzMyNTE3NDY1XzIxNTUwNl8yMDI0MDUyNDEzMDkyMTU4MQ/icon.png?w=128&fakeurl=1",
       "category": "",
       "sources": 1,
       "top": [
@@ -26407,6 +26453,18 @@
       "sources": 1,
       "top": [
         "zPatches"
+      ],
+      "built_here": []
+    },
+    {
+      "package": "com.w3schools.app.prod",
+      "file": "api/community/apps/com.w3schools.app.prod.json",
+      "name": "W3Schools",
+      "icon": "https://play-lh.googleusercontent.com/rTOOlidOWqQUmExtvwHiNMojYLWaCmSkdUOfN_k-Ry4DfTGpXSNoreogO4XmvXncsWsY3uWGPR-_MMG-dvDeqA=s128-rw",
+      "category": "Education",
+      "sources": 1,
+      "top": [
+        "toidicakhia"
       ],
       "built_here": []
     },
@@ -26904,10 +26962,11 @@
       "name": "WhatsApp",
       "icon": "https://play-lh.googleusercontent.com/Gqxk4T0uZsDwFp07DE-508hkyvcNmgFuRwPiwTEfF7D7OzGv1FdHDzEyMxNsSBZLOJlGpe3ULvVM2RgrRAlBqA=s128-rw",
       "category": "Communication",
-      "sources": 2,
+      "sources": 3,
       "top": [
         "MightyMich",
-        "WhatsApp"
+        "WhatsApp",
+        "Leoo0x1"
       ],
       "built_here": []
     },
@@ -27092,8 +27151,9 @@
       "name": "Wispr Flow",
       "icon": "https://play-lh.googleusercontent.com/3sTJkwlUTAK9W0p10n2LXBM5oPsGF-e-dlWBrM1eSJU0KZv3Rh1ZhxPmqPp6c3jSIon921sW6UaMZt5dvoxe-g=s128-rw",
       "category": "Productivity",
-      "sources": 1,
+      "sources": 2,
       "top": [
+        "BadFella",
         "Wispr Flow"
       ],
       "built_here": []
@@ -28132,7 +28192,7 @@
       "package": "app.morphe.android.apps.youtube.music",
       "file": "api/community/apps/app.morphe.android.apps.youtube.music.json",
       "name": "YouTube Music",
-      "icon": "",
+      "icon": "https://play-lh.googleusercontent.com/MyptZXmcCyF59phIWPsNCfHq6zSO_ojEdw_4rMYYWPOGdikSjqeOXcoszBZ053VYpINe5K7ZR9KV1nkFWgxdOw=s128-rw",
       "category": "",
       "sources": 1,
       "top": [
@@ -28628,6 +28688,18 @@
       "sources": 1,
       "top": [
         "TWRailway"
+      ],
+      "built_here": []
+    },
+    {
+      "package": "com.baidu.BaiduMap",
+      "file": "api/community/apps/com.baidu.BaiduMap.json",
+      "name": "百度地图",
+      "icon": "https://play-lh.googleusercontent.com/ltVRNUUvyIAQpTvTGJlqgm7TEcB9xe0YdOcrqxB7IBtLoB4EqCaY8mU199Wg01PcLMTkoypVj8AI-VxNrzGuuQ=s128-rw",
+      "category": "Travel & Local",
+      "sources": 1,
+      "top": [
+        "Morphe-Patches"
       ],
       "built_here": []
     },

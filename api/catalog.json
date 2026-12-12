@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-11T20:26:03Z",
+  "generated": "2026-12-12T19:15:17Z",
   "cli": "morphe-desktop-2.7.0-all.jar",
   "sources": {
     "github:MorpheApp/morphe-patches@dev": {
-      "patch_count": 306,
+      "patch_count": 308,
       "universal_patches": [
         "Change installer source",
         "Clone app",
@@ -256,6 +256,10 @@
             },
             {
               "name": "Settings menu filter",
+              "default": true
+            },
+            {
+              "name": "Shuffle only unplayed album tracks",
               "default": true
             },
             {
@@ -1127,6 +1131,10 @@
               "default": true
             },
             {
+              "name": "Navigation label size",
+              "default": true
+            },
+            {
               "name": "Open links directly",
               "default": true
             },
@@ -1246,7 +1254,7 @@
         }
       },
       "url": "https://github.com/MorpheApp/morphe-patches",
-      "version": "v2.6.0-dev.10",
+      "version": "v2.6.0-dev.11",
       "spec": "dev",
       "used_by": [
         {
