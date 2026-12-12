@@ -1,22 +1,5 @@
 {
- "problems": {
-  "feed-behind:stremio-phone": {
-   "first_seen": "2026-12-11T15:08:48Z",
-   "text": "stremio-phone: Stremio publishes 2.7.1, we offer 2.7.0"
-  },
-  "feed-behind:stremio-tv": {
-   "first_seen": "2026-12-11T15:08:48Z",
-   "text": "stremio-tv: Stremio publishes 1.14.1, we offer 1.14.0"
-  },
-  "feed-behind:stremio-tv-ambient": {
-   "first_seen": "2026-12-11T15:08:48Z",
-   "text": "stremio-tv-ambient: Stremio publishes 1.14.1, we offer 1.14.0"
-  },
-  "feed-behind:stremio-tv-replace": {
-   "first_seen": "2026-12-11T15:08:48Z",
-   "text": "stremio-tv-replace: Stremio publishes 1.14.1, we offer 1.14.0"
-  }
- },
+ "problems": {},
  "offers": {
   "reddit": {
    "text": "2026.40.0.2.5.0",
@@ -24,23 +7,23 @@
    "package": "com.reddit.frontpage"
   },
   "reddit-experimental": {
-   "text": "2026.50.0.2.6.0.10",
+   "text": "2026.50.0.2.6.0.11",
    "version": "2026.50.0",
    "package": "com.reddit.frontpage.morphe"
   },
   "stremio-phone": {
-   "text": "2.7.0.0.7.8",
-   "version": "2.7.0",
+   "text": "2.7.1.0.7.8",
+   "version": "2.7.1",
    "package": "com.stremio.one.subs.phone"
   },
   "stremio-tv": {
-   "text": "1.14.0.0.7.8",
-   "version": "1.14.0",
+   "text": "1.14.1.0.7.8",
+   "version": "1.14.1",
    "package": "com.stremio.one.subs"
   },
   "stremio-tv-replace": {
-   "text": "1.14.0.0.7.8",
-   "version": "1.14.0",
+   "text": "1.14.1.0.7.8",
+   "version": "1.14.1",
    "package": "com.stremio.one"
   },
   "tiktok": {
@@ -54,13 +37,13 @@
    "package": "app.morphe.android.youtube"
   },
   "youtube-experimental": {
-   "text": "21.49.127-SECONDARY.2.6.0.10",
+   "text": "21.49.127-SECONDARY.2.6.0.11",
    "version": "21.49.127-SECONDARY",
    "package": "app.morphe.android.youtube.dev"
   },
   "stremio-tv-ambient": {
-   "text": "1.14.0.0.3.6",
-   "version": "1.14.0",
+   "text": "1.14.1.0.3.6",
+   "version": "1.14.1",
    "package": "com.stremio.one.ambient"
   }
  }
