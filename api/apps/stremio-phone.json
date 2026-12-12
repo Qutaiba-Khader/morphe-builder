@@ -1,11 +1,44 @@
 {
-  "generated": "2026-12-11T20:26:37Z",
+  "generated": "2026-12-12T08:03:19Z",
   "repo": "Qutaiba-Khader/morphe-builder",
   "id": "stremio-phone",
   "name": "Stremio Phone Clone",
   "package": "com.stremio.one.subs.phone",
   "brand": "subs",
   "builds": [
+    {
+      "version": "2.7.1",
+      "tag": "26.12.12-subs",
+      "published": "2026-12-12T08:01:25Z",
+      "prerelease": false,
+      "release_url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/tag/26.12.12-subs",
+      "patches": [
+        {
+          "file": "Qutaiba-Khader/patches-0.7.8.mpp",
+          "version": "0.7.8"
+        },
+        {
+          "file": "MorpheApp/patches-2.5.0.mpp",
+          "version": "2.5.0"
+        }
+      ],
+      "cli": {
+        "file": "MorpheApp/morphe-desktop-2.7.0-all.jar",
+        "version": "2.7.0"
+      },
+      "files": [
+        {
+          "arch": "arm64-v8a",
+          "size": 78672545,
+          "sha256": "c18d86acd0e8d003c22c82ceb1c3908564f2718c13b24062403faae80fdbe128",
+          "downloads": 0,
+          "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.12.12-subs/stremio-phone-clone-subs-v2.7.1-arm64-v8a.apk",
+          "name": "stremio-phone-clone-subs-v2.7.1-arm64-v8a.apk"
+        }
+      ],
+      "rebuilds": 1,
+      "update_version": "2.7.1.0.7.8"
+    },
     {
       "version": "2.7.0",
       "tag": "26.12.07-subs",
@@ -31,13 +64,12 @@
           "arch": "arm64-v8a",
           "size": 78672544,
           "sha256": "b483723de20208fdc5bb951edac47b1348b8f48e7b519270831b0a6d5746cfe5",
-          "downloads": 142,
+          "downloads": 148,
           "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.12.07-subs/stremio-phone-clone-subs-v2.7.0-arm64-v8a.apk",
           "name": "stremio-phone-clone-subs-v2.7.0-arm64-v8a.apk"
         }
       ],
-      "rebuilds": 1,
-      "update_version": "2.7.0.0.7.8"
+      "rebuilds": 1
     },
     {
       "version": "2.6.1",
