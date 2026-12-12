@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T19:15:45Z",
+  "generated": "2026-12-12T22:04:09Z",
   "repo": "Qutaiba-Khader/morphe-builder",
   "id": "reddit-experimental",
   "name": "Reddit Experimental",
@@ -27,7 +27,7 @@
           "arch": "all",
           "size": 94841251,
           "sha256": "292b8ac86dba4d079c69aa0cc787768086036fb6744d2f1437ab121faf669fd8",
-          "downloads": 21,
+          "downloads": 27,
           "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.12.12-morphe-dev/reddit-experimental-morphe-dev-v2026.50.0-all.apk",
           "name": "reddit-experimental-morphe-dev-v2026.50.0-all.apk"
         }
