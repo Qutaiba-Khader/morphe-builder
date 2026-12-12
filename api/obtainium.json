@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T22:04:09Z",
+  "generated": "2026-12-12T22:16:33Z",
   "repo": "Qutaiba-Khader/morphe-builder",
   "how": "Add the source_url as an Obtainium app of type 'HTML', or open add_url on the phone. The version on the page is the versionName inside the APK, which is what the phone reports, so Obtainium and ObtainX compare like with like.",
   "add_all_url": "https://qutaiba-khader.github.io/morphe-builder/obtainium/_all.html",
@@ -70,7 +70,7 @@
       "name": "Stremio TV Ambient",
       "arch": "armeabi-v7a",
       "version": "1.14.1",
-      "build_version": "1.14.1.0.3.6",
+      "build_version": "1.14.1.0.3.7",
       "package": "com.stremio.one.ambient",
       "source_url": "https://qutaiba-khader.github.io/morphe-builder/obtainium/stremio-tv-ambient.html",
       "apk": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.12.12-ambient/stremio-tv-ambient-ambient-v1.14.1-armeabi-v7a.apk",
