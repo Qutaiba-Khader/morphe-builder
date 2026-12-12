@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T08:03:19Z",
+  "generated": "2026-12-12T09:52:16Z",
   "repo": "Qutaiba-Khader/morphe-builder",
   "id": "stremio-phone",
   "name": "Stremio Phone Clone",
@@ -31,7 +31,7 @@
           "arch": "arm64-v8a",
           "size": 78672545,
           "sha256": "c18d86acd0e8d003c22c82ceb1c3908564f2718c13b24062403faae80fdbe128",
-          "downloads": 0,
+          "downloads": 10,
           "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.12.12-subs/stremio-phone-clone-subs-v2.7.1-arm64-v8a.apk",
           "name": "stremio-phone-clone-subs-v2.7.1-arm64-v8a.apk"
         }
@@ -64,7 +64,7 @@
           "arch": "arm64-v8a",
           "size": 78672544,
           "sha256": "b483723de20208fdc5bb951edac47b1348b8f48e7b519270831b0a6d5746cfe5",
-          "downloads": 148,
+          "downloads": 151,
           "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.12.07-subs/stremio-phone-clone-subs-v2.7.0-arm64-v8a.apk",
           "name": "stremio-phone-clone-subs-v2.7.0-arm64-v8a.apk"
         }
@@ -96,7 +96,7 @@
           "arch": "arm64-v8a",
           "size": 78529186,
           "sha256": "adc324983c2febf82be2d1a4f8a1d21ca3702ce6c9fb52aa73674cfb39e9a946",
-          "downloads": 104,
+          "downloads": 107,
           "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.12.05-subs/stremio-phone-clone-subs-v2.6.1-arm64-v8a.apk",
           "name": "stremio-phone-clone-subs-v2.6.1-arm64-v8a.apk"
         }
@@ -128,7 +128,7 @@
           "arch": "arm64-v8a",
           "size": 78455378,
           "sha256": "dcae047bffcbee36ee053254603297dfaa3393a01ae982a1c9486f778495330d",
-          "downloads": 203,
+          "downloads": 206,
           "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.11.24-subs/stremio-phone-clone-subs-v2.6.0-arm64-v8a.apk",
           "name": "stremio-phone-clone-subs-v2.6.0-arm64-v8a.apk"
         }
@@ -160,7 +160,7 @@
           "arch": "arm64-v8a",
           "size": 77111893,
           "sha256": "42a8a57e314283bfc0be80abae0ab4fca42b3b003ba0eeba818d5cc49dcb0e76",
-          "downloads": 841,
+          "downloads": 844,
           "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.11.06-subs/stremio-phone-clone-subs-v2.5.1-arm64-v8a.apk",
           "name": "stremio-phone-clone-subs-v2.5.1-arm64-v8a.apk"
         }
@@ -192,7 +192,7 @@
           "arch": "arm64-v8a",
           "size": 77508629,
           "sha256": "a297a8985c45156d79fb8169086cf0887067ce8474164687a7187b6b94a249e8",
-          "downloads": 497,
+          "downloads": 500,
           "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.10.28-subs/stremio-phone-clone-subs-v2.5.0-arm64-v8a.apk",
           "name": "stremio-phone-clone-subs-v2.5.0-arm64-v8a.apk"
         }
@@ -224,7 +224,7 @@
           "arch": "arm64-v8a",
           "size": 97388021,
           "sha256": "e2b49482821beba1e94fc39e63737012e281ebc65e95e8b05ded6f53fc59f9d4",
-          "downloads": 463,
+          "downloads": 466,
           "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.10.27-subs/stremio-phone-clone-subs-v2.4.0-arm64-v8a.apk",
           "name": "stremio-phone-clone-subs-v2.4.0-arm64-v8a.apk"
         }
