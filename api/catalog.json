@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-12T19:15:17Z",
+  "generated": "2026-12-13T18:48:29Z",
   "cli": "morphe-desktop-2.7.0-all.jar",
   "sources": {
     "github:MorpheApp/morphe-patches@dev": {
-      "patch_count": 308,
+      "patch_count": 311,
       "universal_patches": [
         "Change installer source",
         "Clone app",
@@ -809,6 +809,10 @@
               "default": true
             },
             {
+              "name": "Sleep timer button",
+              "default": true
+            },
+            {
               "name": "Snackbar",
               "default": true
             },
@@ -1051,6 +1055,10 @@
               "default": true
             },
             {
+              "name": "Hide in-app toasts",
+              "default": true
+            },
+            {
               "name": "Hide interactive posts",
               "default": true
             },
@@ -1183,6 +1191,10 @@
               "default": true
             },
             {
+              "name": "Saved tab in Home",
+              "default": true
+            },
+            {
               "name": "Search hidden profiles",
               "default": true
             },
@@ -1254,7 +1266,7 @@
         }
       },
       "url": "https://github.com/MorpheApp/morphe-patches",
-      "version": "v2.6.0-dev.11",
+      "version": "v2.6.0-dev.13",
       "spec": "dev",
       "used_by": [
         {
@@ -2498,7 +2510,7 @@
         }
       },
       "url": "https://github.com/Qutaiba-Khader/stremio-ambient-patches",
-      "version": "v0.3.6",
+      "version": "v0.3.7",
       "spec": "latest",
       "used_by": [
         {
@@ -2530,7 +2542,7 @@
         }
       },
       "url": "https://github.com/Qutaiba-Khader/stremio-subs-patches",
-      "version": "v0.7.8",
+      "version": "v0.7.9",
       "spec": "latest",
       "used_by": [
         {
@@ -4461,17 +4473,25 @@
       "universal_patches": []
     },
     "github:icysymmetra/tiktok-patches-for-morphe": {
-      "patch_count": 136,
+      "patch_count": 162,
       "universal_patches": [],
       "packages": {
         "com.zhiliaoapp.musically": {
           "versions": [
-            "47.4.3"
+            "48.1.3"
           ],
           "patches": [
             {
               "name": "Accent color",
               "default": false
+            },
+            {
+              "name": "Account cleanup",
+              "default": true
+            },
+            {
+              "name": "Activity status log",
+              "default": true
             },
             {
               "name": "Advanced downloads",
@@ -4495,7 +4515,7 @@
             },
             {
               "name": "AMOLED dark theme",
-              "default": false
+              "default": true
             },
             {
               "name": "App lock",
@@ -4523,6 +4543,10 @@
             },
             {
               "name": "Block popups",
+              "default": true
+            },
+            {
+              "name": "Block sound on sound pages",
               "default": true
             },
             {
@@ -4563,6 +4587,10 @@
             },
             {
               "name": "Copy comments without username",
+              "default": true
+            },
+            {
+              "name": "Create stickers",
               "default": true
             },
             {
@@ -4614,6 +4642,10 @@
               "default": true
             },
             {
+              "name": "Enable creator playlists",
+              "default": true
+            },
+            {
               "name": "Enable voice comments",
               "default": true
             },
@@ -4650,6 +4682,14 @@
               "default": true
             },
             {
+              "name": "Fix notifications on OPPO, OnePlus and realme",
+              "default": true
+            },
+            {
+              "name": "Fix Spotify login",
+              "default": true
+            },
+            {
               "name": "Foldable split comment view",
               "default": true
             },
@@ -4662,7 +4702,15 @@
               "default": true
             },
             {
+              "name": "Freeze TikTok's experiments",
+              "default": true
+            },
+            {
               "name": "Ghost mode",
+              "default": true
+            },
+            {
+              "name": "Group likes per comment",
               "default": true
             },
             {
@@ -4718,7 +4766,15 @@
               "default": true
             },
             {
+              "name": "Hide read receipts",
+              "default": true
+            },
+            {
               "name": "Hide search suggestions",
+              "default": true
+            },
+            {
+              "name": "Hide sound page buttons",
               "default": true
             },
             {
@@ -4758,6 +4814,10 @@
               "default": true
             },
             {
+              "name": "Keep recent stickers",
+              "default": true
+            },
+            {
               "name": "Keep the app language",
               "default": true
             },
@@ -4766,7 +4826,19 @@
               "default": true
             },
             {
+              "name": "Keep the next videos in full screen",
+              "default": true
+            },
+            {
+              "name": "Keep the screen's brightness in the camera",
+              "default": true
+            },
+            {
               "name": "Keep the screen's refresh rate",
+              "default": true
+            },
+            {
+              "name": "Keep unsent messages",
               "default": true
             },
             {
@@ -4779,6 +4851,10 @@
             },
             {
               "name": "LIVE controls",
+              "default": true
+            },
+            {
+              "name": "Load all saved stickers",
               "default": true
             },
             {
@@ -4818,7 +4894,15 @@
               "default": true
             },
             {
+              "name": "Open the comments at full height",
+              "default": true
+            },
+            {
               "name": "Picture-in-picture",
+              "default": true
+            },
+            {
+              "name": "Play original audio",
               "default": true
             },
             {
@@ -4870,6 +4954,18 @@
               "default": false
             },
             {
+              "name": "Remove voice tools",
+              "default": false
+            },
+            {
+              "name": "Report a newer phone to effects",
+              "default": true
+            },
+            {
+              "name": "Report a newer phone to game LIVE",
+              "default": true
+            },
+            {
               "name": "Repost diagnostics",
               "default": true
             },
@@ -4883,10 +4979,14 @@
             },
             {
               "name": "Run beside the store app",
-              "default": false
+              "default": true
             },
             {
               "name": "Sanitize sharing links",
+              "default": true
+            },
+            {
+              "name": "Schedule posts",
               "default": true
             },
             {
@@ -4954,6 +5054,14 @@
               "default": true
             },
             {
+              "name": "Smaller text sizes",
+              "default": true
+            },
+            {
+              "name": "Split activity list",
+              "default": true
+            },
+            {
               "name": "Stay on the video in full screen",
               "default": true
             },
@@ -5006,6 +5114,14 @@
               "default": true
             },
             {
+              "name": "Turn profiles and comment pictures on tablets",
+              "default": true
+            },
+            {
+              "name": "UI scale",
+              "default": true
+            },
+            {
               "name": "Use non-personalized search",
               "default": true
             },
@@ -5017,7 +5133,7 @@
         }
       },
       "url": "https://github.com/icysymmetra/tiktok-patches-for-morphe",
-      "version": "v0.10.0",
+      "version": "v0.11.0",
       "spec": "latest",
       "used_by": [
         {
