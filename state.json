@@ -1,5 +1,38 @@
 {
- "problems": {},
+ "problems": {
+  "check-error:apk-codes": {
+   "first_seen": "2026-12-13T18:36:29Z",
+   "text": "1 published APKs could not be read, so the versionCode bar may be low: ['reddit-experimental-morphe-dev-v2026.45.0-all.apk']"
+  },
+  "flow-test:sources: reddit-experimental-morphe-dev-v2026.45.0-all.apk is com.reddit.frontpage.morphe, the package of reddit-experimental": {
+   "first_seen": "2026-12-13T18:36:29Z",
+   "text": "site flow test: sources: reddit-experimental-morphe-dev-v2026.45.0-all.apk is com.reddit.frontpage.morphe, the package of reddit-experimental"
+  },
+  "flow-test:sources: reddit-experimental-morphe-dev-v2026.45.0-all.apk is signed with the published certificate": {
+   "first_seen": "2026-12-13T18:36:29Z",
+   "text": "site flow test: sources: reddit-experimental-morphe-dev-v2026.45.0-all.apk is signed with the published certificate"
+  },
+  "flow-test:sources: reddit-experimental-morphe-dev-v2026.48.0-all.apk (history reddit-experimental, release 26.12.02-morphe-dev) downloads": {
+   "first_seen": "2026-12-13T18:36:29Z",
+   "text": "site flow test: sources: reddit-experimental-morphe-dev-v2026.48.0-all.apk (history reddit-experimental, release 26.12.02-morphe-dev) downloads"
+  },
+  "flow-test:sources: reddit-experimental-morphe-dev-v2026.48.0-all.apk is the size the API lists": {
+   "first_seen": "2026-12-13T18:36:29Z",
+   "text": "site flow test: sources: reddit-experimental-morphe-dev-v2026.48.0-all.apk is the size the API lists"
+  },
+  "patches-behind:reddit-experimental": {
+   "first_seen": "2026-12-13T18:36:29Z",
+   "text": "reddit-experimental: MorpheApp/morphe-patches is at 2.6.0-dev.13, we offer 2.6.0-dev.11"
+  },
+  "patches-behind:tiktok": {
+   "first_seen": "2026-12-13T18:36:29Z",
+   "text": "tiktok: icysymmetra/tiktok-patches-for-morphe is at 0.11.0, we offer 0.10.0"
+  },
+  "patches-behind:youtube-experimental": {
+   "first_seen": "2026-12-13T18:36:29Z",
+   "text": "youtube-experimental: MorpheApp/morphe-patches is at 2.6.0-dev.13, we offer 2.6.0-dev.11"
+  }
+ },
  "offers": {
   "reddit": {
    "text": "2026.40.0.2.5.0",

@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-13T04:50:15Z",
+ "checked_at": "2026-12-13T18:36:29Z",
  "offered": {
   "stremio-phone": {
    "version": "2.7.1",
@@ -38,6 +38,16 @@
    "tag": "26.11.11-metra"
   }
  },
- "problems": [],
- "waiting": []
+ "problems": [
+  "site flow test: sources: reddit-experimental-morphe-dev-v2026.45.0-all.apk is com.reddit.frontpage.morphe, the package of reddit-experimental",
+  "site flow test: sources: reddit-experimental-morphe-dev-v2026.45.0-all.apk is signed with the published certificate",
+  "site flow test: sources: reddit-experimental-morphe-dev-v2026.48.0-all.apk (history reddit-experimental, release 26.12.02-morphe-dev) downloads",
+  "site flow test: sources: reddit-experimental-morphe-dev-v2026.48.0-all.apk is the size the API lists"
+ ],
+ "waiting": [
+  "1 published APKs could not be read, so the versionCode bar may be low: ['reddit-experimental-morphe-dev-v2026.45.0-all.apk']",
+  "reddit-experimental: MorpheApp/morphe-patches is at 2.6.0-dev.13, we offer 2.6.0-dev.11",
+  "tiktok: icysymmetra/tiktok-patches-for-morphe is at 0.11.0, we offer 0.10.0",
+  "youtube-experimental: MorpheApp/morphe-patches is at 2.6.0-dev.13, we offer 2.6.0-dev.11"
+ ]
 }
