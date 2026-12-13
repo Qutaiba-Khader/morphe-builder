@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-13T21:39:46Z",
+ "checked_at": "2026-12-13T22:08:26Z",
  "offered": {
   "tiktok": {
    "version": "48.1.3",
@@ -44,7 +44,5 @@
   "site flow test: sources: reddit-experimental-morphe-dev-v2026.48.0-all.apk (history reddit-experimental, release 26.12.02-morphe-dev) downloads",
   "site flow test: sources: reddit-experimental-morphe-dev-v2026.48.0-all.apk is the size the API lists"
  ],
- "waiting": [
-  "1 published APKs could not be read, so the versionCode bar may be low: ['reddit-experimental-morphe-dev-v2026.45.0-all.apk']"
- ]
+ "waiting": []
 }
