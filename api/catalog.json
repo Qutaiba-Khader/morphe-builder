@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T18:48:29Z",
+  "generated": "2026-12-14T20:23:03Z",
   "cli": "morphe-desktop-2.7.0-all.jar",
   "sources": {
     "github:MorpheApp/morphe-patches@dev": {
@@ -1266,7 +1266,7 @@
         }
       },
       "url": "https://github.com/MorpheApp/morphe-patches",
-      "version": "v2.6.0-dev.13",
+      "version": "v2.6.1-dev.1",
       "spec": "dev",
       "used_by": [
         {
@@ -1284,7 +1284,7 @@
       ]
     },
     "github:MorpheApp/morphe-patches": {
-      "patch_count": 289,
+      "patch_count": 311,
       "universal_patches": [
         "Change installer source",
         "Clone app",
@@ -1296,7 +1296,6 @@
         "com.google.android.apps.youtube.music": {
           "versions": [
             "9.35.54",
-            "9.30.53",
             "9.15.51"
           ],
           "patches": [
@@ -1313,11 +1312,15 @@
               "default": true
             },
             {
+              "name": "Animated artwork",
+              "default": true
+            },
+            {
               "name": "App refresh rate",
               "default": true
             },
             {
-              "name": "Apple Music animated artwork",
+              "name": "Casting",
               "default": true
             },
             {
@@ -1414,6 +1417,10 @@
             },
             {
               "name": "GmsCore support",
+              "default": true
+            },
+            {
+              "name": "Gradient effects",
               "default": true
             },
             {
@@ -1525,7 +1532,15 @@
               "default": true
             },
             {
+              "name": "Settings assistant",
+              "default": true
+            },
+            {
               "name": "Settings menu filter",
+              "default": true
+            },
+            {
+              "name": "Shuffle only unplayed album tracks",
               "default": true
             },
             {
@@ -1533,12 +1548,12 @@
               "default": true
             },
             {
-              "name": "Smart loudness control",
-              "default": false
+              "name": "Smart downloads",
+              "default": true
             },
             {
-              "name": "Sonos Cast",
-              "default": true
+              "name": "Smart loudness control",
+              "default": false
             },
             {
               "name": "SoundProof",
@@ -1573,7 +1588,6 @@
         "com.google.android.youtube": {
           "versions": [
             "21.35.448",
-            "21.30.216",
             "21.28.208",
             "21.23.492",
             "20.26.46"
@@ -1676,6 +1690,10 @@
               "default": true
             },
             {
+              "name": "Daily video limit",
+              "default": true
+            },
+            {
               "name": "DeArrow",
               "default": true
             },
@@ -1716,6 +1734,10 @@
               "default": true
             },
             {
+              "name": "Disable post history",
+              "default": true
+            },
+            {
               "name": "Disable QUIC protocol",
               "default": true
             },
@@ -1737,6 +1759,10 @@
             },
             {
               "name": "Disable video codecs",
+              "default": true
+            },
+            {
+              "name": "Discord Rich Presence",
               "default": true
             },
             {
@@ -1801,6 +1827,10 @@
             },
             {
               "name": "Glass menus",
+              "default": true
+            },
+            {
+              "name": "Glass thumbnail badges",
               "default": true
             },
             {
@@ -1968,6 +1998,10 @@
               "default": true
             },
             {
+              "name": "Playlist cleanup",
+              "default": true
+            },
+            {
               "name": "Playlist improvements",
               "default": true
             },
@@ -2032,6 +2066,10 @@
               "default": true
             },
             {
+              "name": "Settings assistant",
+              "default": true
+            },
+            {
               "name": "Settings menu filter",
               "default": true
             },
@@ -2049,6 +2087,10 @@
             },
             {
               "name": "Skip silence",
+              "default": true
+            },
+            {
+              "name": "Sleep timer button",
               "default": true
             },
             {
@@ -2092,6 +2134,10 @@
               "default": true
             },
             {
+              "name": "Video bookmarks",
+              "default": true
+            },
+            {
               "name": "Video delay",
               "default": true
             },
@@ -2116,7 +2162,6 @@
         "com.reddit.frontpage": {
           "versions": [
             "2026.40.0",
-            "2026.37.0",
             "2026.24.0",
             "2026.10.0",
             "2024.02.0"
@@ -2136,6 +2181,10 @@
             },
             {
               "name": "Collapse all comments",
+              "default": true
+            },
+            {
+              "name": "Collapsed page headers",
               "default": true
             },
             {
@@ -2211,11 +2260,7 @@
               "default": true
             },
             {
-              "name": "Download all from gallery",
-              "default": true
-            },
-            {
-              "name": "Download location",
+              "name": "Downloads",
               "default": true
             },
             {
@@ -2283,7 +2328,15 @@
               "default": true
             },
             {
+              "name": "Hide exit hint",
+              "default": true
+            },
+            {
               "name": "Hide home tabs",
+              "default": true
+            },
+            {
+              "name": "Hide in-app toasts",
               "default": true
             },
             {
@@ -2367,6 +2420,10 @@
               "default": true
             },
             {
+              "name": "Navigation label size",
+              "default": true
+            },
+            {
               "name": "Open links directly",
               "default": true
             },
@@ -2407,7 +2464,15 @@
               "default": true
             },
             {
+              "name": "Rounded post cards",
+              "default": true
+            },
+            {
               "name": "Sanitize sharing links",
+              "default": true
+            },
+            {
+              "name": "Saved tab in Home",
               "default": true
             },
             {
@@ -2416,6 +2481,10 @@
             },
             {
               "name": "See-through status bar",
+              "default": true
+            },
+            {
+              "name": "Settings assistant",
               "default": true
             },
             {
@@ -2431,11 +2500,23 @@
               "default": true
             },
             {
+              "name": "Show post text in feed",
+              "default": true
+            },
+            {
+              "name": "Snap feed scrolling",
+              "default": true
+            },
+            {
               "name": "Spoof signature",
               "default": true
             },
             {
               "name": "Start as guest",
+              "default": true
+            },
+            {
+              "name": "Subreddit filters",
               "default": true
             },
             {
@@ -2457,12 +2538,16 @@
             {
               "name": "Video playback speed",
               "default": true
+            },
+            {
+              "name": "Volume key navigation",
+              "default": true
             }
           ]
         }
       },
       "url": "https://github.com/MorpheApp/morphe-patches",
-      "version": "v2.5.0",
+      "version": "v2.6.0",
       "spec": "latest",
       "used_by": [
         {
