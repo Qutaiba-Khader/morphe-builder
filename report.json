@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-14T14:48:18Z",
+ "checked_at": "2026-12-14T20:06:55Z",
  "offered": {
   "reddit": {
    "version": "2026.40.0",
@@ -38,12 +38,7 @@
    "tag": "26.12.12-ambient"
   }
  },
- "problems": [
-  "site flow test: sources: reddit-experimental-morphe-dev-v2026.45.0-all.apk is com.reddit.frontpage.morphe, the package of reddit-experimental",
-  "site flow test: sources: reddit-experimental-morphe-dev-v2026.45.0-all.apk is signed with the published certificate",
-  "site flow test: sources: reddit-experimental-morphe-dev-v2026.48.0-all.apk (history reddit-experimental, release 26.12.02-morphe-dev) downloads",
-  "site flow test: sources: reddit-experimental-morphe-dev-v2026.48.0-all.apk is the size the API lists"
- ],
+ "problems": [],
  "waiting": [
   "reddit-experimental: MorpheApp/morphe-patches is at 2.6.1-dev.1, we offer 2.6.0",
   "youtube-experimental: MorpheApp/morphe-patches is at 2.6.1-dev.1, we offer 2.6.0"
