@@ -1,6 +1,30 @@
 {
- "checked_at": "2026-12-14T20:06:55Z",
+ "checked_at": "2026-12-15T07:21:32Z",
  "offered": {
+  "stremio-phone": {
+   "version": "2.7.1",
+   "tag": "26.12.15-subs"
+  },
+  "stremio-tv": {
+   "version": "1.14.1",
+   "tag": "26.12.15-subs"
+  },
+  "stremio-tv-replace": {
+   "version": "1.14.1",
+   "tag": "26.12.15-subs"
+  },
+  "stremio-tv-ambient": {
+   "version": "1.14.1",
+   "tag": "26.12.15-ambient"
+  },
+  "reddit-experimental": {
+   "version": "2026.50.0",
+   "tag": "26.12.15-morphe-dev"
+  },
+  "youtube-experimental": {
+   "version": "21.49.128",
+   "tag": "26.12.15-morphe-dev"
+  },
   "reddit": {
    "version": "2026.40.0",
    "tag": "26.12.14-morphe"
@@ -9,38 +33,11 @@
    "version": "21.35.448",
    "tag": "26.12.14-morphe"
   },
-  "reddit-experimental": {
-   "version": "2026.50.0",
-   "tag": "26.12.14-morphe-dev"
-  },
-  "youtube-experimental": {
-   "version": "21.49.128",
-   "tag": "26.12.14-morphe-dev"
-  },
   "tiktok": {
    "version": "48.1.3",
    "tag": "26.12.13-metra"
-  },
-  "stremio-phone": {
-   "version": "2.7.1",
-   "tag": "26.12.12-subs"
-  },
-  "stremio-tv": {
-   "version": "1.14.1",
-   "tag": "26.12.12-subs"
-  },
-  "stremio-tv-replace": {
-   "version": "1.14.1",
-   "tag": "26.12.12-subs"
-  },
-  "stremio-tv-ambient": {
-   "version": "1.14.1",
-   "tag": "26.12.12-ambient"
   }
  },
  "problems": [],
- "waiting": [
-  "reddit-experimental: MorpheApp/morphe-patches is at 2.6.1-dev.1, we offer 2.6.0",
-  "youtube-experimental: MorpheApp/morphe-patches is at 2.6.1-dev.1, we offer 2.6.0"
- ]
+ "waiting": []
 }
