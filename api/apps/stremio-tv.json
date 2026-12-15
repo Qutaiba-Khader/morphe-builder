@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T20:23:47Z",
+  "generated": "2026-12-15T07:20:23Z",
   "repo": "Qutaiba-Khader/morphe-builder",
   "id": "stremio-tv",
   "name": "Stremio TV Clone",
@@ -8,18 +8,18 @@
   "builds": [
     {
       "version": "1.14.1",
-      "tag": "26.12.12-subs",
-      "published": "2026-12-12T08:01:25Z",
+      "tag": "26.12.15-subs",
+      "published": "2026-12-15T07:18:26Z",
       "prerelease": false,
-      "release_url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/tag/26.12.12-subs",
+      "release_url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/tag/26.12.15-subs",
       "patches": [
         {
-          "file": "Qutaiba-Khader/patches-0.7.9.mpp",
-          "version": "0.7.9"
+          "file": "Qutaiba-Khader/patches-0.7.10.mpp",
+          "version": "0.7.10"
         },
         {
-          "file": "MorpheApp/patches-2.5.0.mpp",
-          "version": "2.5.0"
+          "file": "MorpheApp/patches-2.6.0.mpp",
+          "version": "2.6.0"
         }
       ],
       "cli": {
@@ -29,15 +29,15 @@
       "files": [
         {
           "arch": "armeabi-v7a",
-          "size": 74352178,
-          "sha256": "be78ba247821b78093d8758a4d922d2ae7a28fa79826fdb67fa1b3191a2a5da8",
-          "downloads": 74,
-          "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.12.12-subs/stremio-tv-clone-subs-v1.14.1-armeabi-v7a.apk",
+          "size": 74352180,
+          "sha256": "ca2dc0e0edb7d6092669493e636254d2df11450ef0302d703a860b85a827a3c4",
+          "downloads": 0,
+          "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.12.15-subs/stremio-tv-clone-subs-v1.14.1-armeabi-v7a.apk",
           "name": "stremio-tv-clone-subs-v1.14.1-armeabi-v7a.apk"
         }
       ],
-      "rebuilds": 1,
-      "update_version": "1.14.1.0.7.9"
+      "rebuilds": 2,
+      "update_version": "1.14.1.0.7.10"
     },
     {
       "version": "1.14.0",

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T20:23:47Z",
+  "generated": "2026-12-15T07:20:23Z",
   "repo": "Qutaiba-Khader/morphe-builder",
   "id": "reddit",
   "name": "Reddit",
@@ -27,7 +27,7 @@
           "arch": "all",
           "size": 98902607,
           "sha256": "bfb2a020814bc06e1a64f70db30965372c557f3856c74bd919be87ec6959a2ec",
-          "downloads": 19,
+          "downloads": 25,
           "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.12.14-morphe/reddit-morphe-v2026.40.0-all.apk",
           "name": "reddit-morphe-v2026.40.0-all.apk"
         }

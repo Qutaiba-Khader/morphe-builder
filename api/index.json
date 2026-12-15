@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T20:23:47Z",
+  "generated": "2026-12-15T07:20:23Z",
   "repo": "Qutaiba-Khader/morphe-builder",
   "site": "https://qutaiba-khader.github.io/morphe-builder/",
   "releases": "https://github.com/Qutaiba-Khader/morphe-builder/releases",
@@ -35,7 +35,7 @@
       "brand": "morphe-dev",
       "signer": "7687718c8b2e96088ba64cfa833db63c9bb76ecf5c7dda62e65e05e37fb77603",
       "latest_version": "2026.50.0",
-      "updated": "2026-12-14T09:51:56Z",
+      "updated": "2026-12-15T07:19:10Z",
       "versions": 11,
       "api": "api/apps/reddit-experimental.json"
     },
@@ -46,7 +46,7 @@
       "brand": "subs",
       "signer": "7687718c8b2e96088ba64cfa833db63c9bb76ecf5c7dda62e65e05e37fb77603",
       "latest_version": "2.7.1",
-      "updated": "2026-12-12T08:01:25Z",
+      "updated": "2026-12-15T07:18:26Z",
       "versions": 7,
       "api": "api/apps/stremio-phone.json"
     },
@@ -57,7 +57,7 @@
       "brand": "ambient",
       "signer": "7687718c8b2e96088ba64cfa833db63c9bb76ecf5c7dda62e65e05e37fb77603",
       "latest_version": "1.14.1",
-      "updated": "2026-12-12T08:01:46Z",
+      "updated": "2026-12-15T07:18:42Z",
       "versions": 5,
       "api": "api/apps/stremio-tv-ambient.json"
     },
@@ -68,7 +68,7 @@
       "brand": "subs",
       "signer": "7687718c8b2e96088ba64cfa833db63c9bb76ecf5c7dda62e65e05e37fb77603",
       "latest_version": "1.14.1",
-      "updated": "2026-12-12T08:01:25Z",
+      "updated": "2026-12-15T07:18:26Z",
       "versions": 7,
       "api": "api/apps/stremio-tv.json"
     },
@@ -79,7 +79,7 @@
       "brand": "subs",
       "signer": "7687718c8b2e96088ba64cfa833db63c9bb76ecf5c7dda62e65e05e37fb77603",
       "latest_version": "1.14.1",
-      "updated": "2026-12-12T08:01:25Z",
+      "updated": "2026-12-15T07:18:26Z",
       "versions": 7,
       "api": "api/apps/stremio-tv-replace.json"
     },
@@ -112,7 +112,7 @@
       "brand": "morphe-dev",
       "signer": "7687718c8b2e96088ba64cfa833db63c9bb76ecf5c7dda62e65e05e37fb77603",
       "latest_version": "21.49.128",
-      "updated": "2026-12-14T09:51:56Z",
+      "updated": "2026-12-15T07:19:10Z",
       "versions": 14,
       "api": "api/apps/youtube-experimental.json"
     }
