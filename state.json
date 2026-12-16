@@ -3,14 +3,6 @@
   "flow-test:it did not finish": {
    "first_seen": "2026-12-16T15:17:49Z",
    "text": "site flow test: it did not finish"
-  },
-  "patches-behind:reddit-experimental": {
-   "first_seen": "2026-12-16T08:35:42Z",
-   "text": "reddit-experimental: MorpheApp/morphe-patches is at 2.7.0-dev.4, we offer 2.7.0-dev.3"
-  },
-  "patches-behind:youtube-experimental": {
-   "first_seen": "2026-12-16T08:35:42Z",
-   "text": "youtube-experimental: MorpheApp/morphe-patches is at 2.7.0-dev.4, we offer 2.7.0-dev.3"
   }
  },
  "offers": {
@@ -20,7 +12,7 @@
    "package": "com.reddit.frontpage"
   },
   "reddit-experimental": {
-   "text": "2026.50.0.2.7.0.3",
+   "text": "2026.50.0.2.7.0.4",
    "version": "2026.50.0",
    "package": "com.reddit.frontpage.morphe"
   },
@@ -50,7 +42,7 @@
    "package": "app.morphe.android.youtube"
   },
   "youtube-experimental": {
-   "text": "21.49.128.2.7.0.3",
+   "text": "21.49.128.2.7.0.4",
    "version": "21.49.128",
    "package": "app.morphe.android.youtube.dev"
   },
