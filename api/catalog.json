@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-14T20:23:03Z",
+  "generated": "2026-12-16T00:00:10Z",
   "cli": "morphe-desktop-2.7.0-all.jar",
   "sources": {
     "github:MorpheApp/morphe-patches@dev": {
-      "patch_count": 311,
+      "patch_count": 316,
       "universal_patches": [
         "Change installer source",
         "Clone app",
@@ -36,6 +36,14 @@
             },
             {
               "name": "App refresh rate",
+              "default": true
+            },
+            {
+              "name": "Apple Music player",
+              "default": true
+            },
+            {
+              "name": "Ask Music",
               "default": true
             },
             {
@@ -200,6 +208,10 @@
             },
             {
               "name": "Playback speed",
+              "default": true
+            },
+            {
+              "name": "Player view count",
               "default": true
             },
             {
@@ -899,6 +911,10 @@
               "default": true
             },
             {
+              "name": "Chat bubbles",
+              "default": true
+            },
+            {
               "name": "Collapse all comments",
               "default": true
             },
@@ -968,6 +984,10 @@
             },
             {
               "name": "Disable screenshot popup",
+              "default": true
+            },
+            {
+              "name": "Disable swipe to delete notifications",
               "default": true
             },
             {
@@ -1266,7 +1286,7 @@
         }
       },
       "url": "https://github.com/MorpheApp/morphe-patches",
-      "version": "v2.6.1-dev.1",
+      "version": "v2.7.0-dev.3",
       "spec": "dev",
       "used_by": [
         {
@@ -2595,7 +2615,7 @@
         }
       },
       "url": "https://github.com/Qutaiba-Khader/stremio-ambient-patches",
-      "version": "v0.3.7",
+      "version": "v0.3.8",
       "spec": "latest",
       "used_by": [
         {
@@ -2627,7 +2647,7 @@
         }
       },
       "url": "https://github.com/Qutaiba-Khader/stremio-subs-patches",
-      "version": "v0.7.9",
+      "version": "v0.7.10",
       "spec": "latest",
       "used_by": [
         {

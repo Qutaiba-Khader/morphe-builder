@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-15T14:19:27Z",
-  "data_generated": "2026-12-14T20:23:34Z",
+  "generated": "2026-12-16T00:00:42Z",
+  "data_generated": "2026-12-16T00:00:29Z",
   "source": {
     "repo": "nvbangg/awesome-morphe",
     "url": "https://github.com/nvbangg/awesome-morphe",
@@ -8,7 +8,7 @@
     "license": "MIT",
     "site": "https://awesome-morphe.vercel.app"
   },
-  "patch_sources": 915,
+  "patch_sources": 919,
   "apps": [
     {
       "package": "__universal__",
@@ -20,7 +20,7 @@
       "top": [
         "MorpheApp",
         "De-Vanced",
-        "Doom"
+        "RVX"
       ],
       "built_here": []
     },
@@ -44,7 +44,7 @@
       "category": "Tools",
       "sources": 2,
       "top": [
-        "Doom",
+        "KazeXor",
         "toidicakhia"
       ],
       "built_here": []
@@ -89,18 +89,6 @@
       "built_here": []
     },
     {
-      "package": "com.a0soft.gphone.acc.free",
-      "file": "api/community/apps/com.a0soft.gphone.acc.free.json",
-      "name": "1Tap Cleaner",
-      "icon": "https://play-lh.googleusercontent.com/RTKE8PfBmgWxT1Q7pdvw1kkyHWegQ6c_sBFTfOByK9Ncl9oVn_WA7pqBzYqjRSLY23AmTIHnaVAMZLVLyrFabQ=s128-rw",
-      "category": "Tools",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "com.handmark.expressweather",
       "file": "api/community/apps/com.handmark.expressweather.json",
       "name": "1Weather",
@@ -111,6 +99,18 @@
         "hxreborn",
         "Hyzor",
         "Dhrubo"
+      ],
+      "built_here": []
+    },
+    {
+      "package": "com.JindoBlu.TwoPlayerGamesChallenge",
+      "file": "api/community/apps/com.JindoBlu.TwoPlayerGamesChallenge.json",
+      "name": "2 Player Games",
+      "icon": "https://play-lh.googleusercontent.com/XwU0XoMDOrKlC9Ur-qsi9ZBaqtPoZUicf_UX2QHx2hqNQd4V7ggI6lZZOB6yFmt2stbtegP2-6gfcZARDZ9uIA=s128-rw",
+      "category": "Arcade",
+      "sources": 1,
+      "top": [
+        "Zdrgon"
       ],
       "built_here": []
     },
@@ -286,30 +286,6 @@
       "built_here": []
     },
     {
-      "package": "sksa.aa.customapps",
-      "file": "api/community/apps/sksa.aa.customapps.json",
-      "name": "AAAD",
-      "icon": "https://image.winudf.com/v2/user/admin/YWRtaW5faWNvbi5wbmdfMTY4NzI0NjA2Mzk4NA/icon.webp?w=128&fakeurl=1&type=.webp",
-      "category": "",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "com.aaenabler.app",
-      "file": "api/community/apps/com.aaenabler.app.json",
-      "name": "AAEnabler",
-      "icon": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/smartphone.svg",
-      "category": "",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "net.prototux.aare",
       "file": "api/community/apps/net.prototux.aare.json",
       "name": "AARE",
@@ -363,14 +339,14 @@
       "built_here": []
     },
     {
-      "package": "com.digibites.accubattery",
-      "file": "api/community/apps/com.digibites.accubattery.json",
-      "name": "AccuBattery",
-      "icon": "https://play-lh.googleusercontent.com/CO5EuNTM6QRlBDKvC6PKneqRTt_aKynOeLmL9wI0nOCpBmdayO5pYxxHvHBwV9611JPapWha0al9OySPurxd=s128-rw",
+      "package": "you.in.spark.access.dots",
+      "file": "api/community/apps/you.in.spark.access.dots.json",
+      "name": "Access Dots",
+      "icon": "https://play-lh.googleusercontent.com/ZIeKOYNMntTY6vBr9J89196JZwYGLEXurLY52TPdrUvTOMNV3DxWnscYpbRzpk_lJtK2LNGPGNFV0klYQlb9jPc=s128-rw",
       "category": "Tools",
       "sources": 1,
       "top": [
-        "Doom"
+        "Zdrgon"
       ],
       "built_here": []
     },
@@ -380,9 +356,8 @@
       "name": "AccuWeather",
       "icon": "https://play-lh.googleusercontent.com/wdQXBFb3I1NgNpRzJo9tMHJuV9P069NR5GJ2J7w8eX_SVarWLRarca-6MiemrDbnSqDQflFzvzjSG2smlwe39TQ=s128-rw",
       "category": "Weather",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "Knownn"
       ],
       "built_here": []
@@ -393,9 +368,8 @@
       "name": "Ace Ex File Manager",
       "icon": "https://play-lh.googleusercontent.com/nz9hmHaHAynzg6g25uEqTkdjBNyCw3ojPPxW-IvVAH0Rf0OOZIxMu6acfVsciCP_0J2uPSdwaRIRW430tNjW9g=s128-rw",
       "category": "Tools",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "Heval"
       ],
       "built_here": []
@@ -502,11 +476,11 @@
       "name": "AdGuard",
       "icon": "https://play-lh.googleusercontent.com/BqeuDaXTONU8gL7vultKxaulGk51ifCHubeC7KwjFghSCD3kx3DwtfWPqwIVeZ6YX3AsyOmRghnjAQRU_vsFrw=s128-rw",
       "category": "",
-      "sources": 6,
+      "sources": 5,
       "top": [
-        "Doom",
         "Heval",
-        "GinArena"
+        "GinArena",
+        "Hoodles"
       ],
       "built_here": []
     },
@@ -541,9 +515,8 @@
       "name": "Adobe Acrobat",
       "icon": "https://play-lh.googleusercontent.com/VIohTA3wyJgKJ-SZzoJeYuykxyVFCbSmXFAjefIGQybY57FX44VCHyVa3CTOZROzWLbMc-VFwL4CEDj47LeRpM0=s128-rw",
       "category": "Productivity",
-      "sources": 3,
+      "sources": 2,
       "top": [
-        "Doom",
         "Hooman",
         "Aidan"
       ],
@@ -591,9 +564,8 @@
       "name": "Adobe Scan",
       "icon": "https://play-lh.googleusercontent.com/4xN2UipKYDSBDuW0FKLJQ1tnhvgZyfnKj7rnoBJYhWHwUuOTMta3m-Dwc4Lo881wOIz8YUQiFY6XpcJF5h1r=s128-rw",
       "category": "Business",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "Aidan"
       ],
       "built_here": []
@@ -721,18 +693,6 @@
       "built_here": []
     },
     {
-      "package": "com.finalwire.aida64",
-      "file": "api/community/apps/com.finalwire.aida64.json",
-      "name": "AIDA64",
-      "icon": "https://play-lh.googleusercontent.com/KNLC9bz3iU2eQsPZmFRUTR7tjjvYQOXggWwkmFjk774XcKBX4f-qLjzViH6aoEaZuLUtj5Tk-3JghquUo-lJSw=s128-rw",
-      "category": "Tools",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "ru.execbit.aiolauncher",
       "file": "api/community/apps/ru.execbit.aiolauncher.json",
       "name": "AIO Launcher",
@@ -762,9 +722,8 @@
       "name": "Air Horn",
       "icon": "https://play-lh.googleusercontent.com/naRU2RYYFBxZ1Mc7e4_OrIUFKch-SELhyQo2DCv4oC9AKG86mrppQ3gk4sCNygZOjUNeTx8eSe_b7Pf8Z0HrfA=s128-rw",
       "category": "Tools",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Crackpipe Auto",
         "Crackpipe Auto"
       ],
       "built_here": []
@@ -775,9 +734,8 @@
       "name": "Air Horn",
       "icon": "https://play-lh.googleusercontent.com/nU58F47NJ3ErZqZYY-SsbkEToG5CIhPrM4jLqocu2gBVMSkq25m1eTbt_8DFzFAXO4Y_B_zVcJR-4FR_bRD1Lg=s128-rw",
       "category": "Entertainment",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Crackpipe Auto",
         "Crackpipe Auto"
       ],
       "built_here": []
@@ -831,26 +789,13 @@
       "built_here": []
     },
     {
-      "package": "com.streamdev.aiostreamer",
-      "file": "api/community/apps/com.streamdev.aiostreamer.json",
-      "name": "AIS",
-      "icon": "https://play-lh.googleusercontent.com/4RlpB3N5m60qQap6a1CRAU9Akr0LVhvsLIscRzYZmt9A4oPsQufKaNvZMKt2ireKsssvluDz9Y8OzS6M_KsW1w=s128-rw",
-      "category": "",
-      "sources": 1,
-      "top": [
-        "AIS"
-      ],
-      "built_here": []
-    },
-    {
       "package": "com.onesports.score",
       "file": "api/community/apps/com.onesports.score.json",
       "name": "AiScore",
       "icon": "https://play-lh.googleusercontent.com/gGNfVnKkQgdX3pWzXQpnMcdVsJaNtYMTxJ8Ad8IFyiJqJGEd0v-DgVhdf6Wgje-DJJrGorMlt2KTzsPny4gQ=s128-rw",
       "category": "Sports",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "Heval"
       ],
       "built_here": []
@@ -987,18 +932,6 @@
       "sources": 1,
       "top": [
         "jancerny2001"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "alldocumentreader.office.viewer.filereader.pdfviewer",
-      "file": "api/community/apps/alldocumentreader.office.viewer.filereader.pdfviewer.json",
-      "name": "All Reader",
-      "icon": "https://play-lh.googleusercontent.com/ukyw7ov7yMyPUhiudTMlZErtWgkoMLjsB2dwi5O_OTKDKU7jTrxwhQ4Vf0TAJLcPLibQ9wTZ_TG1RsxzD2y142M=s128-rw",
-      "category": "Business",
-      "sources": 1,
-      "top": [
-        "Doom"
       ],
       "built_here": []
     },
@@ -1142,6 +1075,18 @@
       "built_here": []
     },
     {
+      "package": "com.used.aoe",
+      "file": "api/community/apps/com.used.aoe.json",
+      "name": "Always On Edge",
+      "icon": "https://play-lh.googleusercontent.com/QTuNapT60FRkjVHFUW_y-V0V4D_3uFngHuYqQR9wUZdZedLnfb-9uzm-R1CFlT2qmW936sSc1ygvCxJEGkOU=s128-rw",
+      "category": "Personalization",
+      "sources": 1,
+      "top": [
+        "Zdrgon"
+      ],
+      "built_here": []
+    },
+    {
       "package": "cz.alza.eshop",
       "file": "api/community/apps/cz.alza.eshop.json",
       "name": "Alza",
@@ -1196,11 +1141,11 @@
       "name": "Amazon India",
       "icon": "https://play-lh.googleusercontent.com/E2Nyw1kSrYFvi5DFOznWOR2iXY9mwxwfYHXV37aLHmuKtEW3gs7StIvVptoV2x8_ykiHQQmliwpfDsFm0Quuwbk=s128-rw",
       "category": "Shopping",
-      "sources": 6,
+      "sources": 5,
       "top": [
-        "Doom",
         "Proteus",
-        "Debakar"
+        "Debakar",
+        "Urro"
       ],
       "built_here": []
     },
@@ -1223,11 +1168,11 @@
       "name": "Amazon Shopping",
       "icon": "https://play-lh.googleusercontent.com/UIYZ9hTFNg-zZUg_uzLS9YdyDpvoo1VHNFb6VlzHy5JqNMq9Uq-p2S1VPwzXCipHTFacfGKhJkyAuKL19VVlcWA=s128-rw",
       "category": "Shopping",
-      "sources": 9,
+      "sources": 8,
       "top": [
         "De-Vanced",
-        "Doom",
-        "Proteus"
+        "Proteus",
+        "Mobile Enhancement"
       ],
       "built_here": []
     },
@@ -1280,26 +1225,13 @@
       "built_here": []
     },
     {
-      "package": "com.androholic.amoledpix",
-      "file": "api/community/apps/com.androholic.amoledpix.json",
-      "name": "AmoledPix",
-      "icon": "https://play-lh.googleusercontent.com/lei7zeC9KhdwRwEejaEjFTCR4NEsdR92dWcJYz2X-5Vk9CPVdPBRxwXODcou4GzS_LNw1EElcDtsnzfqz2_0qA=s128-rw",
-      "category": "Personalization",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "com.gombosdev.ampere",
       "file": "api/community/apps/com.gombosdev.ampere.json",
       "name": "Ampere",
       "icon": "https://play-lh.googleusercontent.com/lcX9_HYNjEpWRkE2YN5d_HLLmSXI80F_EjSv0TIZ7o7gzLlzCbvzJH6d4CckX2RrEZtK77Zs0aPJB0fVwjZgRg=s128-rw",
       "category": "Tools",
-      "sources": 3,
+      "sources": 2,
       "top": [
-        "Doom",
         "BlazeFTL",
         "BlazeFTL"
       ],
@@ -1384,22 +1316,9 @@
       "name": "AndroPods",
       "icon": "https://play-lh.googleusercontent.com/rkKIzZdciulWbRvZvw7hnlJ8Xb0qfl7mAm_qjmjwzRKiOwTIY6QL-4EWZ-vGe7-votZ3H6yvshzFs34oXjxN-co=s128-rw",
       "category": "Music & Audio",
-      "sources": 2,
-      "top": [
-        "Doom",
-        "Dudek"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "dev.dworks.apps.anexplorer",
-      "file": "api/community/apps/dev.dworks.apps.anexplorer.json",
-      "name": "AnExplorer",
-      "icon": "https://play-lh.googleusercontent.com/vTdVGEWefQrY2cT-5OZwGNLgfr6zVxavD1dMEcmuMjsfOL56GFa57AGLSnN_3lyn2KQjRgcf3XUhLvyAcTkI8Q=s128-rw",
-      "category": "Music & Audio",
       "sources": 1,
       "top": [
-        "Doom"
+        "Dudek"
       ],
       "built_here": []
     },
@@ -1485,18 +1404,6 @@
       "sources": 1,
       "top": [
         "Anilili"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "com.jndapp.anime.depth.live.wallpaper",
-      "file": "api/community/apps/com.jndapp.anime.depth.live.wallpaper.json",
-      "name": "Anime Depth Wallpapers",
-      "icon": "https://play-lh.googleusercontent.com/jYmevEkyKdHZs_FSQEIRg8Ifxx4YU2-BQtso3Z0iQkMPM9w9ZkrOcbD7rys6Kq34t4Evufy1UVOgwwP0y4KKWc8=s128-rw",
-      "category": "Personalization",
-      "sources": 1,
-      "top": [
-        "Doom"
       ],
       "built_here": []
     },
@@ -1641,7 +1548,7 @@
       "category": "Productivity",
       "sources": 1,
       "top": [
-        "Kanye"
+        "Blue"
       ],
       "built_here": []
     },
@@ -1730,18 +1637,6 @@
       "built_here": []
     },
     {
-      "package": "com.apkmirror.helper.prod",
-      "file": "api/community/apps/com.apkmirror.helper.prod.json",
-      "name": "APKMirror Installer",
-      "icon": "https://play-lh.googleusercontent.com/LqHlOO3vapxTGOa5OPjzXNGkAMUkgq-3s2-FjLNSgO1Po7S2gUTUctfeCMN3M7qiB58BgNY8xh9TfA8xTNnO5Q=s128-rw",
-      "category": "Tools",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "com.inwepo.apkinstaller",
       "file": "api/community/apps/com.inwepo.apkinstaller.json",
       "name": "APKS Installer",
@@ -1814,18 +1709,6 @@
       "built_here": []
     },
     {
-      "package": "com.shexa.permissionmanager",
-      "file": "api/community/apps/com.shexa.permissionmanager.json",
-      "name": "App Permission Manager",
-      "icon": "https://play-lh.googleusercontent.com/RzmOwc2oqu3vvXd8Lawc40E-f6OxrvwdmMUeei3Qj_fVAknevHOxWiCJ16Qw900hF-38mLPjq4Uez0Vxny1E=s128-rw",
-      "category": "Productivity",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "com.a0soft.gphone.uninstaller",
       "file": "api/community/apps/com.a0soft.gphone.uninstaller.json",
       "name": "App Usage",
@@ -1862,18 +1745,6 @@
         "Mobile Enhancement",
         "TV Stream",
         "TV"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "com.domobile.applockwatcher",
-      "file": "api/community/apps/com.domobile.applockwatcher.json",
-      "name": "AppLock Watcher",
-      "icon": "https://play-lh.googleusercontent.com/-ZMalXCxOparPYfsp2AoG0xZhK7qKKBueIQfUdp8GgkMhHdEK0XV4PawkjqT7ZKcLHQ0zcAc-Xrb2CCcIBA4xw=s128-rw",
-      "category": "",
-      "sources": 1,
-      "top": [
-        "Doom"
       ],
       "built_here": []
     },
@@ -2005,7 +1876,7 @@
       "file": "api/community/apps/com.ascent.json",
       "name": "Ascent",
       "icon": "https://play-lh.googleusercontent.com/iEDr6W8m6laWUupEn2SJ17zqUeOtqZMfHgkkVImYchCi2b2OUGWt7lzBmo-4AckRs4tL-rDFuJE0203ZkQIU=s128-rw",
-      "category": "Productivity",
+      "category": "",
       "sources": 1,
       "top": [
         "Foxxo"
@@ -2105,9 +1976,8 @@
       "name": "Athena",
       "icon": "https://play-lh.googleusercontent.com/k1Qzd6BjDsg2nYJWo_krDVIOBxpw0WUvB-V2HbDjRObUKL0nqa3nWruDBhys5OudD1qCgQztsYP0cU9-TniHzQ=s128-rw",
       "category": "Tools",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "Morning Entree"
       ],
       "built_here": []
@@ -2321,18 +2191,6 @@
       "built_here": []
     },
     {
-      "package": "eu.toneiv.cursor",
-      "file": "api/community/apps/eu.toneiv.cursor.json",
-      "name": "Auto Cursor",
-      "icon": "https://play-lh.googleusercontent.com/dHIU-kRSDaqujlYMDjxh_WkD9sCmw6pht1OzvBRG-hGDEFz4X8DlfAoVoRTYi3RHR2c9_HN17CHWlqsYhvRcug=s128-rw",
-      "category": "Tools",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "net.noople.autotransfer.lite",
       "file": "api/community/apps/net.noople.autotransfer.lite.json",
       "name": "Auto Transfer",
@@ -2374,9 +2232,8 @@
       "name": "Automate",
       "icon": "https://play-lh.googleusercontent.com/5zKwrzhGPJzJzHibo1JUdFvDNWyy6zpfMjObSwvEN46khSGnH3e8GoCLy5KrC-H8ib6cWxC8z0nms-LmKxqTCA=s128-rw",
       "category": "Tools",
-      "sources": 3,
+      "sources": 2,
       "top": [
-        "Doom",
         "Xtra Android",
         "Morning Entree"
       ],
@@ -2432,18 +2289,6 @@
       "built_here": []
     },
     {
-      "package": "me.highest.aviate",
-      "file": "api/community/apps/me.highest.aviate.json",
-      "name": "Aviate",
-      "icon": "https://play-lh.googleusercontent.com/ZX1j8pGqa0LCx1JEElM-fnmpXKSj9YSQIT-9l6r1CiJYfrRxLVAwYQPURD-lKeQcyAX9ACK-sf5JBC1X-HKPSt4=s128-rw",
-      "category": "Travel & Local",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "com.avito.android",
       "file": "api/community/apps/com.avito.android.json",
       "name": "Avito",
@@ -2477,18 +2322,6 @@
       "sources": 1,
       "top": [
         "Hoodles"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "com.mk.awake",
-      "file": "api/community/apps/com.mk.awake.json",
-      "name": "Awake",
-      "icon": "https://play-lh.googleusercontent.com/sM8nsi70w7Iw4q6dIv3OqIbhgM7WQN7djYSaK480rThfhp7CiaNgOB98fKthkuFVTHBSKBYHV9PgUKpQzOF4Lg=s128-rw",
-      "category": "Productivity",
-      "sources": 1,
-      "top": [
-        "Doom"
       ],
       "built_here": []
     },
@@ -2669,18 +2502,6 @@
       "sources": 1,
       "top": [
         "Morning Entree"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "com.azarlive.android",
-      "file": "api/community/apps/com.azarlive.android.json",
-      "name": "Azar",
-      "icon": "https://play-lh.googleusercontent.com/GfgLRTewZ9-xBUCTxJSDdObbVEaQ9YnVPkbfy9KpqD6F0ueKWGuTQYQcjbIBgcu1C-K0qIhYwXvzqAhGWw=s128-rw",
-      "category": "Communication",
-      "sources": 1,
-      "top": [
-        "JB"
       ],
       "built_here": []
     },
@@ -2878,7 +2699,7 @@
       "sources": 2,
       "top": [
         "Brave and universal",
-        "Kanye"
+        "Blue"
       ],
       "built_here": []
     },
@@ -2912,23 +2733,11 @@
       "name": "Battery Guru",
       "icon": "https://play-lh.googleusercontent.com/dGzjJqkvyNS6Iz4ze1YSaqTtzXu6PH8eiSVf56ALnykqigf9S_Sb36BvOA0xX_KVeUT8NJZDR20cIziK9nby=s128-rw",
       "category": "Tools",
-      "sources": 6,
+      "sources": 5,
       "top": [
-        "Doom",
         "Hooman",
-        "Morphe-Patches"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "com.sumyapplications.bluetooth.earphone",
-      "file": "api/community/apps/com.sumyapplications.bluetooth.earphone.json",
-      "name": "BatteryPods",
-      "icon": "https://play-lh.googleusercontent.com/Iq8kWjCCnecrWi5X58O-0_xGqJdCjjQsbT2e6M0FT4bv15vdFY7KpY2hbasWAS9iErT7k5Xf0kCpWVT8ZPN-Cs8=s128-rw",
-      "category": "Music & Audio",
-      "sources": 1,
-      "top": [
-        "Doom"
+        "Morphe-Patches",
+        "RGX"
       ],
       "built_here": []
     },
@@ -3004,6 +2813,18 @@
       "sources": 1,
       "top": [
         "Shuhaib"
+      ],
+      "built_here": []
+    },
+    {
+      "package": "com.torukmakto.beautyframe",
+      "file": "api/community/apps/com.torukmakto.beautyframe.json",
+      "name": "Beauty Frame",
+      "icon": "https://play-lh.googleusercontent.com/CJs3SLwmYJ1Svf4NAvaimRSCa2_K_hIvKU-A44GfZwayx4yU-SXaFOxYdgOdHQovE6MOZ7yB7LvucvIKozHHYWw=s128-rw",
+      "category": "Photography",
+      "sources": 1,
+      "top": [
+        "Zdrgon"
       ],
       "built_here": []
     },
@@ -3110,10 +2931,9 @@
       "name": "Bend",
       "icon": "https://play-lh.googleusercontent.com/A5OQ_por5PVY77jiDu-kz6HcK9HM6w2krTMKmhVnxC1gqE6B87roRmsr9d8AQOHplARn0vkphW4BejRMRIX84A=s128-rw",
       "category": "Health & Fitness",
-      "sources": 3,
+      "sources": 2,
       "top": [
         "Hoodles",
-        "Crackpipe Auto",
         "Crackpipe Auto"
       ],
       "built_here": []
@@ -3208,9 +3028,8 @@
       "name": "Beta Maniac",
       "icon": "https://play-lh.googleusercontent.com/BrdhfbHiJ47JW89QvMYuEQiWOX6yLFMYWSqZBVHmJ9os9U3eWb_2WotwozQJ58fwnLo3tkpnJkgp0T-Dbss=s128-rw",
       "category": "Lifestyle",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "Mobile Enhancement"
       ],
       "built_here": []
@@ -3335,7 +3154,7 @@
       "top": [
         "Stylus",
         "pigfoot",
-        "Kanye"
+        "Blue"
       ],
       "built_here": []
     },
@@ -3479,22 +3298,9 @@
       "name": "Block Blast!",
       "icon": "https://play-lh.googleusercontent.com/5FLR-EBlfNvoV9ydZkOMDqRF10nV64XcKdZzW_oQzmz2e8Me9PS5Zncnvviki0J3XumjO2a_lg6_IdwOqwnV=s128-rw",
       "category": "Puzzle",
-      "sources": 2,
-      "top": [
-        "Doom",
-        "Noam"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "game.puzzle.blockpuzzle",
-      "file": "api/community/apps/game.puzzle.blockpuzzle.json",
-      "name": "Block Puzzle",
-      "icon": "https://play-lh.googleusercontent.com/LykZe_bTYCKYSv8j903U7YSynvqmMTPaikpAHGiS65aYr_Za8RV9pGuXNqDhTmglMN6ppdB209IIihK874DxMA=s128-rw",
-      "category": "Puzzle",
       "sources": 1,
       "top": [
-        "Doom"
+        "Noam"
       ],
       "built_here": []
     },
@@ -3516,9 +3322,8 @@
       "name": "BlockerHero",
       "icon": "https://play-lh.googleusercontent.com/Yyv_3i0BxSyJrH390mRiBJPkz3lwTkY1dAJDLh6ncgm1ztgWodQ55jfsJSsF5syEGdeBr9fZz2bwDcY8_gg6AQ=s128-rw",
       "category": "Productivity",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "Hooman"
       ],
       "built_here": []
@@ -3532,18 +3337,6 @@
       "sources": 1,
       "top": [
         "Fluffy"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "com.blocking.sites",
-      "file": "api/community/apps/com.blocking.sites.json",
-      "name": "Blocking Sites",
-      "icon": "https://play-lh.googleusercontent.com/Cgv5XjCf0jeYgNL0f6wR0qFGmuEAdeJTc46HM0Ajmzt513fyN-KbY5wk1j8ZT0BLZjj59RplIcFSr41Swvqe_8Y=s128-rw",
-      "category": "Productivity",
-      "sources": 1,
-      "top": [
-        "Doom"
       ],
       "built_here": []
     },
@@ -3637,9 +3430,8 @@
       "name": "Bluetooth Keyboard & Mouse",
       "icon": "https://play-lh.googleusercontent.com/7af6nMnmHAjKu7IX-vxXT3FwsBOERHqt0_xEOoWLzSBtYRCaDA_yUwBbbIaEgZHEvN1syb1gZyopZ7qaZHrNzsI=s128-rw",
       "category": "Tools",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "hxreborn"
       ],
       "built_here": []
@@ -3662,22 +3454,9 @@
       "name": "Bluetooth Volume Manager",
       "icon": "https://play-lh.googleusercontent.com/ilGuA0JkppRjdJHKJBr3pBwndNN8dgn9Dmr6zVrWZc8N_-PJZx9bqpl2ot6NXWiF2OOSeWPS6bxtmhxnaJEG=s128-rw",
       "category": "Tools",
-      "sources": 2,
-      "top": [
-        "Doom",
-        "Morning Entree"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "com.blurams.ipc",
-      "file": "api/community/apps/com.blurams.ipc.json",
-      "name": "Blurams",
-      "icon": "https://play-lh.googleusercontent.com/va0hKwmF81DIXNYDmW6NhUGgmOeKZUmF_YcYWADs1-Yj4C4Kl5mpvBZVcEz8LevjNKhKrJt7wK13-L-vtzQxpQ=s128-rw",
-      "category": "Video Players & Editors",
       "sources": 1,
       "top": [
-        "Doom"
+        "Morning Entree"
       ],
       "built_here": []
     },
@@ -3687,9 +3466,8 @@
       "name": "BlurWall",
       "icon": "https://play-lh.googleusercontent.com/u8FMhHkOY7PxrEesd6DyJYirSsH8EJpMr3soeFp6Ou8mYqkc8UXoxP7Fs2idOa4pXVVjmzWtbiMBA5-SW1on=s128-rw",
       "category": "Personalization",
-      "sources": 4,
+      "sources": 2,
       "top": [
-        "Doom",
         "hxreborn",
         "Crackpipe Auto"
       ],
@@ -3716,18 +3494,6 @@
       "sources": 1,
       "top": [
         "Heval"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "com.wellocution.androidapp",
-      "file": "api/community/apps/com.wellocution.androidapp.json",
-      "name": "BoldVoice",
-      "icon": "https://play-lh.googleusercontent.com/aI9iST-qg6yYNkWYnxBzvuG4lqV-QymRJCBswy3AXNJP1URYOe4OyZaLXB62k6KOLKtnrCRH9vlCc6HAJCTl6A=s128-rw",
-      "category": "Education",
-      "sources": 1,
-      "top": [
-        "Doom"
       ],
       "built_here": []
     },
@@ -3773,8 +3539,9 @@
       "name": "Booking.com",
       "icon": "https://play-lh.googleusercontent.com/ozdbI6WGLCrPRNmc2TqrxgOx_TBIOB7WSeLE5iPkCuBiLyB0tkBo2o3l-VRdD71aKaY-mTwzLQY8zpeo9rOLkwA=s128-rw",
       "category": "Travel & Local",
-      "sources": 1,
+      "sources": 2,
       "top": [
+        "KazeXor",
         "JoFSlash"
       ],
       "built_here": []
@@ -3788,6 +3555,18 @@
       "sources": 1,
       "top": [
         "Heval"
+      ],
+      "built_here": []
+    },
+    {
+      "package": "com.bt.bms",
+      "file": "api/community/apps/com.bt.bms.json",
+      "name": "BookMyShow",
+      "icon": "https://play-lh.googleusercontent.com/TB_8RMvDjxGmx06LBK-8opRFJ0msb6hSZalEtOMBmxgJ4jYE_i0BmdRuMWChCE76tLnxoytZ75Cew_r0_JDd=s128-rw",
+      "category": "Entertainment",
+      "sources": 1,
+      "top": [
+        "Zdrgon"
       ],
       "built_here": []
     },
@@ -3898,9 +3677,8 @@
       "name": "Box Box",
       "icon": "https://play-lh.googleusercontent.com/rn3YS5OhNKLK95JBQAZ4ED7GTivqpnXST3nELLiyiCMb_KT-TjVNEyGvwFATCUk3EvmD2V22QvbY__hw8OXZ=s128-rw",
       "category": "Sports",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "Heval"
       ],
       "built_here": []
@@ -3976,7 +3754,7 @@
       "sources": 2,
       "top": [
         "Brave and universal",
-        "Kanye"
+        "Blue"
       ],
       "built_here": []
     },
@@ -4049,18 +3827,6 @@
       "sources": 1,
       "top": [
         "BadFella"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "com.bubblesoft.android.bubbleupnp",
-      "file": "api/community/apps/com.bubblesoft.android.bubbleupnp.json",
-      "name": "BubbleUPnP",
-      "icon": "https://play-lh.googleusercontent.com/qxoyFbOy-IUt7LUndpSr1fw3XglKTIc9Pt5vPiVMhUa_HUMS1uW9qC0kJn0bYWK4kPBUDqq6zEYzs-j5EXT_=s128-rw",
-      "category": "Video Players & Editors",
-      "sources": 1,
-      "top": [
-        "Doom"
       ],
       "built_here": []
     },
@@ -4205,9 +3971,8 @@
       "name": "BuzzCast",
       "icon": "https://play-lh.googleusercontent.com/_l6D_7UScwuYnEKxsAyuwHfcmkbjxi1Qd4uhE_BgpuT6nzDF_84npRopB6jc6ACJTKpYtvoN4nqGiPfmbJzg=s128-rw",
       "category": "Social",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "Wagg13Patch_Morphe"
       ],
       "built_here": []
@@ -4313,18 +4078,6 @@
       "built_here": []
     },
     {
-      "package": "com.calimoto.calimoto",
-      "file": "api/community/apps/com.calimoto.calimoto.json",
-      "name": "calimoto",
-      "icon": "https://play-lh.googleusercontent.com/kKaoi4tJiGPOoaTERi8PbT-mFNNhbttLUun_ywr8AxFIj6BV35mnQEAYkcklGwVTPFrk2k4XjwnHQjYtCzQiXjw=s128-rw",
-      "category": "Maps & Navigation",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "me.inakitajes.calisteniapp",
       "file": "api/community/apps/me.inakitajes.calisteniapp.json",
       "name": "Calisteniapp",
@@ -4373,18 +4126,6 @@
       "built_here": []
     },
     {
-      "package": "com.catalinagroup.callrecorder",
-      "file": "api/community/apps/com.catalinagroup.callrecorder.json",
-      "name": "Call Recorder",
-      "icon": "https://play-lh.googleusercontent.com/dJwOASgiOu0tCod_WeCDjX9d_oJI9SuZpmtFlSP6ATA63hXM8pUxnTp1HCI9YK1jD5v2lQw3JSKEWatwDzPMQg=s128-rw",
-      "category": "Tools",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "org.skvalex.cr",
       "file": "api/community/apps/org.skvalex.cr.json",
       "name": "Call Recorder - SKVALEX",
@@ -4402,22 +4143,9 @@
       "name": "Calm",
       "icon": "https://play-lh.googleusercontent.com/Xkdn4M50zGD8JQk4jsNSAu_s5XaaPJDDTifjTi52R3lnKYYhva9mnNsxKG3rE2Ib-yspI90WWXrIqneMHlL0ag=s128-rw",
       "category": "Health & Fitness",
-      "sources": 2,
-      "top": [
-        "Doom",
-        "Hyzor"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "com.funnmedia.calory",
-      "file": "api/community/apps/com.funnmedia.calory.json",
-      "name": "Calory",
-      "icon": "https://play-lh.googleusercontent.com/TXCHLJJ7dK8lLKptjcLyDdhHQQFd4uaLanntYSNHsSu0tYuo0goLBBbH_vSRGgRRZn4z6_6sz8EiHjc2zh2g=s128-rw",
-      "category": "Health & Fitness",
       "sources": 1,
       "top": [
-        "Doom"
+        "Hyzor"
       ],
       "built_here": []
     },
@@ -4475,11 +4203,11 @@
       "name": "CamScanner",
       "icon": "https://play-lh.googleusercontent.com/XSoqEDquJuenUosbMN_EA2n2U5lsomPEUdCKj4j9bUdPfdWMCtRqXlyPgQ6zxQxWaDFIXrqbqyFjwXQ5FMYubw=s128-rw",
       "category": "Productivity",
-      "sources": 5,
+      "sources": 4,
       "top": [
-        "Doom",
         "Heval",
-        "Hoodles"
+        "Hoodles",
+        "pigfoot"
       ],
       "built_here": []
     },
@@ -4521,18 +4249,6 @@
       "built_here": []
     },
     {
-      "package": "com.canva.editor",
-      "file": "api/community/apps/com.canva.editor.json",
-      "name": "Canva",
-      "icon": "https://play-lh.googleusercontent.com/52fzAlhKzDyZV8ttyQ_DHB-jOeLZAZEdKlgXnWL__YNMZuvsoRCshJX5mr_ArFZjK7rte4hqEJ4ucjtuKJK5=s128-rw",
-      "category": "Art & Design",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "com.instructure.candroid",
       "file": "api/community/apps/com.instructure.candroid.json",
       "name": "Canvas Student",
@@ -4550,8 +4266,9 @@
       "name": "CapCut",
       "icon": "https://play-lh.googleusercontent.com/M78HyakHaxKrjoeqYx41E9DXfVYYtx67nvc7Ks4G4zFQeaAJdGCi8gzzGSrHIwlrmnJS6zD9S4fAXqdEwfuHQAQ=s128-rw",
       "category": "Video Players & Editors",
-      "sources": 2,
+      "sources": 3,
       "top": [
+        "KazeXor",
         "Chiggi",
         "kveld9 Extra"
       ],
@@ -4566,18 +4283,6 @@
       "sources": 1,
       "top": [
         "Morning Entree"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "eu.darken.capod",
-      "file": "api/community/apps/eu.darken.capod.json",
-      "name": "CAPod",
-      "icon": "https://play-lh.googleusercontent.com/hoY_DnqaWHgEjOyXZQCbpwwLtOvjT69iqFDQl2LYwUOYpiMh9zOPT8IMDpL5RhS74TC5JbvaD7pITOQV5OHw=s128-rw",
-      "category": "Tools",
-      "sources": 1,
-      "top": [
-        "Doom"
       ],
       "built_here": []
     },
@@ -4600,9 +4305,8 @@
       "name": "Carbon",
       "icon": "https://play-lh.googleusercontent.com/xh_SCE1_93pOL_plTk450pnGx9uDxf2yhIaI_S4Ew0B8oTu9kde8mnTz5K0WDqIchUREMctKWdMErCpWNAxV=s128-rw",
       "category": "Health & Fitness",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "Beyonder"
       ],
       "built_here": []
@@ -4644,26 +4348,13 @@
       "built_here": []
     },
     {
-      "package": "com.saldous.casetracker",
-      "file": "api/community/apps/com.saldous.casetracker.json",
-      "name": "Case Tracker",
-      "icon": "https://play-lh.googleusercontent.com/MBF03v1RSEaq48wgwU8PWtrXPud7l9Gak0U5EywEdEWP2OD-mASssBpJQi0UUf4HaZDVpfFLrxXesyzD2IbWnw=s128-rw",
-      "category": "Tools",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "com.budget.tracker_app",
       "file": "api/community/apps/com.budget.tracker_app.json",
       "name": "Cashew",
       "icon": "https://play-lh.googleusercontent.com/VQ1Nyf_vXLkr2anxhD0tHvtzpM93beJa5lZcSuDy52WTHEdidajo59pB-1RGHy9S8fBz6ylTUzGFD6V7hoK3elY=s128-rw",
       "category": "Finance",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "Hooman"
       ],
       "built_here": []
@@ -4677,18 +4368,6 @@
       "sources": 1,
       "top": [
         "hxreborn"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "cast.video.screenmirroring.casttotv",
-      "file": "api/community/apps/cast.video.screenmirroring.casttotv.json",
-      "name": "Cast to TV",
-      "icon": "https://play-lh.googleusercontent.com/LkMADlrPNVXnrnUKPzfnvJ2cNn48f_UJhMrN_wTUqWRY80GQvkRrb4P6CAGKBHMjtrBL6SKJVq_gGf_bXRWuxw=s128-rw",
-      "category": "Video Players & Editors",
-      "sources": 1,
-      "top": [
-        "Doom"
       ],
       "built_here": []
     },
@@ -4847,18 +4526,6 @@
       "sources": 1,
       "top": [
         "henr1klmb-patches"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "dev.km.android.chargemeter",
-      "file": "api/community/apps/dev.km.android.chargemeter.json",
-      "name": "Charge Meter",
-      "icon": "https://play-lh.googleusercontent.com/bQDgmBCZoMRRfkHMF3nzolNptg0joJ9eGqtdyb72U0Sapk85I_nR9Mt6bAwjVZEpNr1qOmz4PXeYRdZqgxMFd4E=s128-rw",
-      "category": "Tools",
-      "sources": 1,
-      "top": [
-        "Doom"
       ],
       "built_here": []
     },
@@ -5166,9 +4833,8 @@
       "name": "Citizen",
       "icon": "https://play-lh.googleusercontent.com/WI55Qb1VObnbMnWXtYHSibC2n4dSD3ZRQc1bIjn61nBG-RWP1sBWD2WGhW_BdZwGp68u6OThbaEh8uWrkO3t_A=s128-rw",
       "category": "News & Magazines",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "Ben"
       ],
       "built_here": []
@@ -5191,9 +4857,8 @@
       "name": "Citymapper",
       "icon": "https://play-lh.googleusercontent.com/U0baiS5SFsdl6hU6WW2Rq94xd5lIscxgwVZNw0rsN2G7Tqlg3m86KieOuhgR9GTQZMYngD_ilppCeot9lBuBPQ=s128-rw",
       "category": "Maps & Navigation",
-      "sources": 3,
+      "sources": 2,
       "top": [
-        "Doom",
         "zPatches",
         "shini-cell"
       ],
@@ -5241,11 +4906,11 @@
       "name": "Claude",
       "icon": "https://play-lh.googleusercontent.com/YeFCFSW5LkBVdsEAL_fjzxDxTbhKz31j1uZUfDbSaCeM0t4Bi3SqyHTWzWsUsZnbwjofXhYajitG_gr2_B2xil8=s128-rw",
       "category": "Productivity",
-      "sources": 4,
+      "sources": 5,
       "top": [
         "Proteus",
-        "Wagg13Patch_Morphe",
-        "Ahmed Yarub"
+        "toidicakhia",
+        "Wagg13Patch_Morphe"
       ],
       "built_here": []
     },
@@ -5282,18 +4947,6 @@
       "sources": 1,
       "top": [
         "Morning Entree"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "com.inscode.autoclicker",
-      "file": "api/community/apps/com.inscode.autoclicker.json",
-      "name": "Clickmate",
-      "icon": "https://play-lh.googleusercontent.com/qPBtAmkh80PDy1ExUH4aafQVJ0zl9rNr5Lj2SJm3RJDJkjyd6tDEozuw-s1nGlXMZci83H27x7SCYey3vxVRDmc=s128-rw",
-      "category": "Tools",
-      "sources": 1,
-      "top": [
-        "Doom"
       ],
       "built_here": []
     },
@@ -5353,9 +5006,8 @@
       "name": "Clue Period & Cycle Tracker",
       "icon": "https://play-lh.googleusercontent.com/k6vuyDURLVvlHryevs4WdWeG5rqtUMYWqxz4rv-VQdI8Atf6k1xSBG2Vj8_OSqwDf3s8xB7y1dbjFvobP9bxaQ=s128-rw",
       "category": "Health & Fitness",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "Nibih"
       ],
       "built_here": []
@@ -5489,9 +5141,8 @@
       "name": "ColorNote",
       "icon": "https://play-lh.googleusercontent.com/IoYdXZ5Z9ooJ7QoQA4LOACcrXhndg3nBZgy81s4UmxuQUoXB-gwAlGXyf1qFrYxTXxGsFE6jFwYuFXWJe0InYnw=s128-rw",
       "category": "Productivity",
-      "sources": 3,
+      "sources": 2,
       "top": [
-        "Doom",
         "Morning Entree",
         "Wagg13Patch_Morphe"
       ],
@@ -5750,18 +5401,6 @@
       "built_here": []
     },
     {
-      "package": "me.gira.widget.countdown",
-      "file": "api/community/apps/me.gira.widget.countdown.json",
-      "name": "Countdown Widget",
-      "icon": "https://play-lh.googleusercontent.com/HokfhECvtC_R0iahgMtOk2fnDgV1rp51CDM-27oorsydZsFdgbGcMddVUladDRs94ceBSacp_rpIXAGrMbuMy7I=s128-rw",
-      "category": "Productivity",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "com.izorg.munchkin",
       "file": "api/community/apps/com.izorg.munchkin.json",
       "name": "Counter",
@@ -5815,9 +5454,8 @@
       "name": "CPU-Z",
       "icon": "https://play-lh.googleusercontent.com/ZrHa04Sd63PqJNHlvpCz8K94AKdmqDmCacf6iQ0rBZs4s7JmcevoetuduWsRo3S3SC0DIDh273mwU_P0gSc2cQ=s128-rw",
       "category": "Tools",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "Wagg13Patch_Morphe"
       ],
       "built_here": []
@@ -5966,9 +5604,8 @@
       "name": "Crime Radar",
       "icon": "https://play-lh.googleusercontent.com/3b7_a7m50wFj68Afd6q0bhq2HPTWQlgeViv9B9tEbhChS3h4nVTo-HotZF4OmShKwT2_zhNAr3alwYRWBjiC_g=s128-rw",
       "category": "News & Magazines",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "CrimeRadar"
       ],
       "built_here": []
@@ -5983,6 +5620,18 @@
       "top": [
         "Hooman",
         "Dutch App"
+      ],
+      "built_here": []
+    },
+    {
+      "package": "com.nytimes.wordgame",
+      "file": "api/community/apps/com.nytimes.wordgame.json",
+      "name": "Crossplay - NYT Games",
+      "icon": "https://play-lh.googleusercontent.com/Ptvds48pZel6go9wNexOH_cSAO52n31hRZ7DSUMqYVIu-1h9SFIR1efksE19x_kOuhE8DNBeVEa9Y8VfoTdN7oY=s128-rw",
+      "category": "Word",
+      "sources": 1,
+      "top": [
+        "DanielTheManiel"
       ],
       "built_here": []
     },
@@ -6079,9 +5728,8 @@
       "name": "Cube Solver",
       "icon": "https://play-lh.googleusercontent.com/LgVoi5xD9WDswkXhpBXd85Ad1SE_e98uH2LYvOC2e6ls5T4yusM23VRs4gJcqJo70dg7LkG03WvqvyNSjWXdkw=s128-rw",
       "category": "Puzzle",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "Logm1lo"
       ],
       "built_here": []
@@ -6180,18 +5828,6 @@
       "sources": 1,
       "top": [
         "Hoodles"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "com.eterno",
-      "file": "api/community/apps/com.eterno.json",
-      "name": "Dailyhunt",
-      "icon": "https://play-lh.googleusercontent.com/gQO-QGyxpIHxi2BpUbz00wwssXNO1qIpEkafN8FrxJi0wiD4ZiKT4KYFcUFLI2DvyrS_vV0UGXY0WRt612t3=s128-rw",
-      "category": "News & Magazines",
-      "sources": 1,
-      "top": [
-        "Doom"
       ],
       "built_here": []
     },
@@ -6446,8 +6082,9 @@
       "name": "DeepSeek - AI Assistant",
       "icon": "https://play-lh.googleusercontent.com/6acgsFuPK-ynZRKRvbvEhhC5jcUJybr5Dnsy9cU1OPIxiDazubiqYqfq3nGOKSq-EG3G_6VtxM7tjRV_jiaK=s128-rw",
       "category": "Productivity",
-      "sources": 1,
+      "sources": 2,
       "top": [
+        "hxreborn",
         "bicybert"
       ],
       "built_here": []
@@ -6508,9 +6145,8 @@
       "name": "Depth Live Wallpaper",
       "icon": "https://play-lh.googleusercontent.com/h9g140jbgc6tR6o2VgL2lF0OYTr8cq2n9x_GihS_Toxe3PioggBfXHzIwM2OeNeEyWHfZFpqoMov5Whdm_qMeg=s128-rw",
       "category": "Personalization",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "LaKaka"
       ],
       "built_here": []
@@ -6649,6 +6285,18 @@
       "built_here": []
     },
     {
+      "package": "com.educate.pdfconverter",
+      "file": "api/community/apps/com.educate.pdfconverter.json",
+      "name": "Digital To Printable",
+      "icon": "https://play-lh.googleusercontent.com/A8JGdsFDaLlQ4HtmgkIHg_0kp7X0udZgNq2W9xZme7nQZyX7ocCEiL9ItpN_meAZCpOc5dJA8QyeVujxHFA4WQ=s128-rw",
+      "category": "Education",
+      "sources": 1,
+      "top": [
+        "Zdrgon"
+      ],
+      "built_here": []
+    },
+    {
       "package": "net.uniquegem.directchat",
       "file": "api/community/apps/net.uniquegem.directchat.json",
       "name": "DirectChat",
@@ -6678,7 +6326,7 @@
       "name": "Discord",
       "icon": "https://play-lh.googleusercontent.com/w2DdjDHGSj3DQElQQM0_J3PsNsALS-WD3CBeH0aXOYceR-F3aT02gFonhoFzz-Tc9ec8Dx9cLqh48-tzIFcP=s128-rw",
       "category": "Communication",
-      "sources": 11,
+      "sources": 12,
       "top": [
         "Bettercord",
         "Sunbird",
@@ -6757,6 +6405,18 @@
       "sources": 1,
       "top": [
         "PatchLab"
+      ],
+      "built_here": []
+    },
+    {
+      "package": "com.divtracker.stockapp",
+      "file": "api/community/apps/com.divtracker.stockapp.json",
+      "name": "Dividend Tracker: Stock Market",
+      "icon": "https://play-lh.googleusercontent.com/7pdQY2N06vqZ-pWZjIiLFSiGLz4ut1RbelRDsM7gykdggmb1WXlyvN_gNzgRFFJJ3C92-1rCyS14ImHfi6XHEA=s128-rw",
+      "category": "Finance",
+      "sources": 1,
+      "top": [
+        "Zdrgon"
       ],
       "built_here": []
     },
@@ -6885,18 +6545,6 @@
       "built_here": []
     },
     {
-      "package": "com.king.moja",
-      "file": "api/community/apps/com.king.moja.json",
-      "name": "DooFlix",
-      "icon": "https://play-lh.googleusercontent.com/cWZxjwxwdCTsiVLOE1-Bm3_W6Od-YP7pQjumQiL4NJxAhC9TQlJDWIZP1p1U9gzGePlNWTx_AwTl-mbaNn0cQEONVf0IzPKQRrzymg=s128-rw",
-      "category": "",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "com.dopaminetv",
       "file": "api/community/apps/com.dopaminetv.json",
       "name": "DopamineTV",
@@ -6963,9 +6611,8 @@
       "name": "DramaBox",
       "icon": "https://play-lh.googleusercontent.com/GGi0g65ySR86svFuxny2J2FgfkTZuFlJcftmeAZ_bZ7sM86XfwUNL1h9omSyoRKha1c1-_BoFkUbyJz2VSXI=s128-rw",
       "category": "Entertainment",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "MightyMich"
       ],
       "built_here": []
@@ -7199,7 +6846,7 @@
       "top": [
         "hxreborn",
         "MightyMich",
-        "Hoodles"
+        "KazeXor"
       ],
       "built_here": []
     },
@@ -7470,18 +7117,6 @@
       "built_here": []
     },
     {
-      "package": "com.mahersafadi.electron",
-      "file": "api/community/apps/com.mahersafadi.electron.json",
-      "name": "Electron",
-      "icon": "https://play-lh.googleusercontent.com/0t-xeeDB6UuldF-nGTXFlE1Yvzm1NVBx-bYdnVYCdMfIyyT0niQNLa9dYLketH9ESOpeF4YzuihgI_Mz6SnlgQ=s128-rw",
-      "category": "Tools",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "com.wonder",
       "file": "api/community/apps/com.wonder.json",
       "name": "Elevate - Brain Training",
@@ -7559,11 +7194,11 @@
       "name": "ES File Explorer",
       "icon": "https://lh3.googleusercontent.com/GXJtgfcxiEaLabZDmJasdFYB74hSSz1M5fdpKA0wPAmobuI1uc6mcSH_tTdu5XpQaNES=s128-rw",
       "category": "",
-      "sources": 5,
+      "sources": 4,
       "top": [
-        "Doom",
         "BlazeFTL",
-        "Akkay"
+        "Akkay",
+        "ES File Explorer Optimized Suite"
       ],
       "built_here": []
     },
@@ -7720,9 +7355,8 @@
       "name": "Excel",
       "icon": "https://play-lh.googleusercontent.com/yycGmvRqYttLxLsu_2mMo17jb5KVfrSSj0W67w5nN6QcOn30HIxQ7DBwdNVtbTRTFCQNd5vNyd-bgeGfmiSS=s128-rw",
       "category": "Productivity",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "Proteus"
       ],
       "built_here": []
@@ -7846,7 +7480,7 @@
       "name": "Facebook",
       "icon": "https://play-lh.googleusercontent.com/12KEJDhgk6oyE1VgmfCuFzFrQripZ_endElbvEhU1rZawQgV3RI-v3II8fDslI1sdC_WKBkmtxS3jxuIihk33Q=s128-rw",
       "category": "Social",
-      "sources": 9,
+      "sources": 10,
       "top": [
         "De-Vanced",
         "Hushfacebook",
@@ -7860,9 +7494,10 @@
       "name": "Facebook Lite",
       "icon": "https://play-lh.googleusercontent.com/HWNSz5n5jIISnAJDfnReYsNN565LJlEBfg8GoCsGWpS-rbt9txAwXCQCSJkpl8UObQLRqrGx2xi50epl1JfKP4o=s128-rw",
       "category": "Social",
-      "sources": 2,
+      "sources": 3,
       "top": [
         "KazeXor",
+        "Morphe FB Lite",
         "Morphe FB Lite"
       ],
       "built_here": []
@@ -8078,18 +7713,6 @@
       "built_here": []
     },
     {
-      "package": "com.feeperfect.airsend.android",
-      "file": "api/community/apps/com.feeperfect.airsend.android.json",
-      "name": "Feem",
-      "icon": "https://play-lh.googleusercontent.com/wp1PqGSXSKS3_CJIplLMCllKBWDng5lvuM-WBIei1PwPZImF5OmsKF6fyZN671lDsIt5fx1i36egxfgmTVdw=s128-rw",
-      "category": "Tools",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "gov.fema.mobile.android",
       "file": "api/community/apps/gov.fema.mobile.android.json",
       "name": "FEMA",
@@ -8131,9 +7754,8 @@
       "name": "File Manager",
       "icon": "https://play-lh.googleusercontent.com/ks-rS8x71PjjK3fRF6bqtkarpsczS6hiErvgmK2Y0uivOjYxZjPMoyZhagZiiM8Y5mu2pjyX_UwHP9OmmXRWGGQ=s128-rw",
       "category": "Productivity",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "dieroboter"
       ],
       "built_here": []
@@ -8290,30 +7912,6 @@
       "built_here": []
     },
     {
-      "package": "com.fitbod.fitbod",
-      "file": "api/community/apps/com.fitbod.fitbod.json",
-      "name": "Fitbod",
-      "icon": "https://play-lh.googleusercontent.com/bHwuoAEtZW40k3A15ya6of1_p930CXTXGNy01ybT3ICFciBum0PLnIfWjwWFk2iiKsSXdusVQTOckn7rTMREBA=s128-rw",
-      "category": "Health & Fitness",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "com.nutrition.technologies.Fitia",
-      "file": "api/community/apps/com.nutrition.technologies.Fitia.json",
-      "name": "Fitia",
-      "icon": "https://play-lh.googleusercontent.com/mJGJbyI6KAfa4RfGX2uehPoceAl1abtme6J8WcqxhOkuUkQcZbq1MKZpSTkToMusytCpA-uf1_D21JrSHiInEA=s128-rw",
-      "category": "Health & Fitness",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "com.ashtoncofer.Buzz",
       "file": "api/community/apps/com.ashtoncofer.Buzz.json",
       "name": "Fizz",
@@ -8374,18 +7972,6 @@
       "built_here": []
     },
     {
-      "package": "com.flightaware.android.liveFlightTracker",
-      "file": "api/community/apps/com.flightaware.android.liveFlightTracker.json",
-      "name": "FlightAware",
-      "icon": "https://play-lh.googleusercontent.com/8a6whh4j6GTSlj2KCmY749Y912Oi-x0kO5n0X28T8bW3UmYs0jJUOxeIwxEjNNucoWBtbr5-1PxqBT6WUxlsx5s=s128-rw",
-      "category": "Travel & Local",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "com.flightconnections",
       "file": "api/community/apps/com.flightconnections.json",
       "name": "FlightConnections",
@@ -8403,9 +7989,8 @@
       "name": "Flightradar24",
       "icon": "https://play-lh.googleusercontent.com/8KtIuiRHYtY0XJigXIl-iN6X6-ht85ELWXFiynenpCW40b6zNUnLFGKwIN0iITV_1L3sN3G53PaiNiWsn5RSIv8=s128-rw",
       "category": "Travel & Local",
-      "sources": 3,
+      "sources": 2,
       "top": [
-        "Doom",
         "Hooman",
         "jagjordi"
       ],
@@ -8490,11 +8075,23 @@
       "name": "Flitsmeister",
       "icon": "https://play-lh.googleusercontent.com/GUxm2_NOmZCtsNZesNChK_eh2NnIe_6f5RCPWoW9u5dD4LPELw4SOaciGB2kPVdCWyi7yp0HEdfr-YBvIghi=s128-rw",
       "category": "Maps & Navigation",
-      "sources": 4,
+      "sources": 3,
       "top": [
         "Dutch App",
         "Crackpipe Auto",
-        "Crackpipe Auto"
+        "Retro Map"
+      ],
+      "built_here": []
+    },
+    {
+      "package": "com.masdim.floabuzz",
+      "file": "api/community/apps/com.masdim.floabuzz.json",
+      "name": "Floabuzz",
+      "icon": "https://play-lh.googleusercontent.com/wuUdlNPdMTf71d07vy5rRG_uxAbNcv2GZn0SNp7l1xBIEC6HxmbqRgA0mZVTW9evwOle-C64Ui_omtYm-JrxXg=s128-rw",
+      "category": "Entertainment",
+      "sources": 1,
+      "top": [
+        "Zdrgon"
       ],
       "built_here": []
     },
@@ -8528,9 +8125,8 @@
       "name": "Flud",
       "icon": "https://play-lh.googleusercontent.com/35qFT59FXT_QogXSqzkeV76iK23g3932gUM1ye7HIC_q_ELO9cTuYBLAJvTXIeeTLUk72UT_LxgqIg946p7DSQ=s128-rw",
       "category": "Video Players & Editors",
-      "sources": 3,
+      "sources": 2,
       "top": [
-        "Doom",
         "Morning Entree",
         "KineStop"
       ],
@@ -8945,18 +8541,6 @@
       "built_here": []
     },
     {
-      "package": "com.kajda.fuelio",
-      "file": "api/community/apps/com.kajda.fuelio.json",
-      "name": "Fuelio",
-      "icon": "https://play-lh.googleusercontent.com/FqW89BfvQ0A29tY1OrmDZNqDw5dX0mt3qUwPf6HxcoEvomRwZphlBC54bSEK8DAhIwnXK7XGyHwoL3Od-ZuTPg=s128-rw",
-      "category": "Auto & Vehicles",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "com.fun.mxw",
       "file": "api/community/apps/com.fun.mxw.json",
       "name": "Fun Print",
@@ -9143,7 +8727,7 @@
       "name": "Gboard",
       "icon": "https://play-lh.googleusercontent.com/J4vZ82VsZjnsRsI6ckQFXlO36_52QJerqG5-HfLgHffS34I4EfoAFfNdbf6s4wBAsUEf8DOJVEDEHh5tzWbrnA=s128-rw",
       "category": "Tools",
-      "sources": 46,
+      "sources": 48,
       "top": [
         "PixelBoard",
         "Gboard",
@@ -9172,7 +8756,7 @@
       "sources": 2,
       "top": [
         "Dutch App",
-        "DutchPharaoh Gearslip"
+        "DutchPharaoh"
       ],
       "built_here": []
     },
@@ -9199,18 +8783,6 @@
       "sources": 1,
       "top": [
         "Fakh"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "com.thegrizzlylabs.geniusscan.free",
-      "file": "api/community/apps/com.thegrizzlylabs.geniusscan.free.json",
-      "name": "Genius Scan",
-      "icon": "https://play-lh.googleusercontent.com/SK7dINLoGBg4JFtGP__81cj7F-0q8hTd6L_Laug7oOUXE5fiGfh9kcA-kHeic1RlDzwOnMfU91tpazGOsRnrSg=s128-rw",
-      "category": "Business",
-      "sources": 1,
-      "top": [
-        "Doom"
       ],
       "built_here": []
     },
@@ -9245,8 +8817,9 @@
       "name": "Geometry Dash SubZero",
       "icon": "https://play-lh.googleusercontent.com/TU7evnDya31k2v4vcWrMhBmcNUd4e1-egTqfZ3ELv_xZrvsvL2BxZj7RVnbhVvcaYXpE-TOXWDE4iI2vcDKZ8A=s128-rw",
       "category": "Arcade",
-      "sources": 1,
+      "sources": 2,
       "top": [
+        "Morphe-Patches",
         "dieroboter"
       ],
       "built_here": []
@@ -9394,10 +8967,11 @@
       "name": "Gmail",
       "icon": "https://play-lh.googleusercontent.com/c6KD_8-GvnGRJA4lRQ4y5YnUa3-LOeYAS7ubw1jWyB9bmr6Kj6zzRvh2A5WBB-Vd3e6zhElmhDv07fCJx2Fc=s128-rw",
       "category": "Communication",
-      "sources": 2,
+      "sources": 3,
       "top": [
         "bearinmind",
-        "mlkemac"
+        "mlkemac",
+        "KA4E6"
       ],
       "built_here": []
     },
@@ -9410,6 +8984,18 @@
       "sources": 1,
       "top": [
         "De-Vanced"
+      ],
+      "built_here": []
+    },
+    {
+      "package": "app.goatlas.mobile",
+      "file": "api/community/apps/app.goatlas.mobile.json",
+      "name": "GoAtlas",
+      "icon": "https://play-lh.googleusercontent.com/1HMrrmjDqqvZBsI_IGKM4iiB2w3ksdq26zt7JHe5mFFBhWsLsJugHWCdG1SJMhDEHwjVw4PPGHaBUBfFMxQ-=s128-rw",
+      "category": "Health & Fitness",
+      "sources": 1,
+      "top": [
+        "Zdrgon"
       ],
       "built_here": []
     },
@@ -9592,7 +9178,7 @@
       "name": "Google Maps",
       "icon": "https://play-lh.googleusercontent.com/B8pdO_2K5nBsF0g1h6dKwV_jQFLP-XombGDEQGtJT-mw1EUKCKJpa9lBGCF4rP_MwCsozSXyvI3z19g9R3J4=s128-rw",
       "category": "Travel & Local",
-      "sources": 21,
+      "sources": 22,
       "top": [
         "bearinmind",
         "KazeXor",
@@ -9648,11 +9234,11 @@
       "name": "Google Photos",
       "icon": "https://play-lh.googleusercontent.com/kErBTF4VcGwhtKbCr80Bs2R1lNZiYkHbKcf1i3ZF6dg_5LqDAlCI4wU-nzwvo7PAbxeBXM_tv1hc11gr4aIIW-Q=s128-rw",
       "category": "Photography",
-      "sources": 10,
+      "sources": 9,
       "top": [
         "De-Vanced",
-        "Doom",
-        "bearinmind"
+        "bearinmind",
+        "Loki"
       ],
       "built_here": []
     },
@@ -9836,18 +9422,6 @@
       "sources": 1,
       "top": [
         "Navhi"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "com.oasisfeng.greenify",
-      "file": "api/community/apps/com.oasisfeng.greenify.json",
-      "name": "Greenify",
-      "icon": "https://play-lh.googleusercontent.com/4Uqi_lGZdgUL4GGxELdNdBaDMs2OjhC9emw5LWtEb1XN3NWlybG9IYD5yXSLuhwtt66cuMz4L4zWYgXzgxR1sA=s128-rw",
-      "category": "Tools",
-      "sources": 1,
-      "top": [
-        "Doom"
       ],
       "built_here": []
     },
@@ -10219,18 +9793,6 @@
       "built_here": []
     },
     {
-      "package": "hd.uhd.live.wallpapers.topwallpapers",
-      "file": "api/community/apps/hd.uhd.live.wallpapers.topwallpapers.json",
-      "name": "HD UHD Live Wallpapers",
-      "icon": "https://play-lh.googleusercontent.com/NT1JZ12eDms1TOIQd-yoQy2O9sZC_8y5VWLJE-6LekYLsDWEjY6BaAuklOZYypTs1OgzZfUPLYofNhYq2KXrSLE=s128-rw",
-      "category": "Personalization",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "com.hdoapp.hdo_box",
       "file": "api/community/apps/com.hdoapp.hdo_box.json",
       "name": "HDO BOX",
@@ -10311,18 +9873,6 @@
       "sources": 1,
       "top": [
         "Beyonder"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "increaseheightworkout.heightincreaseexercise.tallerexercise",
-      "file": "api/community/apps/increaseheightworkout.heightincreaseexercise.tallerexercise.json",
-      "name": "Height Increase",
-      "icon": "https://play-lh.googleusercontent.com/x8JNz21vOMIGaU6r1qAksVu2cH100Z1E5WKzKB24GK6PhYpF_VePmCRUYE9XN5za-IzD6c0Wv52fm8YNHFuwjGQ=s128-rw",
-      "category": "Health & Fitness",
-      "sources": 1,
-      "top": [
-        "Doom"
       ],
       "built_here": []
     },
@@ -10410,18 +9960,6 @@
       "sources": 1,
       "top": [
         "SARVO"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "com.tafayor.hibernator",
-      "file": "api/community/apps/com.tafayor.hibernator.json",
-      "name": "Hibernator",
-      "icon": "https://play-lh.googleusercontent.com/evZf3MH6957tqcIGaGqOyytkXRnrOagMDz00UHR0S13_6P46MihR5TPeZxpr-lautYOLAvvXAx45sIbA5towQA=s128-rw",
-      "category": "Tools",
-      "sources": 1,
-      "top": [
-        "Doom"
       ],
       "built_here": []
     },
@@ -10549,18 +10087,6 @@
       "built_here": []
     },
     {
-      "package": "com.alexandrucene.dayhistory",
-      "file": "api/community/apps/com.alexandrucene.dayhistory.json",
-      "name": "Historical Calendar",
-      "icon": "https://play-lh.googleusercontent.com/wyJ9Mw4u63ai7NKa30_Dq1At7dFKuI4-IeAmM3qGcMvTh5wlpbq784B7qYBlJ2Q-EL6kop0W-IGB0maQq2XBGIo=s128-rw",
-      "category": "Education",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "be.persgroep.android.news.mobilehln",
       "file": "api/community/apps/be.persgroep.android.news.mobilehln.json",
       "name": "HLN",
@@ -10581,18 +10107,6 @@
       "sources": 1,
       "top": [
         "Media"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "org.hola.play",
-      "file": "api/community/apps/org.hola.play.json",
-      "name": "Hola VPN Proxy Plus",
-      "icon": "https://play-lh.googleusercontent.com/0XpdhvjM2TUxAD4pDvp-Bd9OHRNfkfnO5iRDLEKyyjj9cnmvjYb8kH5vhVASlXSRgjHKDTgncioNqhb3Hunxew=s128-rw",
-      "category": "Tools",
-      "sources": 1,
-      "top": [
-        "Doom"
       ],
       "built_here": []
     },
@@ -10626,9 +10140,8 @@
       "name": "Home Workout",
       "icon": "https://play-lh.googleusercontent.com/NlQFS5pgo96dzbRuwZfkBhGf3ecKSGH5lRx0DSsmELYZXRYHlXrd7YVCR7tS7-R84eEVLhZ1qBIQj1WP_RCJAQ=s128-rw",
       "category": "Health & Fitness",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "Morning Entree"
       ],
       "built_here": []
@@ -10833,9 +10346,8 @@
       "name": "HTTP Sniffer",
       "icon": "https://play-lh.googleusercontent.com/24EBd10FuOQlxUVCGuvzA2SgBVZYrNMSgE-a8MzeU_r9uYB4RLShs0OSSjxKZGroeoPy3FKNI4fGoXO3DdNPJg=s128-rw",
       "category": "Tools",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "toidicakhia"
       ],
       "built_here": []
@@ -10956,9 +10468,8 @@
       "name": "Hydro Coach",
       "icon": "https://play-lh.googleusercontent.com/pWyOq_WqChqlLxchEeEC5Rzut8sA5-6xJDD6MGCR0SXPk03k0U6X8FQDoH84XCH0SLbt-hyjcSBxQQ8HvFGjrQ=s128-rw",
       "category": "Health & Fitness",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "Morning Entree"
       ],
       "built_here": []
@@ -11055,7 +10566,7 @@
       "name": "Icon Pack Studio",
       "icon": "https://play-lh.googleusercontent.com/IEq-F1yhZfgBlvHfBAp0zbINuGBPkU_mhb2tfvBUEp9tmQ9IlS6NeNKpej7ZjDtZcTgSr0k09D7s1m65kqqo=s128-rw",
       "category": "Personalization",
-      "sources": 4,
+      "sources": 3,
       "top": [
         "De-Vanced",
         "MrCool",
@@ -11190,10 +10701,21 @@
       "name": "Image & Video Date Fixer",
       "icon": "https://play-lh.googleusercontent.com/5yrcFUp58N6fI5bNm4oD6Z44fU1ZpyjCfSn49BrSU-tTQ6yW2bb7Mromn9OFk3RwWjeb-y3m4OiWsWArIRuV=s128-rw",
       "category": "Tools",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "Wagg13Patch_Morphe"
+      ],
+      "built_here": []
+    },
+    {
+      "package": "com.freresmensah.imagesearch_classic",
+      "file": "api/community/apps/com.freresmensah.imagesearch_classic.json",
+      "name": "Image Search Classic",
+      "icon": "https://play-lh.googleusercontent.com/OQVbEX57IrucRkG1DXnlfbJlGDu7KRaChuVyliqLGV89uqpoky-UnZNJ0mw-dj4RRR3n6dmNOBg6ZOyRxoG7=s128-rw",
+      "category": "Tools",
+      "sources": 1,
+      "top": [
+        "Zdrgon"
       ],
       "built_here": []
     },
@@ -11203,7 +10725,7 @@
       "name": "IMDb",
       "icon": "https://play-lh.googleusercontent.com/jvuf103Qv_fqVVlHeXWws8zdPPEIhyZBB2d0xnVVSLOvcsCzf8qDN8r1jMpHUFfZqugcpFywwFvH3lWuZzNbMw=s128-rw",
       "category": "Entertainment",
-      "sources": 4,
+      "sources": 3,
       "top": [
         "Adobo",
         "JoFSlash",
@@ -11372,18 +10894,6 @@
       "built_here": []
     },
     {
-      "package": "com.changayaf.inmigreat",
-      "file": "api/community/apps/com.changayaf.inmigreat.json",
-      "name": "Inmigreat",
-      "icon": "https://play-lh.googleusercontent.com/BL49mJTEiwida50COBFsLVFGV_eBLd7J4rWXlYG3LiobDF8YoGLVOhVoTqcrAz7heXIqL5Zcu-wDlrt25JyvTZs=s128-rw",
-      "category": "Tools",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "com.innologica.inoreader",
       "file": "api/community/apps/com.innologica.inoreader.json",
       "name": "Inoreader",
@@ -11392,6 +10902,18 @@
       "sources": 1,
       "top": [
         "EE"
+      ],
+      "built_here": []
+    },
+    {
+      "package": "com.inotes.simplenotes",
+      "file": "api/community/apps/com.inotes.simplenotes.json",
+      "name": "iNotes",
+      "icon": "https://play-lh.googleusercontent.com/8vknb5fY1DHnXc3KRU0kFKzEjqlR0liEaFMYfJlsoevhZ7AoMS95rEoJVpOp5zUgIbAUdY1VTAF3nUoGng9z4Oc=s128-rw",
+      "category": "Productivity",
+      "sources": 1,
+      "top": [
+        "Zdrgon"
       ],
       "built_here": []
     },
@@ -11450,7 +10972,7 @@
       "name": "Instagram",
       "icon": "https://play-lh.googleusercontent.com/yHi59jmO_lVamcyJ1i3rM1_E8bAiAspShnGjjURq05ipQQSUksO3QVEsXTegRSqul038-4YNA7O644XAcx251Q=s128-rw",
       "category": "Social",
-      "sources": 29,
+      "sources": 30,
       "top": [
         "Piko",
         "HushGram",
@@ -11576,9 +11098,8 @@
       "name": "Inure App Manager",
       "icon": "https://play-lh.googleusercontent.com/QzH7SfWCbpmz5ze8hX85stc09ZfK1JGjkRgUw_DhAbRzQF1BxUo5Ma-lZJFDFpzopdnfy6FzTGt6RDp842zrbaY=s128-rw",
       "category": "Tools",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "Proteus"
       ],
       "built_here": []
@@ -11589,9 +11110,8 @@
       "name": "Inure App Manager (GitHub)",
       "icon": "https://play-lh.googleusercontent.com/QzH7SfWCbpmz5ze8hX85stc09ZfK1JGjkRgUw_DhAbRzQF1BxUo5Ma-lZJFDFpzopdnfy6FzTGt6RDp842zrbaY=s128-rw",
       "category": "",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "Proteus"
       ],
       "built_here": []
@@ -11614,9 +11134,8 @@
       "name": "Investing.com: Stock Market",
       "icon": "https://play-lh.googleusercontent.com/dosNQmIyfwM5fWYzlH2drwlw7wDVtxC6_gwMy9QLbwqZqMde6jYPwCuHqxYYXzaaC1YHPJGEQ2exdq7dbMdV=s128-rw",
       "category": "Finance",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Crackpipe Auto",
         "Crackpipe Auto"
       ],
       "built_here": []
@@ -11907,9 +11426,8 @@
       "name": "JEFIT",
       "icon": "https://play-lh.googleusercontent.com/urhFtqMp4ZIAsERTr8WVQFCqEFU-ZYK2a-B2NeGqvy2jxL8PyXhYi5ybwxFQemQ9VVYQyS-QhA8zn5iKaGmbpgo=s128-rw",
       "category": "Health & Fitness",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "Morning Entree"
       ],
       "built_here": []
@@ -12057,7 +11575,7 @@
       "category": "Productivity",
       "sources": 1,
       "top": [
-        "Kanye"
+        "Blue"
       ],
       "built_here": []
     },
@@ -12242,18 +11760,6 @@
       "sources": 1,
       "top": [
         "Media"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "no.mobitroll.kahoot.android",
-      "file": "api/community/apps/no.mobitroll.kahoot.android.json",
-      "name": "Kahoot!",
-      "icon": "https://play-lh.googleusercontent.com/eIlvMkUf_Sv4k4RVN2MAnxIzojgRbKNop8tgKpU31_LsIWBWr41ZkfGW6c3nABJLUlcWyCn7cfiplXBWQxRnBQ=s128-rw",
-      "category": "Education",
-      "sources": 1,
-      "top": [
-        "Doom"
       ],
       "built_here": []
     },
@@ -12469,38 +11975,13 @@
       "built_here": []
     },
     {
-      "package": "com.tafayor.killall",
-      "file": "api/community/apps/com.tafayor.killall.json",
-      "name": "KillApps",
-      "icon": "https://play-lh.googleusercontent.com/n0wUxgYo8BoUhxcc_l3U_jCwCbPRQhIJKFzxdZ4katlhsswB0rLXKV4oiLj0235W_kYPLJKwIlk5-xMN-9Rt=s128-rw",
-      "category": "Tools",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "com.nexstreaming.app.kinemasterfree",
-      "file": "api/community/apps/com.nexstreaming.app.kinemasterfree.json",
-      "name": "KineMaster",
-      "icon": "https://play-lh.googleusercontent.com/Jc_gKnGxM5p4_FuWQ_v2k6HlMaCcExeIDt--PkcWrLj_VQ2OyMPhDaycC1s9wG3yOwjviVA4M1go0O-foAx0=s128-rw",
-      "category": "Video Players & Editors",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "com.urbandroid.kinestop",
       "file": "api/community/apps/com.urbandroid.kinestop.json",
       "name": "KineStop",
       "icon": "https://play-lh.googleusercontent.com/1OfzOcLpzowxO8D4OpS8yX_APtJPmwXCwUn9p-omx8I_FT3h1YiMhkdcfNOz3NYg_Z5Fk-RWCzA8GOuKO67UZQ=s128-rw",
       "category": "Health & Fitness",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "KineStop"
       ],
       "built_here": []
@@ -12609,9 +12090,8 @@
       "name": "komoot",
       "icon": "https://play-lh.googleusercontent.com/IyQKMI6etTvtjEv6pSzQ4TnTlfKWbwT39vQMO4vpBlzQJfGKdA9zZ38sOXtt0yuZbwJBdKoP_RNPZnQiTuaceg=s128-rw",
       "category": "Health & Fitness",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "Brosssh"
       ],
       "built_here": []
@@ -12739,18 +12219,6 @@
       "built_here": []
     },
     {
-      "package": "com.dywx.larkplayer",
-      "file": "api/community/apps/com.dywx.larkplayer.json",
-      "name": "Lark Player",
-      "icon": "https://play-lh.googleusercontent.com/tfV-_M_LuvMLhowuKIDmiygnxLjMuAJeCtVdV5D6GYr8yB6o4webErq3w9HiBQ-315BPoej0i2WYq2Kpajri=s128-rw",
-      "category": "Music & Audio",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "com.xiaomo.lastextract",
       "file": "api/community/apps/com.xiaomo.lastextract.json",
       "name": "Last Extract",
@@ -12784,18 +12252,6 @@
       "sources": 1,
       "top": [
         "hxreborn"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "com.lawfully.lawfully_ai_tracker",
-      "file": "api/community/apps/com.lawfully.lawfully_ai_tracker.json",
-      "name": "Lawfully",
-      "icon": "https://play-lh.googleusercontent.com/kJWGpOSNuSksksG3G0II-7GLqP5FrrrdExJmsqe-U1-z0jS73Ir_N8yCcqvuZKSFP_Sm_oO8-vv7AQpve_Hwv3Q=s128-rw",
-      "category": "Tools",
-      "sources": 1,
-      "top": [
-        "Doom"
       ],
       "built_here": []
     },
@@ -12996,18 +12452,6 @@
       "built_here": []
     },
     {
-      "package": "com.life360.android.safetymapd",
-      "file": "api/community/apps/com.life360.android.safetymapd.json",
-      "name": "Life360",
-      "icon": "https://play-lh.googleusercontent.com/nQsrQf5cd6IeIhFTvVFjez12UiB1QTYYyX1UiVA448XkK--5jQYBhDuiMHtBOWrVnoldLTlnUN1x3AbCt4vflg=s128-rw",
-      "category": "Lifestyle",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "com.sillens.shapeupclub",
       "file": "api/community/apps/com.sillens.shapeupclub.json",
       "name": "Lifesum",
@@ -13202,9 +12646,8 @@
       "name": "LiveScore",
       "icon": "https://play-lh.googleusercontent.com/143fvnWCsd-0dOJVSJTmYo9dG_1Xk6fEHwvzteUVMRyYiXCOlG5v3oCohG-VkHdNtNPWQf30CK6Si3VDGDY4Sg=s128-rw",
       "category": "Sports",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "Heval"
       ],
       "built_here": []
@@ -13237,7 +12680,7 @@
       "package": "com.umberlab.local.tts",
       "file": "api/community/apps/com.umberlab.local.tts.json",
       "name": "Local TTS",
-      "icon": "https://play-lh.googleusercontent.com/TdKGMN98jnusys_rXY-hKjhbhfste6GZ84HC5FsEkjbrBwKTOSCU4wfYmw88mJ0ENa4ouFFGy_YKjEzrtcws7A=s128-rw",
+      "icon": "https://play-lh.googleusercontent.com/rrofcWVSrJ8gqUjJKb1uRfbzqGxL2ylRVuSbPjZ9AXPB7WKtiTQW_nwF7nzGL0PGQtA0zhEitp_6Aa1Psah-bQ=s128-rw",
       "category": "Productivity",
       "sources": 1,
       "top": [
@@ -13356,18 +12799,6 @@
       "built_here": []
     },
     {
-      "package": "loseweightapp.loseweightappforwomen.womenworkoutathome",
-      "file": "api/community/apps/loseweightapp.loseweightappforwomen.womenworkoutathome.json",
-      "name": "Lose Weight App for Women",
-      "icon": "https://play-lh.googleusercontent.com/xYrqXj1TTmr7IbysUV8Kfm2fk8gO5ftQEvOFaW8ZtGVMZPwwLyZ8NYrhSvEzDTL9VkXNdyvYpDiP9mumtBsXGA=s128-rw",
-      "category": "Health & Fitness",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "com.lowes.android",
       "file": "api/community/apps/com.lowes.android.json",
       "name": "Lowe's",
@@ -13454,28 +12885,16 @@
       "built_here": []
     },
     {
-      "package": "com.mobond.mindicator",
-      "file": "api/community/apps/com.mobond.mindicator.json",
-      "name": "m-Indicator",
-      "icon": "https://play-lh.googleusercontent.com/6NH-2g_kwAlEExsNbcAA0w5bjfxoHMaALX4DrMpIhQe64-ZfaxLW085Cax9J-e_mvk9TNeNKZXDzeo8BNF-eExY=s128-rw",
-      "category": "Travel & Local",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "com.arlosoft.macrodroid",
       "file": "api/community/apps/com.arlosoft.macrodroid.json",
       "name": "MacroDroid",
       "icon": "https://play-lh.googleusercontent.com/Jtx8e9Ievb-DmpQa-68I9e1f6JJ1D63RmjvV9Z5IH2V1FHnekVMtC9hOcityelZXzbEEPd0V4mU7vq6WRLCy=s128-rw",
       "category": "Tools",
-      "sources": 5,
+      "sources": 4,
       "top": [
-        "Doom",
         "Morning Entree",
-        "FYFIX"
+        "FYFIX",
+        "AJ-cubes'"
       ],
       "built_here": []
     },
@@ -13598,9 +13017,8 @@
       "name": "Malwarebytes Mobile Security",
       "icon": "https://play-lh.googleusercontent.com/qB0MqW9JALRW6P_nm4so9SMkSWoKe395SknZo0Uomqux4GOnX7AWKfdN1xEJwnFyftt0_pMUvjYv-_XGvhYk=s128-rw",
       "category": "Tools",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "Proteus"
       ],
       "built_here": []
@@ -13611,9 +13029,8 @@
       "name": "MANGA Plus by SHUEISHA",
       "icon": "https://play-lh.googleusercontent.com/ONRtv3AJrkOZy9XhINn66xi_J5MkHIGJQp5s71I_JA1l1znuwfKIhDR502TnAfcvhsjDSoVd8eO_tLqpoEiij6Y=s128-rw",
       "category": "Comics",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "Lain"
       ],
       "built_here": []
@@ -13655,6 +13072,18 @@
       "built_here": []
     },
     {
+      "package": "app.mantispro.gamepad",
+      "file": "api/community/apps/app.mantispro.gamepad.json",
+      "name": "Mantis Gamepad Pro",
+      "icon": "https://play-lh.googleusercontent.com/AXPQpfEUw15JMgbBJ7C6oz926Y_nzKa4tKck9FvY0B6oi6f0NTTSjvVs2lIBOWovsi-uw3R6-wHGMsMHnq8Xcg=s128-rw",
+      "category": "Tools",
+      "sources": 1,
+      "top": [
+        "Zdrgon"
+      ],
+      "built_here": []
+    },
+    {
       "package": "pl.mapa_turystyczna.app",
       "file": "api/community/apps/pl.mapa_turystyczna.app.json",
       "name": "Mapa Turystyczna",
@@ -13684,9 +13113,8 @@
       "name": "Mapy.com",
       "icon": "https://play-lh.googleusercontent.com/HDxpj_c6Nhf7wDAErKy6JknknJQLthDi4HKx1PRQno2RD28iuBv0b2eRcm1ZEdy_2r4FindeqVsdCU_5m1Bcbwc=s128-rw",
       "category": "Maps & Navigation",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "Brosssh"
       ],
       "built_here": []
@@ -13786,18 +13214,6 @@
         "Madusha's Android",
         "heinrich26",
         "Jo"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "com.pryshedko.materialpods",
-      "file": "api/community/apps/com.pryshedko.materialpods.json",
-      "name": "MaterialPods",
-      "icon": "https://play-lh.googleusercontent.com/UoW5uw07ZrwZQdwC8K1Ze9Vx4VcFH9DK94Bj83SWJ8_HYVaPvmV8p8fZ6LwTIY1qIqiXmkNjPluNhUeKfH3EWw=s128-rw",
-      "category": "Tools",
-      "sources": 1,
-      "top": [
-        "Doom"
       ],
       "built_here": []
     },
@@ -14031,7 +13447,7 @@
       "category": "Productivity",
       "sources": 1,
       "top": [
-        "Doom"
+        "KA4E6"
       ],
       "built_here": []
     },
@@ -14187,11 +13603,11 @@
       "name": "Messenger",
       "icon": "https://play-lh.googleusercontent.com/cuRpiGqvAMkcbAOibD-AKCBagAunUkspQUWC_jVZF2Hob_ODdmkefnZeqkofW1idFQHhgZgnLIjsqT-2v7JKBw=s128-rw",
       "category": "Communication",
-      "sources": 8,
+      "sources": 7,
       "top": [
         "De-Vanced",
-        "Doom",
-        "HushMessenger"
+        "HushMessenger",
+        "KazeXor"
       ],
       "built_here": []
     },
@@ -14237,9 +13653,8 @@
       "name": "meteoblue Weather",
       "icon": "https://play-lh.googleusercontent.com/aRrPlWJYcFL6mw-VragMuFVVPU4iRiwRIEpKjHGPrXvU9g8F0-DoTnKo1Z-g1Zd4n0s0l37XTOdNVfBXCx2HVA=s128-rw",
       "category": "Weather",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "o0b"
       ],
       "built_here": []
@@ -14358,18 +13773,6 @@
       "built_here": []
     },
     {
-      "package": "com.tecso.MigraConnect",
-      "file": "api/community/apps/com.tecso.MigraConnect.json",
-      "name": "MigraConnect",
-      "icon": "https://play-lh.googleusercontent.com/o9N_gaJAFkQEFV4XMgMdR954dODb4vwNLiJFlhRQmGTn__EzEwdhoT-bU0xx6BgHxGOyvpDh5G6t42sQgwxUIg=s128-rw",
-      "category": "Tools",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "app.mihon",
       "file": "api/community/apps/app.mihon.json",
       "name": "Mihon",
@@ -14403,18 +13806,6 @@
       "sources": 1,
       "top": [
         "Mika 2"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "kha.prog.mikrotik",
-      "file": "api/community/apps/kha.prog.mikrotik.json",
-      "name": "MikroTik Network Tools",
-      "icon": "https://play-lh.googleusercontent.com/KWKtpXZfYosRpwxSXDT9fLtro3iN9FQOBZpz7AObcDx-KxBCscq4efe0FTvUbjPzI3oGe9PfhHqVYE3Uwl-fxA=s128-rw",
-      "category": "Communication",
-      "sources": 1,
-      "top": [
-        "Doom"
       ],
       "built_here": []
     },
@@ -14473,9 +13864,8 @@
       "name": "Minimal Widgets",
       "icon": "https://play-lh.googleusercontent.com/YdxN2n40wSiPp-WZi832aZHxGFQSafDcHqNif-Wy9YH__t2nCXoB5yGaCQkisJaHWe13H37lI_olM7sKsfONBg=s128-rw",
       "category": "Personalization",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "Gracie"
       ],
       "built_here": []
@@ -14620,9 +14010,8 @@
       "name": "ML Manager",
       "icon": "https://play-lh.googleusercontent.com/tDjmADWkv1VGF5On3dNc4nMQZ0qU7izJKqmS_sJQ648tXazBvaLR7HO-VD7DJNKqMEOzJA-PUAEgdrNxuH6_UA=s128-rw",
       "category": "Tools",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "Morning Entree"
       ],
       "built_here": []
@@ -14680,18 +14069,6 @@
       "built_here": []
     },
     {
-      "package": "com.mobisystems.office",
-      "file": "api/community/apps/com.mobisystems.office.json",
-      "name": "MobiOffice",
-      "icon": "https://play-lh.googleusercontent.com/zrx4obX-smDllWz6sQr3hbg1QyodgMT_AJcbOOQJNsE-7XE-UdQsV86JXI5QZY5IjHooUBa_ASJcO_HWsdc5FCA=s128-rw",
-      "category": "Productivity",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "com.ultimategamestudio.mcpecenter.mods",
       "file": "api/community/apps/com.ultimategamestudio.mcpecenter.mods.json",
       "name": "Mods AddOns for Minecraft PE",
@@ -14733,11 +14110,11 @@
       "name": "Monet Launcher",
       "icon": "https://play-lh.googleusercontent.com/qilaYgIXD0DmeK_53AGSb1rcOgnQjMNXaJgOehS9Q1CtwCFiP-0dCKVvXW5WRZp4vM4KKvN5s3u7IV67vTdXNa0=s128-rw",
       "category": "Personalization",
-      "sources": 5,
+      "sources": 4,
       "top": [
-        "Doom",
         "hxreborn",
-        "Dutch App"
+        "Dutch App",
+        "Santodan"
       ],
       "built_here": []
     },
@@ -14751,18 +14128,6 @@
       "top": [
         "Hooman",
         "Romphe"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "com.glgjing.money.manager.bookkeeping.meow",
-      "file": "api/community/apps/com.glgjing.money.manager.bookkeeping.meow.json",
-      "name": "Money Manager",
-      "icon": "https://play-lh.googleusercontent.com/yY3XFNnwCGYU67phQ5kP7mXI8XARQGiiUwM8gEtGwDmc1ri50Nc-wZmKBZTywkCalc7QNLbru2u1fUkSManG=s128-rw",
-      "category": "Finance",
-      "sources": 1,
-      "top": [
-        "Doom"
       ],
       "built_here": []
     },
@@ -14870,11 +14235,11 @@
       "name": "Moovit",
       "icon": "https://play-lh.googleusercontent.com/pKE_kPsExlHJ3q68oDr4sMdhRoskymtTGak4QaS_TXVrdOXq5uANlza3UGnG94vzslF45crK3NcbWFMC7obNMw=s128-rw",
       "category": "Maps & Navigation",
-      "sources": 4,
+      "sources": 3,
       "top": [
-        "Doom",
         "Hooman",
-        "kveld9 Extra"
+        "kveld9 Extra",
+        "Moovit"
       ],
       "built_here": []
     },
@@ -15186,6 +14551,18 @@
       "built_here": []
     },
     {
+      "package": "com.musescore.playerlite",
+      "file": "api/community/apps/com.musescore.playerlite.json",
+      "name": "MuseScore: sheet music",
+      "icon": "https://play-lh.googleusercontent.com/OEf63bo7zuzcQ6mYPCGXQXlVGJoCwqAJJdN-p4xE8Jt_AQPgQU71SEbwaFi9iZpY55IUL3XyTZzjfnZSXvO9=s128-rw",
+      "category": "Music & Audio",
+      "sources": 1,
+      "top": [
+        "MuseScore"
+      ],
+      "built_here": []
+    },
+    {
       "package": "com.musicleague.app",
       "file": "api/community/apps/com.musicleague.app.json",
       "name": "Music League",
@@ -15435,9 +14812,8 @@
       "name": "MyAnimeList",
       "icon": "https://play-lh.googleusercontent.com/4c9or3pCb89Th0EYmmYdKdb9bJHoLNTIM4IqiJZW_XNDtpyy5WtLie-UTDcbcxNQUUvW3ajnnHHpnexqr_WswIU=s128-rw",
       "category": "Entertainment",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "Spectre"
       ],
       "built_here": []
@@ -15565,18 +14941,6 @@
       "sources": 1,
       "top": [
         "Xhehab"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "com.acmeaom.android.myradar",
-      "file": "api/community/apps/com.acmeaom.android.myradar.json",
-      "name": "MyRadar",
-      "icon": "https://play-lh.googleusercontent.com/F52HuW1lgyBoNYlpzGOuO-Zj6rCXLOIFfv7nOCzpZUxRJU_87AK_T3gcv9T5BRIXJYBJcdEuFnnTIT4I8j8b=s128-rw",
-      "category": "Weather",
-      "sources": 1,
-      "top": [
-        "Doom"
       ],
       "built_here": []
     },
@@ -15849,18 +15213,6 @@
       "built_here": []
     },
     {
-      "package": "com.navitime.inbound.walk",
-      "file": "api/community/apps/com.navitime.inbound.walk.json",
-      "name": "NAVITIME",
-      "icon": "https://play-lh.googleusercontent.com/EkFWFEcKUvRnEBo2K62JeNPAVPjd1IQMSV4-Ghw6pkpJOrGGyG1n0L7NP_hB9o5YFccK7hDSfxZBW_t1X0Vx4A=s128-rw",
-      "category": "Maps & Navigation",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "com.nbaimd.gametime.nba2011",
       "file": "api/community/apps/com.nbaimd.gametime.nba2011.json",
       "name": "NBA",
@@ -16013,18 +15365,6 @@
       "built_here": []
     },
     {
-      "package": "eu.faircode.netguard",
-      "file": "api/community/apps/eu.faircode.netguard.json",
-      "name": "NetGuard",
-      "icon": "https://play-lh.googleusercontent.com/lFAIySzTog17p9O5Y9cqS4nt9F7n913WO5eVlgUQDxEIpURQzSU0Mgaqb5jiDe2UVZrjpEOwOl9mbLuksZpI=s128-rw",
-      "category": "Tools",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "app.netmirror.netmirrornew",
       "file": "api/community/apps/app.netmirror.netmirrornew.json",
       "name": "NetMirror",
@@ -16042,9 +15382,8 @@
       "name": "NetMonster",
       "icon": "https://play-lh.googleusercontent.com/CqbD-BOBTN64AVq7YWKJZ2z-Oc42aNcpR9zZnLrkthY3BwfXd17nbGn-2y3AQwS-q5Xz8-lmTBwQ7nESyHl2lQ=s128-rw",
       "category": "Tools",
-      "sources": 3,
+      "sources": 2,
       "top": [
-        "Doom",
         "Proxma",
         "toidicakhia"
       ],
@@ -16071,18 +15410,6 @@
       "sources": 1,
       "top": [
         "hxreborn"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "com.paget96.netspeedindicator",
-      "file": "api/community/apps/com.paget96.netspeedindicator.json",
-      "name": "Network Guru",
-      "icon": "https://play-lh.googleusercontent.com/0vyibKnbIFSNsPiDew8-W27cpuwLEH3J-wkgRCH-m3tTjVnaU7QuACP_fvlPi1Zaiyo5TsT776axmU5_UQ8X=s128-rw",
-      "category": "Tools",
-      "sources": 1,
-      "top": [
-        "Doom"
       ],
       "built_here": []
     },
@@ -16141,22 +15468,9 @@
       "name": "NewsBreak",
       "icon": "https://play-lh.googleusercontent.com/i8olqrWdwlz5FwqujfNFdV-VELjIxBTZufvaTws8cgkaJUZCBIKGpiFgYn2B5-FUtxEdsm9qVagY17T7LUGVtg=s128-rw",
       "category": "News & Magazines",
-      "sources": 2,
-      "top": [
-        "Doom",
-        "Mobile Enhancement"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "com.particlenews.newsbreaklite",
-      "file": "api/community/apps/com.particlenews.newsbreaklite.json",
-      "name": "NewsBreak Lite",
-      "icon": "https://play-lh.googleusercontent.com/AQznXH_9FKZchPQqlZmnGDwFvcO9Cn5hVMUJAjH8SCvSdVW6LrzScA91YJL2q2zytdMwRi_9uAzknf5_rQEEXQ=s128-rw",
-      "category": "News & Magazines",
       "sources": 1,
       "top": [
-        "Doom"
+        "Mobile Enhancement"
       ],
       "built_here": []
     },
@@ -16165,7 +15479,7 @@
       "file": "api/community/apps/com.nexstar.newsnation.json",
       "name": "NewsNation",
       "icon": "https://play-lh.googleusercontent.com/y07d6v3sEi1hg80D4Z_98FnAhLulYtOnqPwIDBMevC5t_IrHP-RmW5_YQSFd_o8jM1kPhHqso_GDJ9EUFrn_NQ=s128-rw",
-      "category": "News & Magazines",
+      "category": "",
       "sources": 3,
       "top": [
         "Mobile Enhancement",
@@ -16367,9 +15681,8 @@
       "name": "Ninja VPN",
       "icon": "https://play-lh.googleusercontent.com/Z10nyQkvnKpejvNvZ7LS3xXzZNRqq-nXAMiorVg8Ciyp87u2A8vIfgKbukMOZ-shf2i1OZUGkVJDmlhIDg8chg=s128-rw",
       "category": "Tools",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "Lustx"
       ],
       "built_here": []
@@ -16419,6 +15732,18 @@
       "sources": 1,
       "top": [
         "Hoodles"
+      ],
+      "built_here": []
+    },
+    {
+      "package": "com.easybrain.nonogram",
+      "file": "api/community/apps/com.easybrain.nonogram.json",
+      "name": "Nonogram.com",
+      "icon": "https://play-lh.googleusercontent.com/4J1ejxM8YMrcNxQktULbBpoujvxv2wcvHdJ_Pd6H7c9dw_ZgaWWcMzyJ5i1wOo2yqP-Z6y-i7HhC5ddXVX4y4Q=s128-rw",
+      "category": "Puzzle",
+      "sources": 1,
+      "top": [
+        "Zdrgon"
       ],
       "built_here": []
     },
@@ -16492,7 +15817,7 @@
       "top": [
         "hxreborn",
         "Hyzor",
-        "Kanye"
+        "Blue"
       ],
       "built_here": []
     },
@@ -16610,11 +15935,11 @@
       "name": "Nova Launcher",
       "icon": "https://play-lh.googleusercontent.com/EihoqDPSzditTLnmP-N0GjXmbvNdnZyW7YZKxRocA_kVIsaXhM9lBlfPrJmhBcSQmiydPXgise1ZTAlOOH7ZsQ=s128-rw",
       "category": "Tools",
-      "sources": 10,
+      "sources": 9,
       "top": [
-        "Doom",
         "MightyMich",
-        "Morning Entree"
+        "Morning Entree",
+        "Hoodles"
       ],
       "built_here": []
     },
@@ -16758,9 +16083,8 @@
       "name": "NYT Games",
       "icon": "https://play-lh.googleusercontent.com/TBQl70kBjktUn0lqfEAIhSo4ooo_zaWfBAoIn2XdXvAsgfHchPnJdzEESs4G3gvhOxDTeUbLbsrJ-U8H9UFRVD4=s128-rw",
       "category": "Word",
-      "sources": 3,
+      "sources": 2,
       "top": [
-        "Doom",
         "Mobile Enhancement",
         "Hyzor"
       ],
@@ -16772,9 +16096,8 @@
       "name": "nzb360",
       "icon": "https://play-lh.googleusercontent.com/CZpq1UrZc2UUONba1GM8OWEGeYeJ1_NrBcjhGpENnhSEIzbLb-f6lW76fuso685c3pdK8KuV2nfb8AVxISJlPv8=s128-rw",
       "category": "Tools",
-      "sources": 3,
+      "sources": 2,
       "top": [
-        "Doom",
         "Morning Entree",
         "Hyzor"
       ],
@@ -16798,9 +16121,8 @@
       "name": "OBD Android",
       "icon": "https://play-lh.googleusercontent.com/Q64PixunDIiph11XoEuVXE9z4wU09So-9P7xixeNSvK9v_Mde8BoUsgB8hQ1jQXsA8o4VkrgKeYW8I7WmgVuzds=s128-rw",
       "category": "Tools",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "Morning Entree"
       ],
       "built_here": []
@@ -16831,18 +16153,6 @@
       "built_here": []
     },
     {
-      "package": "eu.darken.octi",
-      "file": "api/community/apps/eu.darken.octi.json",
-      "name": "Octi",
-      "icon": "https://play-lh.googleusercontent.com/BM7CRVUsjarBmNuI0sDmKyk6OPbyulJyy08sIeWapv533Bl4GvPvvil3KC6mteR4bQ2gSGxNra_epUBZsThN4g=s128-rw",
-      "category": "Tools",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "it.octogram.android",
       "file": "api/community/apps/it.octogram.android.json",
       "name": "OctoGram",
@@ -16860,9 +16170,8 @@
       "name": "Octopi Launcher",
       "icon": "https://play-lh.googleusercontent.com/RKGS5zmybeB22d-Pw587gRHe27sK3hXsg4WqP4jnHwyRK5TUjgRakwvdtYYxpBEkqRB3cJKFXHCAhFLW-qbz0Q=s128-rw",
       "category": "Personalization",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "o0b"
       ],
       "built_here": []
@@ -17005,9 +16314,10 @@
       "name": "OmeTV",
       "icon": "https://play-lh.googleusercontent.com/wKHibL8GcGM3vwlUwAEBDP27UJw9DCCrcKW2Bugc09x6xDDISqLqkC2WxfOAigZulpJoHn3oq899xlpE3NhuBg=s128-rw",
       "category": "Social",
-      "sources": 1,
+      "sources": 2,
       "top": [
-        "Wagg13Patch_Morphe"
+        "Wagg13Patch_Morphe",
+        "JB"
       ],
       "built_here": []
     },
@@ -17380,7 +16690,7 @@
       "category": "Productivity",
       "sources": 1,
       "top": [
-        "Kanye"
+        "Blue"
       ],
       "built_here": []
     },
@@ -17446,18 +16756,6 @@
       "built_here": []
     },
     {
-      "package": "com.opera.app.news",
-      "file": "api/community/apps/com.opera.app.news.json",
-      "name": "Opera News",
-      "icon": "https://play-lh.googleusercontent.com/fnwwL9-i_oeJtExsO6JnPw-XV0ySX9vVEIWseeM9t0Dhy07WmsaB8FvuJhhx8Ia0nZtuNQsdehKcsizfuNl6=s128-rw",
-      "category": "News & Magazines",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "com.artingames.opheliasparadise",
       "file": "api/community/apps/com.artingames.opheliasparadise.json",
       "name": "Ophelia's Paradise",
@@ -17513,7 +16811,7 @@
       "category": "Productivity",
       "sources": 1,
       "top": [
-        "Kanye"
+        "Blue"
       ],
       "built_here": []
     },
@@ -17664,18 +16962,6 @@
       "built_here": []
     },
     {
-      "package": "com.arjanvlek.oxygenupdater",
-      "file": "api/community/apps/com.arjanvlek.oxygenupdater.json",
-      "name": "Oxygen Updater",
-      "icon": "https://play-lh.googleusercontent.com/XhwnxxKvn9Tyxw0gGyrc7axew6Qy5dEYe5B09t5duJMD2s32vgmN-lWu-GKE_ui6JF-L1LrT960yVXF3TbzRuXU=s128-rw",
-      "category": "Tools",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "ru.ozon.app.android",
       "file": "api/community/apps/ru.ozon.app.android.json",
       "name": "Ozon",
@@ -17775,18 +17061,6 @@
       "built_here": []
     },
     {
-      "package": "com.parallel.space.pro",
-      "file": "api/community/apps/com.parallel.space.pro.json",
-      "name": "Parallel Space Pro",
-      "icon": "https://play-lh.googleusercontent.com/VZIyJcCO73U8p7no4w8FHE4j1wetOPZyllrqCwGqUYpG6Q3gSdVRcNm_OzUISAWNgUsW-9Nmvgh-QJvmX2m0gw=s128-rw",
-      "category": "Tools",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "com.cbs.app",
       "file": "api/community/apps/com.cbs.app.json",
       "name": "Paramount+",
@@ -17840,9 +17114,8 @@
       "name": "Parcels — Package Tracker",
       "icon": "https://play-lh.googleusercontent.com/seFwlbCb6Res4vKRhsq8SQ00HFnAITfWjqRYh2d1O92-h94TxQzEFwAhx6qDF1NcFaV4WT6x41eGG6b7Lw30=s128-rw",
       "category": "Shopping",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "Kondratjev"
       ],
       "built_here": []
@@ -17853,9 +17126,8 @@
       "name": "Park4Night",
       "icon": "https://play-lh.googleusercontent.com/BwBPqdRT0ibqDIF_38u-LZD55vx8IXJ19T8uJcoIzrGgsr1kJUKOJpfWX3dKKK6E4Q3QaTT2xG7TlCOvdOWC=s128-rw",
       "category": "Travel & Local",
-      "sources": 3,
+      "sources": 2,
       "top": [
-        "Doom",
         "Brosssh",
         "TorbenStriegel"
       ],
@@ -17912,14 +17184,14 @@
       "built_here": []
     },
     {
-      "package": "com.monect.portable",
-      "file": "api/community/apps/com.monect.portable.json",
-      "name": "PC Remote",
-      "icon": "https://play-lh.googleusercontent.com/VkJnnrOeX3e6gG3irUBGWg8ekOPoc7VE8Atz-8Kbsf16s45lMmPCznLY25GKuJ1dO8XO2Xx5_svGABPw2C9H=s128-rw",
-      "category": "Tools",
+      "package": "pc.express.grocery.pickup",
+      "file": "api/community/apps/pc.express.grocery.pickup.json",
+      "name": "PC Express",
+      "icon": "https://play-lh.googleusercontent.com/u4dQUAAfXSFvzpnAxTAjgA7wCrc7r8sT9UV7dab653C-2gytTulT3pTUQaceldMz9P7XE7TFpymh63kQqchxWA=s128-rw",
+      "category": "Food & Drink",
       "sources": 1,
       "top": [
-        "Doom"
+        "PC Express"
       ],
       "built_here": []
     },
@@ -18104,18 +17376,6 @@
       "built_here": []
     },
     {
-      "package": "eu.darken.myperm",
-      "file": "api/community/apps/eu.darken.myperm.json",
-      "name": "Permission Pilot",
-      "icon": "https://play-lh.googleusercontent.com/Avvq84tDNB49hhXn06aDd9TcqTH8b4VUw7VntAqcNoDgS8PFoDJS5dN0uiJ24pyEUtBxj5Pa14FqhEUdFMgi=s128-rw",
-      "category": "Tools",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "ai.perplexity.app.android",
       "file": "api/community/apps/ai.perplexity.app.android.json",
       "name": "Perplexity",
@@ -18189,18 +17449,6 @@
       "built_here": []
     },
     {
-      "package": "com.iudesk.android.photo.editor",
-      "file": "api/community/apps/com.iudesk.android.photo.editor.json",
-      "name": "Photo Editor",
-      "icon": "https://play-lh.googleusercontent.com/2n2H30gUwyIKaYp0c2Nr9btyFVJBxREps11WCl6U5xlWaHPvbA3IZD4GwfFlFXgt8jsoS2BtCu1MBkS70_gLuQ=s128-rw",
-      "category": "Photography",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "photo.editor.photoeditor.photoeditorpro",
       "file": "api/community/apps/photo.editor.photoeditor.photoeditorpro.json",
       "name": "Photo Editor Pro",
@@ -18210,6 +17458,18 @@
       "top": [
         "hxreborn",
         "Dhrubo"
+      ],
+      "built_here": []
+    },
+    {
+      "package": "photoeditor.photoretouch.removeobjects.retouch",
+      "file": "api/community/apps/photoeditor.photoretouch.removeobjects.retouch.json",
+      "name": "Photo Retouch",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaAuGW0i16ymofPm0gzNzpR8H-EG4FaxbNZZlwpLoIjavkYcZ74Mb8YltvpWBQeYerJA_J55X6nj50lXtougkC7UKA50cbR=s128-rw",
+      "category": "Photography",
+      "sources": 1,
+      "top": [
+        "Zdrgon"
       ],
       "built_here": []
     },
@@ -18336,18 +17596,6 @@
       "built_here": []
     },
     {
-      "package": "verbosus.pialytic",
-      "file": "api/community/apps/verbosus.pialytic.json",
-      "name": "Pialytic",
-      "icon": "https://play-lh.googleusercontent.com/YHmhFroyMdSOsI7xNBqL-EGL76I-5rL3uGioNR8Ul3W49cK-ZoVUQaZE1x3I-HIyqoRWEwBaeuhDi0Ir3ClO=s128-rw",
-      "category": "Productivity",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "com.kooapps.pianotiles2gp",
       "file": "api/community/apps/com.kooapps.pianotiles2gp.json",
       "name": "Piano Tiles 2",
@@ -18389,35 +17637,22 @@
       "name": "PicsArt",
       "icon": "https://play-lh.googleusercontent.com/wXk_X0uT6AeWv5TFfheHP8NrOmtz17BX-2uEZ7H4naTIzuFpSIfohvQTA4pKOCF71TmeUF3DfMAGq1SlK2hH7Qk=s128-rw",
       "category": "Photography",
-      "sources": 3,
+      "sources": 2,
       "top": [
-        "Doom",
         "Wagg13Patch_Morphe",
         "Wagg13Patch_Morphe"
       ],
       "built_here": []
     },
     {
-      "package": "com.glority.picturemushroom",
-      "file": "api/community/apps/com.glority.picturemushroom.json",
-      "name": "Picture Mushroom",
-      "icon": "https://play-lh.googleusercontent.com/DXrF5vnF9dq1oD4tH9QYTC_T-LMWnBZnBrgRc_HUyULImVzcLnfaYw8Awg7qkwxHvcEIXY05qoCEgM7L4T4Rvw=s128-rw",
-      "category": "Education",
+      "package": "com.pika.dynamicisland",
+      "file": "api/community/apps/com.pika.dynamicisland.json",
+      "name": "Pika Spot",
+      "icon": "https://play-lh.googleusercontent.com/fgeKZ4Jl9iOyASIdpxVk5VMbmCOJbgZTx00FnNpGun0fxya2jZvvqCsS3btbORv6O9XyXl--tkFwB2r8XiX8=s128-rw",
+      "category": "Personalization",
       "sources": 1,
       "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "cn.danatech.xingseus",
-      "file": "api/community/apps/cn.danatech.xingseus.json",
-      "name": "PictureThis",
-      "icon": "https://play-lh.googleusercontent.com/sOAGaLPazp5jvgrz7JQNV_hcvjpMdgjrkVUfSbrdp1uDn601yv0iVajsQBHnTxmr6IllOl9j7n3mehjBwDE3kg=s128-rw",
-      "category": "Education",
-      "sources": 1,
-      "top": [
-        "Doom"
+        "Zdrgon"
       ],
       "built_here": []
     },
@@ -18439,9 +17674,8 @@
       "name": "pillo",
       "icon": "https://play-lh.googleusercontent.com/k8G908SbV4vm1TrMPSw2DEq01VamIcsfAr4eYhX2-y-Tsi0SqpHHUP5V5zprzgeWm053724hL1RISlX1zqc3=s128-rw",
       "category": "Medical",
-      "sources": 3,
+      "sources": 2,
       "top": [
-        "Doom",
         "Kondratjev",
         "Santodan"
       ],
@@ -18465,9 +17699,10 @@
       "name": "PineDrama - Short Dramas",
       "icon": "https://play-lh.googleusercontent.com/pfc2SBr-JiF9y5d47tVq2hreXASR0MOZV2SA0CHk0GGyPpmf2e47GtkOJi3_pL9PDYVh1dG6vxqRFzpBOHzN=s128-rw",
       "category": "Entertainment",
-      "sources": 1,
+      "sources": 2,
       "top": [
-        "HushPine"
+        "HushPine",
+        "Buwin"
       ],
       "built_here": []
     },
@@ -18563,23 +17798,11 @@
       "name": "Pixel Camera",
       "icon": "https://play-lh.googleusercontent.com/boOY2KNmAAJVT_Rmiu-mg85qCyORmXDAng1pPZuAOnOpqqvBM3lBsVvpWOvrk0zjmkSUn9kpRutkcmSkv61E=s128-rw",
       "category": "Photography",
-      "sources": 5,
+      "sources": 6,
       "top": [
         "Pixel Camera 1.1.6",
         "Pixel Camera",
         "Johnnyboy"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "com.pixel.al.pixelhabittracker",
-      "file": "api/community/apps/com.pixel.al.pixelhabittracker.json",
-      "name": "Pixel Habit Tracker",
-      "icon": "https://play-lh.googleusercontent.com/RbJjF8-fc5A5avYXna6UezTrXgocf8SfmuHV70O5uiICk1MBhGF0waTkYfLCxU6Kny3arZ4BpOKMAB_gtv_5=s128-rw",
-      "category": "Productivity",
-      "sources": 1,
-      "top": [
-        "Doom"
       ],
       "built_here": []
     },
@@ -18734,14 +17957,14 @@
       "built_here": []
     },
     {
-      "package": "com.playit.videoplayer",
-      "file": "api/community/apps/com.playit.videoplayer.json",
-      "name": "PLAYit",
-      "icon": "https://play-lh.googleusercontent.com/NjgxMQUNrXlfiVATypBUGsfdjw-jdXfWiE5sld3KXAFt6O207w7XvTie5AR2WpZMCXBLBp0-QGGy_yqbrODE4w=s128-rw",
-      "category": "Video Players & Editors",
+      "package": "app.playlingo.android",
+      "file": "api/community/apps/app.playlingo.android.json",
+      "name": "PlayLingo",
+      "icon": "https://play-lh.googleusercontent.com/TSvFhk5kNnBlYf2epE87NWwQLCFnCcks7_US4l489ctxJG98ONb2Dfzyo6QATrAOzJeOmdsq2_puEqOf2YOgpP0=s128-rw",
+      "category": "Education",
       "sources": 1,
       "top": [
-        "Doom"
+        "HaiGH-Space"
       ],
       "built_here": []
     },
@@ -18813,11 +18036,11 @@
       "name": "Plus Messenger",
       "icon": "https://play-lh.googleusercontent.com/tvinmqPRqEdX_C3x319DHieZ6XDUL5PyLZa-8TDJe9gb4d05G9I5zaakv7MOWmXTMQi-Lq5W0yDfUeiHPk9d=s128-rw",
       "category": "Communication",
-      "sources": 6,
+      "sources": 5,
       "top": [
-        "Doom",
         "HushTelegram",
-        "Proteus"
+        "Proteus",
+        "Telegram 12.10.3 Monster"
       ],
       "built_here": []
     },
@@ -18848,26 +18071,13 @@
       "built_here": []
     },
     {
-      "package": "com.MojoFilterMediaLLC.RPGSoundSystem",
-      "file": "api/community/apps/com.MojoFilterMediaLLC.RPGSoundSystem.json",
-      "name": "Pocket Bard",
-      "icon": "https://play-lh.googleusercontent.com/p6wWz2ElINiV83AsQyIHEDt6vFkecywNKIoi4ZNzhLi7Sa-lhS-M7XwKJqhAbGUvB0mzkAxSRx4uuxtT6gCJ=s128-rw",
-      "category": "Music & Audio",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "au.com.shiftyjelly.pocketcasts",
       "file": "api/community/apps/au.com.shiftyjelly.pocketcasts.json",
       "name": "Pocket Casts",
       "icon": "https://play-lh.googleusercontent.com/9VEAFZhJZgBzOnGXhSLqxwGt_11eQ4KBczz5UpaRGWK95z1isxCv4Xpp1T4gtCAtK6OlSBILVcbM9XaWaTK05hQ=s128-rw",
       "category": "News & Magazines",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "Morphe - Catppuccin"
       ],
       "built_here": []
@@ -18927,9 +18137,8 @@
       "name": "Podcast Go",
       "icon": "https://play-lh.googleusercontent.com/qylj1GGYUZM6foEi8ygJ6PKT8xTrWe27XBhfea6hntNL4eofCt19FyHsZwAdb_Wvr5J0m0cq192bgERGxEFQ8A=s128-rw",
       "category": "Music & Audio",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Crackpipe Auto",
         "Crackpipe Auto"
       ],
       "built_here": []
@@ -18968,18 +18177,6 @@
       "sources": 1,
       "top": [
         "Dutch App"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "net.podslink",
-      "file": "api/community/apps/net.podslink.json",
-      "name": "PodsLink",
-      "icon": "https://play-lh.googleusercontent.com/9OWUG--OXZiAGjyK3wMbaXRV1EwMDmyRG7I6RWQS5MIokELT06zMpZk0_CEzf-OC6Eh_l6ExpMWBEv_FMAgVVAI=s128-rw",
-      "category": "Music & Audio",
-      "sources": 1,
-      "top": [
-        "Doom"
       ],
       "built_here": []
     },
@@ -19057,18 +18254,6 @@
       "built_here": []
     },
     {
-      "package": "police.scanner.radio.broadcastify.citizen",
-      "file": "api/community/apps/police.scanner.radio.broadcastify.citizen.json",
-      "name": "Police Scanner",
-      "icon": "https://play-lh.googleusercontent.com/8LGthSvsHldZPispQ5fsFJ9kNbXnVuvF-_TCGHBXGvEB_oKNQ91COnnX255kH0vgnfwJVf_qSaXe2aOdK49xpgM=s128-rw",
-      "category": "News & Magazines",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "dk.pol.news",
       "file": "api/community/apps/dk.pol.news.json",
       "name": "Politiken",
@@ -19086,9 +18271,8 @@
       "name": "PortDroid",
       "icon": "https://play-lh.googleusercontent.com/KOncb6h5dBQC3GVZRrbX83WT34IUxjv2wJwGbbgdKpR5nj99sxVnmEDf6Wu5JKEWK_frSsYXdDXV1IT_L4uzlw=s128-rw",
       "category": "Tools",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "Lustx"
       ],
       "built_here": []
@@ -19447,9 +18631,8 @@
       "name": "Proton Pass",
       "icon": "https://play-lh.googleusercontent.com/IwiGONE3DIGYD-I8fmu0s0lHd_I2KPhFc-vaOrGaReIGtRTyazn7pXKTh9u10_dnNkZoYw6g9-CfWXnUObtZsoc=s128-rw",
       "category": "Productivity",
-      "sources": 3,
+      "sources": 2,
       "top": [
-        "Doom",
         "hxreborn",
         "Proteus"
       ],
@@ -19474,11 +18657,11 @@
       "name": "Proton VPN",
       "icon": "https://play-lh.googleusercontent.com/sNzvGfn-_S8SLmWYHxLjCn04oy53n1bzfkhxCV9Pp_qhEsQ8biu3D0XoAsUdwD-qfPvzMqZPcx-pjYIHSbp4wg=s128-rw",
       "category": "Tools",
-      "sources": 6,
+      "sources": 5,
       "top": [
-        "Doom",
         "hxreborn",
-        "Proteus"
+        "Proteus",
+        "Hoodles"
       ],
       "built_here": []
     },
@@ -19525,9 +18708,8 @@
       "name": "Proxyman",
       "icon": "https://play-lh.googleusercontent.com/DfGml5bkf56G_Q3sOmQwGXOoixLShTs_-s1oDyTWawjAbFt3ej5WPFrAT2NnWMy9XkblegmgCcKwmZcNnskRnQ=s128-rw",
       "category": "Tools",
-      "sources": 3,
+      "sources": 2,
       "top": [
-        "Doom",
         "Proteus",
         "toidicakhia"
       ],
@@ -19539,9 +18721,8 @@
       "name": "Psiphon",
       "icon": "https://play-lh.googleusercontent.com/8lvPDjWAexZh4EZAfCD-IX4eDdPu7k-eJI0PJacFqIS2WnRs0f5qzIXF4JdvV3eK889yRlPwD-Y58RdiVBY7=s128-rw",
       "category": "Communication",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "hxreborn"
       ],
       "built_here": []
@@ -19666,18 +18847,6 @@
       "sources": 1,
       "top": [
         "Morning Entree"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "com.bluematter.qbitconnect",
-      "file": "api/community/apps/com.bluematter.qbitconnect.json",
-      "name": "qBitConnect",
-      "icon": "https://play-lh.googleusercontent.com/JC8RDs_Oyu1orgKbKmP4XyizXCOVEaRPcNfhIBEjsBUTJ8Fj-9Qri2fmyB5tzuV89FdYDa1y2rMHxgRqmB6p=s128-rw",
-      "category": "Tools",
-      "sources": 1,
-      "top": [
-        "Doom"
       ],
       "built_here": []
     },
@@ -19895,18 +19064,6 @@
       "built_here": []
     },
     {
-      "package": "com.rainbowmeteo.weather.rainbow.ai",
-      "file": "api/community/apps/com.rainbowmeteo.weather.rainbow.ai.json",
-      "name": "Rainbow Weather",
-      "icon": "https://play-lh.googleusercontent.com/rX1gIXdOkbhGkfbJwLhYxC7bJxI85DWudGXcdoRMoqWU4Mw2OhdpgqWDGBU92i7OZH6EMNp4ZazUBmYSVCuEpg=s128-rw",
-      "category": "Weather",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "io.raindrop.raindropio",
       "file": "api/community/apps/io.raindrop.raindropio.json",
       "name": "Raindrop.io",
@@ -19951,18 +19108,6 @@
       "sources": 1,
       "top": [
         "TV Stream"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "com.rarlab.rar",
-      "file": "api/community/apps/com.rarlab.rar.json",
-      "name": "RAR",
-      "icon": "https://play-lh.googleusercontent.com/wWn5oCBNr1mP0CFWGK9esgaY62mNbHsm6T4gDCxFTz2ymSXVNpGEbigW_0oiE-TEMHAwu7BLofIQvPlBAlAdow=s128-rw",
-      "category": "Tools",
-      "sources": 1,
-      "top": [
-        "Doom"
       ],
       "built_here": []
     },
@@ -20028,18 +19173,6 @@
       "built_here": []
     },
     {
-      "package": "com.curiouscompany.relink",
-      "file": "api/community/apps/com.curiouscompany.relink.json",
-      "name": "re-Link",
-      "icon": "https://play-lh.googleusercontent.com/n5TR5rkWnJtrB3k3z0sKNdycrDrk2Ng3vyyJW8YmrfP7tDhsdGX2fNxQkOCJNClXUQvSW4pp4q6qy0O1afJMQrU=s128-rw",
-      "category": "Tools",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "me.ash.reader",
       "file": "api/community/apps/me.ash.reader.json",
       "name": "Read You",
@@ -20088,18 +19221,6 @@
         "hxreborn",
         "Realme Link",
         "RealmeLink Plus"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "com.recipebro.cookingbuddy",
-      "file": "api/community/apps/com.recipebro.cookingbuddy.json",
-      "name": "RecipeBro",
-      "icon": "https://play-lh.googleusercontent.com/XFq8lr7WJehXZS6ku2yDJ5n6Nv3RA9-lzP3T0TrUrhnB1va4JwxICWd01M0Rv7sjXexnLQRjq_dCmT-518dbG24=s128-rw",
-      "category": "Food & Drink",
-      "sources": 1,
-      "top": [
-        "Doom"
       ],
       "built_here": []
     },
@@ -20157,11 +19278,11 @@
       "name": "Reddit",
       "icon": "https://play-lh.googleusercontent.com/8FVS0kvM60JwqZWRNzBIlwrZZxJa8vpli8IWaaTo8QXRe1PHmCNJ8UpWoXkGPV3jKEaTY2OVAeYoisOnGJXY=s128-rw",
       "category": "Social",
-      "sources": 36,
+      "sources": 37,
       "top": [
         "MorpheApp",
         "Adobo",
-        "bin0culars-patches"
+        "KazeXor"
       ],
       "built_here": [
         "reddit",
@@ -20341,18 +19462,6 @@
       "built_here": []
     },
     {
-      "package": "eu.duong.picturemanager",
-      "file": "api/community/apps/eu.duong.picturemanager.json",
-      "name": "Rename & Organize",
-      "icon": "https://play-lh.googleusercontent.com/nsIwmjQGkl0Hi7xeJlO2xGSWZzew4pY-9x83rVoaCtUIPqpIhOIzgsRCAgFWGNfO1_vRHt6QmNBtb8V_PfrE=s128-rw",
-      "category": "Photography",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "com.aj.renamer",
       "file": "api/community/apps/com.aj.renamer.json",
       "name": "Renamer",
@@ -20467,10 +19576,9 @@
       "name": "Revera",
       "icon": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/smartphone.svg",
       "category": "",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Revera",
-        "Mapatche"
+        "Revera"
       ],
       "built_here": []
     },
@@ -20480,10 +19588,9 @@
       "name": "Revera",
       "icon": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/smartphone.svg",
       "category": "",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Revera",
-        "Mapatche"
+        "Revera"
       ],
       "built_here": []
     },
@@ -20673,18 +19780,6 @@
       "built_here": []
     },
     {
-      "package": "com.truebill",
-      "file": "api/community/apps/com.truebill.json",
-      "name": "Rocket Money",
-      "icon": "https://play-lh.googleusercontent.com/1Vo_ixB4gB-cXR5MMr24xonI_6XVuvHzpDrmPJyZQaXBZUfv90OlxZmpAzthrm_hM64_ZCXbiQ0vgyKYhEYXxh8=s128-rw",
-      "category": "Finance",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "com.jrtstudio.AnotherMusicPlayer",
       "file": "api/community/apps/com.jrtstudio.AnotherMusicPlayer.json",
       "name": "Rocket Player",
@@ -20777,9 +19872,8 @@
       "name": "RS File Manager",
       "icon": "https://play-lh.googleusercontent.com/qk5ZNXn_E2bAi_9JSHhMB_pn1b1NloWWCeMr16cJIAsv05Gy5Rm8nlmd5KjnLOIisgiMtNrG5LOjmdlF_ksQk8o=s128-rw",
       "category": "Productivity",
-      "sources": 3,
+      "sources": 2,
       "top": [
-        "Doom",
         "BlazeFTL",
         "BlazeFTL"
       ],
@@ -20928,9 +20022,8 @@
       "name": "SAI Split APKs Installer",
       "icon": "https://play-lh.googleusercontent.com/NZEdYeZWgBVa10wkMBpdJrWQyL6lXuUWZDWx-ZSfWa4YJnatabcXAl7B55m1q83MrBq5OcqqFJCthyJ7muX9Hw=s128-rw",
       "category": "Tools",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "Viper"
       ],
       "built_here": []
@@ -21448,18 +20541,6 @@
       "built_here": []
     },
     {
-      "package": "com.localaiapp.scoops",
-      "file": "api/community/apps/com.localaiapp.scoops.json",
-      "name": "Scoopz",
-      "icon": "https://play-lh.googleusercontent.com/Lm1Lyl9fN-E0QCmqzMvYOGfnEJ2zK6jGRlquVxY35QBVspVr1LkY6Qb4hpuAchXpQ3harkLmIN12nmnbQ0F15g=s128-rw",
-      "category": "Entertainment",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "net.aasuited.universalscoretracker",
       "file": "api/community/apps/net.aasuited.universalscoretracker.json",
       "name": "Score tracker plus",
@@ -21508,18 +20589,6 @@
       "built_here": []
     },
     {
-      "package": "com.appostrophe.scrl",
-      "file": "api/community/apps/com.appostrophe.scrl.json",
-      "name": "SCRL",
-      "icon": "https://play-lh.googleusercontent.com/lxQjbpVTFHvkfuOZVrcIBqlj8LJNYspLJppPXJwa4oTXswlR-vwCKvi09-ic4HeaQioowYHr_olZCj2lj3EH=s128-rw",
-      "category": "Photography",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "eu.thedarken.sdm",
       "file": "api/community/apps/eu.thedarken.sdm.json",
       "name": "SD Maid 1 - System Cleaner",
@@ -21536,12 +20605,12 @@
       "file": "api/community/apps/eu.darken.sdmse.json",
       "name": "SD Maid SE",
       "icon": "https://play-lh.googleusercontent.com/3prZ4AWUkRpB76xwwWQV_cvDrlu87YAmlEv2j_5QEB_ZC3-9lZiIXdwKW7-40in7Fs7l9iHUGVHcQZWmgdWqXA=s128-rw",
-      "category": "Tools",
-      "sources": 5,
+      "category": "",
+      "sources": 4,
       "top": [
-        "Doom",
         "FYFIX",
-        "kveld9 Extra"
+        "kveld9 Extra",
+        "gggg-unit SD Maid SE FOSS"
       ],
       "built_here": []
     },
@@ -21563,9 +20632,8 @@
       "name": "Send Files To TV",
       "icon": "https://play-lh.googleusercontent.com/_wRe-FHoXo6xhr-PnDw2FsIPMiqZOfqkV8KY1UJ4sNwjOlGOyakwjZVlH4GThXYbRbimjDsajPW-4aCl0-_ynw=s128-rw",
       "category": "Tools",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "Morning Entree"
       ],
       "built_here": []
@@ -21619,18 +20687,6 @@
       "built_here": []
     },
     {
-      "package": "com.server.auditor.ssh.client",
-      "file": "api/community/apps/com.server.auditor.ssh.client.json",
-      "name": "Server Auditor",
-      "icon": "https://play-lh.googleusercontent.com/h0zYNf7cjzKrPw8hrRIvyDxDe_OpikNa9rl0Udjrk-LOo5d23IO5DyXKeRyta1rc12j0Ta60LrvwPkoq2P6e1Q=s128-rw",
-      "category": "Business",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "com.trieudadlovestun.servicenowsystemadmin",
       "file": "api/community/apps/com.trieudadlovestun.servicenowsystemadmin.json",
       "name": "ServiceNow System Admin Exam",
@@ -21651,6 +20707,18 @@
       "sources": 1,
       "top": [
         "AT TV Patches (unofficial)"
+      ],
+      "built_here": []
+    },
+    {
+      "package": "com.zigdonliad.Sets",
+      "file": "api/community/apps/com.zigdonliad.Sets.json",
+      "name": "SET: Card Game & Brain Puzzle",
+      "icon": "https://play-lh.googleusercontent.com/dSUJ3tx4mhN356CIbonG0DfsHF90IT8s8CuTXiqalTWie6iQYFQj5w7dfTQRGrDG2sXlrJh6WFUEulmo1AJc1Q=s128-rw",
+      "category": "Puzzle",
+      "sources": 1,
+      "top": [
+        "Zdrgon"
       ],
       "built_here": []
     },
@@ -21747,18 +20815,6 @@
       "sources": 1,
       "top": [
         "byehi98"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "shareit.premium",
-      "file": "api/community/apps/shareit.premium.json",
-      "name": "SHAREit",
-      "icon": "https://play-lh.googleusercontent.com/MBk1ZzBqd0nWQFWi_hZBOKjnvJaKTtEERT2adLYSvfuY0NCRI2xzkVEiYGk_wfqm1bRt6AukfSE1FhsB3uJrPi4=s128-rw",
-      "category": "",
-      "sources": 1,
-      "top": [
-        "Doom"
       ],
       "built_here": []
     },
@@ -21947,11 +21003,23 @@
       "built_here": []
     },
     {
+      "package": "org.thoughtcrime.securesms",
+      "file": "api/community/apps/org.thoughtcrime.securesms.json",
+      "name": "Signal - Private Messenger",
+      "icon": "https://play-lh.googleusercontent.com/HXEs85Okatm4_lZMmCaLFk3iXQ6_lrr00i8nsxaqBRSy6VGnsP7F50dKUfrO37Sj0nxtzSjMpKbjgWh6d0PTyEA=s128-rw",
+      "category": "Communication",
+      "sources": 1,
+      "top": [
+        "Signal"
+      ],
+      "built_here": []
+    },
+    {
       "package": "com.zyncas.signals",
       "file": "api/community/apps/com.zyncas.signals.json",
       "name": "Signals",
       "icon": "https://play-lh.googleusercontent.com/orTMUshhBlSwm797wxfPPrVwvCeMCJijLK2zrgEg6yTll1O_Qtk740QVfQ3t-iScvTpTQVo7g5wsCI5ZWECDrA=s128-rw",
-      "category": "Finance",
+      "category": "",
       "sources": 1,
       "top": [
         "Signals Auto Trading"
@@ -22144,7 +21212,7 @@
       "name": "Slack",
       "icon": "https://play-lh.googleusercontent.com/C9w-zv2PzpS-Rr9L8PUveRfv36lfYiB2kPKiEy45ucveIYMCoUW1nKQls5VxXSJyUsNxC_s7nFqpIAbqlLbSKA=s128-rw",
       "category": "Business",
-      "sources": 3,
+      "sources": 4,
       "top": [
         "HuddleFM",
         "Slick Android",
@@ -22158,7 +21226,7 @@
       "name": "Sleep as Android",
       "icon": "https://play-lh.googleusercontent.com/LsHymWZZyoDfB1R5AEetD2E2PDspZGeVCkwE8jxCcP5XyTxBRkJsVx_OG2w2oIuK58Btnpz5eIczbCWDjvZkCw=s128-rw",
       "category": "Lifestyle",
-      "sources": 5,
+      "sources": 4,
       "top": [
         "Morning Entree",
         "Hoodles",
@@ -22232,9 +21300,8 @@
       "name": "Slopes",
       "icon": "https://play-lh.googleusercontent.com/DeEfQ2t1MT_FKQQERWNi5nxQrqKTHJDGIhmC6WK6qK_k2jvxtnTK_T-LeqnfXYfeb-Ym8xyYBWtUj45hmJFn=s128-rw",
       "category": "Sports",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "Romphe"
       ],
       "built_here": []
@@ -22283,7 +21350,7 @@
       "name": "Smart Launcher",
       "icon": "https://play-lh.googleusercontent.com/AM7MidChVOk5Uj7Vf7xM0ZaOYnGBea4PZBH5O5wlllmksRKCdMgRzPnPSgg-K7bQ0DXv2Bb7F9-kfyCVyG3JNtQ=s128-rw",
       "category": "Personalization",
-      "sources": 7,
+      "sources": 6,
       "top": [
         "Heval",
         "Morning Entree",
@@ -22418,18 +21485,6 @@
       "built_here": []
     },
     {
-      "package": "ai.topicfinder.podcastdiscovery",
-      "file": "api/community/apps/ai.topicfinder.podcastdiscovery.json",
-      "name": "Snipd",
-      "icon": "https://play-lh.googleusercontent.com/6tmzsW5-wGY3HYZjs4FC6d5TCX5_phdTyZvBLw2Kdag33iaQ3OyOE6p4KINyDMzoH3XAtpMUVM8pzq_nNvYsgQ=s128-rw",
-      "category": "Music & Audio",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "com.snorelab.app",
       "file": "api/community/apps/com.snorelab.app.json",
       "name": "SnoreLab",
@@ -22451,18 +21506,6 @@
       "sources": 1,
       "top": [
         "Machu"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "com.snow_forecast.snowforecast",
-      "file": "api/community/apps/com.snow_forecast.snowforecast.json",
-      "name": "Snow-Forecast.com",
-      "icon": "https://play-lh.googleusercontent.com/66DP8d0CDmvtTbNGesG6dmF4YA8sqw_SUm9dIy0lhZCm5FnBFIlaWdHqOV979q3lvCdcutRw7E3SVx6OA3WG=s128-rw",
-      "category": "Weather",
-      "sources": 1,
-      "top": [
-        "Doom"
       ],
       "built_here": []
     },
@@ -22503,30 +21546,6 @@
       "built_here": []
     },
     {
-      "package": "com.app.social_gamebox",
-      "file": "api/community/apps/com.app.social_gamebox.json",
-      "name": "Social Gamebox: Impostor Game",
-      "icon": "https://play-lh.googleusercontent.com/1AZ8QbaW9H7oCNzNGgc73Pe9RLh-wLgL2dH--dO57Iaf_W2fr1gd7eQKv18dFreEPS_4EdxnWeBVbdGTGUjZ_Q=s128-rw",
-      "category": "Board",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "com.sociallite.android",
-      "file": "api/community/apps/com.sociallite.android.json",
-      "name": "SocialLite",
-      "icon": "https://play-lh.googleusercontent.com/SIdtWDERf4T4UflOWa0CTyyQ5pyr75icVz8GA2D4afF0caeskU1c-3Z5dWbXI_yk53tzyTp3slS7lbFNqVWYFA=s128-rw",
-      "category": "Productivity",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "com.sofascore.results",
       "file": "api/community/apps/com.sofascore.results.json",
       "name": "Sofascore",
@@ -22545,7 +21564,7 @@
       "file": "api/community/apps/com.theclashsoft.sofatime.json",
       "name": "SofaTime",
       "icon": "https://play-lh.googleusercontent.com/h-lFEq_K6xrQU2PdEccOtG_FQr_KxuzYilNCRO7ktYNOV55VdhuhtuT2SGLOBAUMWsAmAQrO8WrHDLyb9Zu5l0U=s128-rw",
-      "category": "Entertainment",
+      "category": "",
       "sources": 1,
       "top": [
         "SofaTime"
@@ -22755,11 +21774,11 @@
       "name": "SoundCloud",
       "icon": "https://play-lh.googleusercontent.com/rfmCNUApzYntPTdAVmor5vpaOGxIUJWNlpED2pwKcDuCTUaf_2vJlOALNzX1PiejSgZIuAT8k0F5xIBU58JG3g=s128-rw",
       "category": "Music & Audio",
-      "sources": 7,
+      "sources": 8,
       "top": [
+        "KazeXor",
         "Kondratjev",
-        "Hoodles",
-        "V4n1X"
+        "Hoodles"
       ],
       "built_here": []
     },
@@ -22806,11 +21825,11 @@
       "name": "Speedtest",
       "icon": "https://play-lh.googleusercontent.com/ZH4EUfCHaf8hoFSpeLx_guqWN-DkGdJWbP5Ydim9dbvqO4L95TC3V7WD20-KsEpGaZuCrWz62ClSYdmCanL9=s128-rw",
       "category": "Tools",
-      "sources": 6,
+      "sources": 4,
       "top": [
-        "Doom",
         "Xtra Android",
-        "JoFSlash"
+        "JoFSlash",
+        "Mben"
       ],
       "built_here": []
     },
@@ -22823,18 +21842,6 @@
       "sources": 1,
       "top": [
         "hxreborn"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "com.nationaledtech.spinbrowser",
-      "file": "api/community/apps/com.nationaledtech.spinbrowser.json",
-      "name": "SPIN",
-      "icon": "https://play-lh.googleusercontent.com/smFSNxskrk_HPKDvKciVTJ_F0BGdjUHNkVyAjOrWqCCGq9QDj_TX_Dea7mXzQvjloX2NpN60vQHXDTLB6jxThA=s128-rw",
-      "category": "Communication",
-      "sources": 1,
-      "top": [
-        "Doom"
       ],
       "built_here": []
     },
@@ -22856,11 +21863,11 @@
       "name": "Splitwise",
       "icon": "https://play-lh.googleusercontent.com/0H4UbwiIienhLb6jn_zs7wZ06Oqw2DtqZmoUw6puac1F5ZalD_Jja14N7gGk1seq78403uGUvdmtiVxqckMw=s128-rw",
       "category": "Finance",
-      "sources": 6,
+      "sources": 5,
       "top": [
-        "Doom",
         "bufferk",
-        "Loki"
+        "Loki",
+        "Abhis1n"
       ],
       "built_here": []
     },
@@ -22889,24 +21896,12 @@
       "built_here": []
     },
     {
-      "package": "com.spotangels.android",
-      "file": "api/community/apps/com.spotangels.android.json",
-      "name": "SpotAngels",
-      "icon": "https://play-lh.googleusercontent.com/ud7_eSQtO0lJe8P_svEttScCPMP1b7GTFhbyOh_HPOQKwDOB368hQbAGd8wCdHT-7hQiDLQWUREIyjGvAZ0cOA=s128-rw",
-      "category": "Maps & Navigation",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "com.spotify.music",
       "file": "api/community/apps/com.spotify.music.json",
       "name": "Spotify",
       "icon": "https://play-lh.googleusercontent.com/IzQgYCcnCFCD08GR-3bdtcT8xzOvrNkC84avGT5CwTX2VIqmTmKKJcP_Cd4JoBOdmCMlTndlOzV6hrthg2fOWA=s128-rw",
       "category": "Music & Audio",
-      "sources": 22,
+      "sources": 23,
       "top": [
         "Spicetify Android",
         "KazeXor",
@@ -22963,6 +21958,18 @@
       "built_here": []
     },
     {
+      "package": "com.steadfastinnovation.android.projectpapyrus",
+      "file": "api/community/apps/com.steadfastinnovation.android.projectpapyrus.json",
+      "name": "Squid",
+      "icon": "https://play-lh.googleusercontent.com/Yr_yuk_lPi4rDeGBvZTZ4FeWhyLgfGm-T7LF2HtCrIaDzN3DM4bP9M_GUZ2aWh2tdx_GqFhqLNCY5BQ7i5eA-gs=s128-rw",
+      "category": "Productivity",
+      "sources": 1,
+      "top": [
+        "Brokenn"
+      ],
+      "built_here": []
+    },
+    {
       "package": "com.maz.combo3891",
       "file": "api/community/apps/com.maz.combo3891.json",
       "name": "Stab Premium",
@@ -23008,18 +22015,6 @@
       "sources": 1,
       "top": [
         "Xtra Android"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "com.twtapp",
-      "file": "api/community/apps/com.twtapp.json",
-      "name": "Stargazing Hub",
-      "icon": "https://play-lh.googleusercontent.com/Y9rUCGFcH3Qtu0cY2Wppp5ZuSK1GNmsTVhD8jG6JUGYdYeUteBIcbll0C2z90V6X7nDOD4eGgrecyox2q8mu=s128-rw",
-      "category": "Weather",
-      "sources": 1,
-      "top": [
-        "Doom"
       ],
       "built_here": []
     },
@@ -23123,6 +22118,18 @@
       "built_here": []
     },
     {
+      "package": "com.fabora.steeltools",
+      "file": "api/community/apps/com.fabora.steeltools.json",
+      "name": "Steel Tools",
+      "icon": "https://play-lh.googleusercontent.com/igMTG-UisHuvJlpLfdOggyj8dIGg_hN43JU_H2rP7tYb5unhUPpm20pbE6lhCg6JSwmzCWMhtywnvkXU9LraHqg=s128-rw",
+      "category": "Tools",
+      "sources": 1,
+      "top": [
+        "Zdrgon"
+      ],
+      "built_here": []
+    },
+    {
       "package": "co.steezy.app",
       "file": "api/community/apps/co.steezy.app.json",
       "name": "STEEZY",
@@ -23177,9 +22184,8 @@
       "name": "Sticker Maker",
       "icon": "https://play-lh.googleusercontent.com/PTcO4Uf0LJzFZDp-N_5PYR0_4CuFqjm1ipAy-bUhOb-oPlzX18OSgQoSs_94gt8M_tXUslGXUKruObvbQzyR=s128-rw",
       "category": "Tools",
-      "sources": 3,
+      "sources": 2,
       "top": [
-        "Doom",
         "Shuhaib",
         "Gitro"
       ],
@@ -23191,11 +22197,11 @@
       "name": "Sticker.ly",
       "icon": "https://play-lh.googleusercontent.com/GDTdv4IhXcgZi5pXufGLXXa-AgXgkQiyv5sPJuChz6MN-ieBCOvY5P-9ChL_RldXL0IkO64gQ2WxoLxL13zZ6g=s128-rw",
       "category": "Communication",
-      "sources": 4,
+      "sources": 3,
       "top": [
-        "Doom",
         "Wagg13Patch_Morphe",
-        "Crazy Erudite"
+        "Crazy Erudite",
+        "ColfF"
       ],
       "built_here": []
     },
@@ -23242,11 +22248,11 @@
       "name": "Strava",
       "icon": "https://play-lh.googleusercontent.com/J4LN2qH2PQkZ3sFQonz-HWYkd7M38BtEO4Grzh1Xn7L2J6NUILHPkhYvPjdhMZQzrdm4BarUj547wfthyMz_vWM=s128-rw",
       "category": "Health & Fitness",
-      "sources": 6,
+      "sources": 4,
       "top": [
         "De-Vanced",
-        "Doom",
-        "Proteus"
+        "Proteus",
+        "Madusha's Android"
       ],
       "built_here": []
     },
@@ -23311,9 +22317,10 @@
       "name": "Structured",
       "icon": "https://play-lh.googleusercontent.com/fSWVFgKIlvVkZMpvTOJSo2E9x5he3IDbNashxaCKnDsl7LB_xTlSi-CMk3xi7AY4mgnDsM3Bs2ZE3j5Rb9bis9k=s128-rw",
       "category": "Productivity",
-      "sources": 1,
+      "sources": 2,
       "top": [
-        "Heval"
+        "Heval",
+        "Zdrgon"
       ],
       "built_here": []
     },
@@ -23374,18 +22381,6 @@
       "sources": 1,
       "top": [
         "Mobile Enhancement"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "io.goodservice.theweekendest",
-      "file": "api/community/apps/io.goodservice.theweekendest.json",
-      "name": "Subway Now",
-      "icon": "https://play-lh.googleusercontent.com/av9eXXziNDbeT8eubEph_TIfLVB53bPcusIVnbF7aCjMEA6bX_y0HITrfk9039DeK3siiVGgCCSzYuDRIpFS=s128-rw",
-      "category": "Maps & Navigation",
-      "sources": 1,
-      "top": [
-        "Doom"
       ],
       "built_here": []
     },
@@ -23459,18 +22454,6 @@
       "sources": 1,
       "top": [
         "Zarko"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "com.esuper.file.explorer",
-      "file": "api/community/apps/com.esuper.file.explorer.json",
-      "name": "Super File",
-      "icon": "https://play-lh.googleusercontent.com/KQM6SZZdY1mk15_m88HtiPqMD_0UTTXw0r60cEZxR8bQwXCy2YQv24try-UD1K1s65zCMwkrfPqr0EvmyQUL1g=s128-rw",
-      "category": "Tools",
-      "sources": 1,
-      "top": [
-        "Doom"
       ],
       "built_here": []
     },
@@ -23775,8 +22758,8 @@
       "package": "com.trieudadlovestun.tableaudesktop",
       "file": "api/community/apps/com.trieudadlovestun.tableaudesktop.json",
       "name": "Tableau Desktop Specialist",
-      "icon": "https://play-lh.googleusercontent.com/Q371qc60zBvcTkjW5LuSHO6_44NY8TLPZqfQSBnWp0tqGQqOEMeBYDeLZXHNtoh72gPKbvHjCo0as4h-MNeW=s128-rw",
-      "category": "Education",
+      "icon": "",
+      "category": "",
       "sources": 1,
       "top": [
         "Morning Entree"
@@ -23924,18 +22907,6 @@
       "sources": 1,
       "top": [
         "valonsodev"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "com.makeevapps.tagtracker",
-      "file": "api/community/apps/com.makeevapps.tagtracker.json",
-      "name": "Tag Tracker",
-      "icon": "https://play-lh.googleusercontent.com/i_cwM3vOXBGhtBCTNXbw9x6leBumcnQGSJpR-D7YG20rZhO4y7t72nCcLGANwgNJJcmD1qkYE2cUOkxlVaKiAg=s128-rw",
-      "category": "Tools",
-      "sources": 1,
-      "top": [
-        "Doom"
       ],
       "built_here": []
     },
@@ -24103,7 +23074,7 @@
       "file": "api/community/apps/com.atomengineapps.teachmeanatomy.json",
       "name": "Teach Me Anatomy",
       "icon": "https://play-lh.googleusercontent.com/PdgRttYBAXFXllgWBkIbLkdLAjJtYsHpAC5GTFgmAJnxXl6gJWv0WZMV7QmI0Gs5TB9qSRMAIAszky51nGw1vKc=s128-rw",
-      "category": "Medical",
+      "category": "",
       "sources": 1,
       "top": [
         "Hooman"
@@ -24116,9 +23087,8 @@
       "name": "Teams",
       "icon": "https://play-lh.googleusercontent.com/afnciqsoxrp8BYGFAS_BZtUBn2NvmxTVoKFproR5SljREfTBnueRjPxzxCXvIJNYTUdbtOWz-_GjVuOCMfi7fiU=s128-rw",
       "category": "Business",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "Teams Integrity PoC"
       ],
       "built_here": []
@@ -24141,11 +23111,11 @@
       "name": "Telegram",
       "icon": "https://play-lh.googleusercontent.com/PyZ3akMGXPV0tKKirKNwfO--PSQW3FHR6rD_H9mAaukZ8LiHyYFuBLeU8UZ2ok6r5SP79-3prkfybWKh98AZAD0=s128-rw",
       "category": "Communication",
-      "sources": 10,
+      "sources": 9,
       "top": [
-        "Doom",
         "HushTelegram",
-        "MightyMich"
+        "MightyMich",
+        "Proteus"
       ],
       "built_here": []
     },
@@ -24155,11 +23125,11 @@
       "name": "Telegram",
       "icon": "https://play-lh.googleusercontent.com/PyZ3akMGXPV0tKKirKNwfO--PSQW3FHR6rD_H9mAaukZ8LiHyYFuBLeU8UZ2ok6r5SP79-3prkfybWKh98AZAD0=s128-rw",
       "category": "",
-      "sources": 10,
+      "sources": 9,
       "top": [
-        "Doom",
         "HushTelegram",
-        "Proteus"
+        "Proteus",
+        "rahul9999xda"
       ],
       "built_here": []
     },
@@ -24314,9 +23284,8 @@
       "name": "The Athletic",
       "icon": "https://play-lh.googleusercontent.com/nW0aGxUwhfR988FFvGPsOJ0b1vgEafyfSXlrsR3gs8PZF85J_puVoa7qMOH720CoeslLzMWOlvhctlmOU1nK_vg=s128-rw",
       "category": "Sports",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "Mobile Enhancement"
       ],
       "built_here": []
@@ -24447,10 +23416,9 @@
       "name": "The Guardian",
       "icon": "https://play-lh.googleusercontent.com/68YtE03iyL3FL64usISJ66aDEMzh0zf2cZqrV4t6Dp9wvB4PI05C58A_7mVaqbjB7bU_QnVPOqsFggQYwJN-=s128-rw",
       "category": "News & Magazines",
-      "sources": 3,
+      "sources": 2,
       "top": [
         "Heval",
-        "Crackpipe Auto",
         "Crackpipe Auto"
       ],
       "built_here": []
@@ -24485,10 +23453,9 @@
       "name": "The New York Times",
       "icon": "https://play-lh.googleusercontent.com/mJOHm2ImjeMiWt8Fv_PIjEBl7UYYWwLza-oQ1vVDoNdTWqXU5cbT8_W74KVJ_E4NA_uywKOVUfZVpkGAs3Q0FA=s128-rw",
       "category": "News & Magazines",
-      "sources": 3,
+      "sources": 2,
       "top": [
         "Mobile Enhancement",
-        "Crackpipe Auto",
         "Crackpipe Auto"
       ],
       "built_here": []
@@ -24519,6 +23486,18 @@
       "built_here": []
     },
     {
+      "package": "com.marcgg.boxing",
+      "file": "api/community/apps/com.marcgg.boxing.json",
+      "name": "The Shadow Boxing Workout App",
+      "icon": "https://play-lh.googleusercontent.com/JdB7vIC67vNU_HpqoejNBYiFPJCkLez1B1WlzJa66OB4AVhqxpxeO43kjJYk_XAcOh30UZ1Zuh1x4rrxiwN5rA=s128-rw",
+      "category": "Health & Fitness",
+      "sources": 1,
+      "top": [
+        "Zdrgon"
+      ],
+      "built_here": []
+    },
+    {
       "package": "com.buuuk.st",
       "file": "api/community/apps/com.buuuk.st.json",
       "name": "The Straits Times",
@@ -24536,7 +23515,7 @@
       "name": "The Wall Street Journal",
       "icon": "https://play-lh.googleusercontent.com/KmJEub1wRrlo5V_bAAXrNNsNhakTZIpmui6naib5gObgj28Xu_Xlv5n_omQOb4wNvKSEYJA40bYqQ5TzEeC1-N4=s128-rw",
       "category": "News & Magazines",
-      "sources": 4,
+      "sources": 3,
       "top": [
         "Heval",
         "Mobile Enhancement",
@@ -24550,10 +23529,9 @@
       "name": "The Washington Post",
       "icon": "https://play-lh.googleusercontent.com/TQn8Fi0_iKO0sldGJc9ywfSSUBP3VyuCv3jDGc9mqG87Z1sv4qa3W8QN1M4Q-U-CF4_MG649yOr1padMlYXs=s128-rw",
       "category": "News & Magazines",
-      "sources": 3,
+      "sources": 2,
       "top": [
         "Mobile Enhancement",
-        "Crackpipe Auto",
         "Crackpipe Auto"
       ],
       "built_here": []
@@ -24564,9 +23542,8 @@
       "name": "The Weather Channel",
       "icon": "https://play-lh.googleusercontent.com/qlnc-xsYVOz_MnB0Xq7x39Wh2XoDJ_IaXNOatWbLQkIUWfp-_KpMQ5nm35TFviE9UIaEjfC0MN1C28iX7SUWQQ=s128-rw",
       "category": "Weather",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "Mobile Enhancement"
       ],
       "built_here": []
@@ -24663,11 +23640,11 @@
       "name": "Threads",
       "icon": "https://play-lh.googleusercontent.com/6PzXaP0KaRU4DifAfsXKbWNVA3JPrP9uklvEh5EDhzPRdPfHV4tzszhAavQa4bq0YGdbnphBucz9vEUXiu1Ebg=s128-rw",
       "category": "Social",
-      "sources": 5,
+      "sources": 6,
       "top": [
         "HushThreads",
-        "Chiggi",
-        "Zeldris"
+        "KazeXor",
+        "Chiggi"
       ],
       "built_here": []
     },
@@ -24728,7 +23705,7 @@
       "name": "TikTok",
       "icon": "https://play-lh.googleusercontent.com/2o7iuqPe-0msP3DvNhzoOgNo4eZ6GkL_RtGVeKyBn5UBQAW5cw-GW5V3wDOHB1yTQuqWzrFLFOv2u4_5ea1uhg=s128-rw",
       "category": "Social",
-      "sources": 13,
+      "sources": 14,
       "top": [
         "Hushfeed",
         "Metra",
@@ -24854,8 +23831,9 @@
       "name": "Tinder",
       "icon": "https://play-lh.googleusercontent.com/VaExVMyjnrd9PkIAKchSBK6Eo7zb4A2rriDbD3pUvmveAy46StPS-Hs5mYVIP9upZV4YCJxRoQRnj77FAaQd2A=s128-rw",
       "category": "Dating",
-      "sources": 2,
+      "sources": 3,
       "top": [
+        "KazeXor",
         "Wagg13Patch_Morphe",
         "Kirby1997"
       ],
@@ -24871,7 +23849,7 @@
       "top": [
         "Brave and universal",
         "Dutch App",
-        "Kanye"
+        "Blue"
       ],
       "built_here": []
     },
@@ -24950,18 +23928,6 @@
       "built_here": []
     },
     {
-      "package": "mobi.lockdown.weather",
-      "file": "api/community/apps/mobi.lockdown.weather.json",
-      "name": "Today Weather",
-      "icon": "https://play-lh.googleusercontent.com/zFBEG3LySRSOn0BrgmHF87oExCusVHOyTG1rLirsJzI0Ffv2sCtFTLpKnOFIdE4kLkd8LWiw9oc_HTFdRlGpQg=s128-rw",
-      "category": "Weather",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "com.undefined.mate",
       "file": "api/community/apps/com.undefined.mate.json",
       "name": "Todo Mate",
@@ -25004,9 +23970,8 @@
       "name": "TomTom GO",
       "icon": "https://play-lh.googleusercontent.com/wh18vBe9n0ZsqDOjBFOvCeTTlB-fD7EOhQrloLTmJtULPpis14X-gUN_zTxhL_a3Oi4XPcWnBF1kcZqMjcHrZj0=s128-rw",
       "category": "Maps & Navigation",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "TomTom GO Premium"
       ],
       "built_here": []
@@ -25020,18 +23985,6 @@
       "sources": 1,
       "top": [
         "legendsciber"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "com.toomics.global.google",
-      "file": "api/community/apps/com.toomics.global.google.json",
-      "name": "Toomics",
-      "icon": "https://play-lh.googleusercontent.com/bVCtSs3SL17q4bEwnVahuJxqoYKKP-2uzicSDoEMVULHahXIZhHeJwbyTBJjMshIPkV8dOQKRkh__Ly_BYHBcw=s128-rw",
-      "category": "Comics",
-      "sources": 1,
-      "top": [
-        "Doom"
       ],
       "built_here": []
     },
@@ -25060,26 +24013,13 @@
       "built_here": []
     },
     {
-      "package": "intelligems.torrdroid",
-      "file": "api/community/apps/intelligems.torrdroid.json",
-      "name": "TorrDroid",
-      "icon": "https://play-lh.googleusercontent.com/FIgM8cMNv39T39kgTxAc6n8Vy3T3iuEw9l9txna8QCH8xWqtSmTRyPyR2UB5SvTXqW7VKHFicc_vY5JWk2szQTU=s128-rw",
-      "category": "Tools",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "torrent.search.revolutionv2",
       "file": "api/community/apps/torrent.search.revolutionv2.json",
       "name": "Torrent Search Revolution V2",
       "icon": "https://play-lh.googleusercontent.com/iXczZGftq8t6RNwWnyWAxaEFRv91QPHHq_uUAehvxsCA4fckus0kr90aqmAoXbjpVylSaBmVWN1zr2HLVJHCRXQ=s128-rw",
       "category": "Tools",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "BadFella"
       ],
       "built_here": []
@@ -25121,26 +24061,13 @@
       "built_here": []
     },
     {
-      "package": "com.mindful.code.studio.toxly.scanner",
-      "file": "api/community/apps/com.mindful.code.studio.toxly.scanner.json",
-      "name": "Toxly",
-      "icon": "https://play-lh.googleusercontent.com/nTO1o2vh3LsFQnbIT3SjsPvtpTloFIuQNohUMBeiyBUIE8mkuviPKO2ocSUAujQIWMo33wTHJT-F3wJH-7vpgs8=s128-rw",
-      "category": "Tools",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "com.metalsoft.trackchecker_mobile",
       "file": "api/community/apps/com.metalsoft.trackchecker_mobile.json",
       "name": "TrackChecker Mobile",
       "icon": "https://play-lh.googleusercontent.com/l76xi1ycN3T0CsoSjKshBWEZpt1fY5i2jDaoBOCJOzhm9IoZtyE6DNWfQign8MdTgECDUvN1AuZ2BeXVOR0ZqdA=s128-rw",
       "category": "Shopping",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "Loki"
       ],
       "built_here": []
@@ -25154,18 +24081,6 @@
       "sources": 1,
       "top": [
         "Hooman"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "com.apple.trackerdetect",
-      "file": "api/community/apps/com.apple.trackerdetect.json",
-      "name": "Tracker Detect",
-      "icon": "https://play-lh.googleusercontent.com/BhT0k3dvFxve4vCGR-CvDHUD4FKWlOr0Jtjd6IFOko1ODTUJk_rDTNSOZGEqntJDK55tWI5YF9d5lLTAb6wH=s128-rw",
-      "category": "Tools",
-      "sources": 1,
-      "top": [
-        "Doom"
       ],
       "built_here": []
     },
@@ -25190,6 +24105,18 @@
       "sources": 1,
       "top": [
         "FYFIX"
+      ],
+      "built_here": []
+    },
+    {
+      "package": "com.tractive.android.gps",
+      "file": "api/community/apps/com.tractive.android.gps.json",
+      "name": "Tractive",
+      "icon": "https://play-lh.googleusercontent.com/NQ5D4VSZlpFVvUBQxo2Ac40LpWQa75sQXaL2ZBSC4zxiWgRz6_mXLBVqqv321SAy8KMXKWylLqIWq-FlhtkoOw=s128-rw",
+      "category": "Lifestyle",
+      "sources": 1,
+      "top": [
+        "MacroFactor"
       ],
       "built_here": []
     },
@@ -25289,11 +24216,11 @@
       "name": "Transit",
       "icon": "https://play-lh.googleusercontent.com/IWM9FT5AqJhDWh9NQu33DEW1Bb584JfeBfKWHXdsDiyug0_qbDjAo5wj1eVScunxHf_J1LBmz3vup8XYuo6ibA=s128-rw",
       "category": "Maps & Navigation",
-      "sources": 4,
+      "sources": 3,
       "top": [
-        "Doom",
         "andronedev",
-        "Urro"
+        "Urro",
+        "Ben"
       ],
       "built_here": []
     },
@@ -25327,10 +24254,11 @@
       "name": "TrebEdit",
       "icon": "https://play-lh.googleusercontent.com/6UOlvAFjIrp53DXuIt0M6_0EbG6jpP7MMNDoJr3h2UZiJzGsxi-Tj_pcBqObsR7cf1YcOOG5Z9NdE6Gk2GrISA=s128-rw",
       "category": "Tools",
-      "sources": 2,
+      "sources": 3,
       "top": [
         "MightyMich",
-        "Shuhaib"
+        "Shuhaib",
+        "Zdrgon"
       ],
       "built_here": []
     },
@@ -25492,18 +24420,6 @@
       "sources": 1,
       "top": [
         "hxreborn"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "com.piksoft.turboscan.free",
-      "file": "api/community/apps/com.piksoft.turboscan.free.json",
-      "name": "TurboScan",
-      "icon": "https://play-lh.googleusercontent.com/se79iBHBV6jc6JVSQg7cRlM77USmaZp7rHhuQz4LPrrbfI-H-R8_BPy_ITwTN9ZlELLRzP5AkCrBfwCIL9-F=s128-rw",
-      "category": "Business",
-      "sources": 1,
-      "top": [
-        "Doom"
       ],
       "built_here": []
     },
@@ -25672,9 +24588,8 @@
       "name": "UbikiTouch",
       "icon": "https://play-lh.googleusercontent.com/mwINWGvA1fZZwTzDfYgl7FTTTj-iElnsWrRCjuwnVAtR62hJyZdcHgG1SRSSi5LiBjlcKINIchP-Ut0DRWPDfQ=s128-rw",
       "category": "Tools",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "Morning Entree"
       ],
       "built_here": []
@@ -25685,9 +24600,8 @@
       "name": "UDisc",
       "icon": "https://play-lh.googleusercontent.com/HPZC8ZdPPSDpYzkb2JoFsLVFL94sX7FFSRKuT0Rxg-d5lsGFIe4jfPLrLsOIFRB7gnqMEDUr6E-o0O8_ZR-KIw=s128-rw",
       "category": "Sports",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "Lain"
       ],
       "built_here": []
@@ -25778,18 +24692,6 @@
       "built_here": []
     },
     {
-      "package": "sensustech.universal.tv.remote.control",
-      "file": "api/community/apps/sensustech.universal.tv.remote.control.json",
-      "name": "Unimote",
-      "icon": "https://play-lh.googleusercontent.com/yowpBHteTsFjVgAZN1IExwfucGxJzZ28sXYf4hs_Y4FnemiL9-qrUSr5VrzdXQNcoNTGCJ7-bEufvb--V5gpqw=s128-rw",
-      "category": "Tools",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "com.veewalabs.unitconverter",
       "file": "api/community/apps/com.veewalabs.unitconverter.json",
       "name": "Unit Converter",
@@ -25831,10 +24733,9 @@
       "name": "Untappd",
       "icon": "https://play-lh.googleusercontent.com/puqZ9dJkU_cBRr4QhK5uJ_HBaa0Bgy9DUepQIU1Ro8jqXK4vQ0FwT8oFzqfOaK_CXySE24o1U6n5ZM-4_zAb=s128-rw",
       "category": "Food & Drink",
-      "sources": 3,
+      "sources": 2,
       "top": [
         "2eno",
-        "Crackpipe Auto",
         "Crackpipe Auto"
       ],
       "built_here": []
@@ -25876,18 +24777,6 @@
       "built_here": []
     },
     {
-      "package": "com.uptodown",
-      "file": "api/community/apps/com.uptodown.json",
-      "name": "Uptodown App Store",
-      "icon": "https://www.apkmirror.com/wp-content/themes/APKMirror/ap_resize/ap_resize.php?src=https%3A%2F%2Fdownloadr2.apkmirror.com%2Fwp-content%2Fuploads%2F2024%2F05%2FUptodown-App-Store_round.png&w=128&h=128&q=100",
-      "category": "",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "com.usatoday.android.news",
       "file": "api/community/apps/com.usatoday.android.news.json",
       "name": "USA TODAY",
@@ -25908,18 +24797,6 @@
       "sources": 1,
       "top": [
         "hxreborn"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "kha.prog.usbhotspot",
-      "file": "api/community/apps/kha.prog.usbhotspot.json",
-      "name": "USB Hotspot",
-      "icon": "https://play-lh.googleusercontent.com/1BYlGRKdwi4xND2LfryBK38285giOWv5JjS0bu4CrO83Gmlh7_1VfjC8hQcdGdpc2XacCvsWGtw0oYe7nycN=s128-rw",
-      "category": "Tools",
-      "sources": 1,
-      "top": [
-        "Doom"
       ],
       "built_here": []
     },
@@ -25992,6 +24869,18 @@
       "sources": 1,
       "top": [
         "byehi98"
+      ],
+      "built_here": []
+    },
+    {
+      "package": "com.optimageeks.vehico_app",
+      "file": "api/community/apps/com.optimageeks.vehico_app.json",
+      "name": "Vehico",
+      "icon": "https://play-lh.googleusercontent.com/6aOhYA2V2PxxxAKVZMFBBWzMN1TttEZFuZ4tEiFQoc-WISs9YSnihT3NeFPV_jtyDci-3IoOyT3L7lMc5Qf7=s128-rw",
+      "category": "Auto & Vehicles",
+      "sources": 1,
+      "top": [
+        "Zdrgon"
       ],
       "built_here": []
     },
@@ -26102,6 +24991,18 @@
         "De-Vanced",
         "hxreborn",
         "canh0chua"
+      ],
+      "built_here": []
+    },
+    {
+      "package": "com.abdelmoataztrans.app",
+      "file": "api/community/apps/com.abdelmoataztrans.app.json",
+      "name": "Vid TV",
+      "icon": "",
+      "category": "",
+      "sources": 1,
+      "top": [
+        "Zdrgon"
       ],
       "built_here": []
     },
@@ -26378,18 +25279,6 @@
       "built_here": []
     },
     {
-      "package": "com.vizmanga.android",
-      "file": "api/community/apps/com.vizmanga.android.json",
-      "name": "VIZ Manga",
-      "icon": "https://play-lh.googleusercontent.com/EY_X2EIcNjp6ugIGzz-2g6H-OXfJlA78ompF5sbOc52e1YYy3_rrmBnB_5zhEOIKUa0gwV1rDC3yGt9WBw4e3w=s128-rw",
-      "category": "Comics",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "com.vk.im",
       "file": "api/community/apps/com.vk.im.json",
       "name": "VK Messenger",
@@ -26637,18 +25526,6 @@
       "built_here": []
     },
     {
-      "package": "com.ilv.vradio",
-      "file": "api/community/apps/com.ilv.vradio.json",
-      "name": "VRadio",
-      "icon": "https://play-lh.googleusercontent.com/sYQ4E-KB8wop_41opV9p5krgMwUyZV-1VE60w2iLTTdYkzu00nyo2xLnJ7DzMgd_KeedLUehhmZCybrywqHFfw=s128-rw",
-      "category": "Music & Audio",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "com.vsco.cam",
       "file": "api/community/apps/com.vsco.cam.json",
       "name": "VSCO",
@@ -26705,18 +25582,6 @@
       "sources": 1,
       "top": [
         "toidicakhia"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "com.vythera.vyxelapps",
-      "file": "api/community/apps/com.vythera.vyxelapps.json",
-      "name": "Vyxel Apps",
-      "icon": "https://appteka.store/icon/a00813f8cbad1c75c2d8e152cdabfad641189b9c.png?e=1786579200&s=J7DsE8NyaLO8dbsaewVMEQ",
-      "category": "",
-      "sources": 1,
-      "top": [
-        "Doom"
       ],
       "built_here": []
     },
@@ -26825,18 +25690,6 @@
       "sources": 1,
       "top": [
         "MrCool"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "com.wallverse.wallpapers",
-      "file": "api/community/apps/com.wallverse.wallpapers.json",
-      "name": "Wallverse",
-      "icon": "https://play-lh.googleusercontent.com/ZVHEW_oYnTKfjYAsdlPAm-q_DT139fCR6FE2ENo2fUB1kT1FMu2CMllXA-oBRFKi0_vjWCAbUWsIROIMdXuO=s128-rw",
-      "category": "Personalization",
-      "sources": 1,
-      "top": [
-        "Doom"
       ],
       "built_here": []
     },
@@ -26979,18 +25832,6 @@
       "built_here": []
     },
     {
-      "package": "com.wavve.boating.gps",
-      "file": "api/community/apps/com.wavve.boating.gps.json",
-      "name": "Wavve Boating",
-      "icon": "https://play-lh.googleusercontent.com/zb8ihz1E4ePrDfFPPFQhW1Su07CXj_aRc1hdn5Jr-hwK4bfdbJaoXtX5pbcf9Y5T1u9jGu0ttSuVHV9T0zdnCg=s128-rw",
-      "category": "Maps & Navigation",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "sun.way2sms.hyd.com",
       "file": "api/community/apps/sun.way2sms.hyd.com.json",
       "name": "Way2News",
@@ -27020,11 +25861,11 @@
       "name": "Waze",
       "icon": "https://play-lh.googleusercontent.com/d4dltd4baeDGnfJD1H-ut68ERsIynfywij9zHRL7ioB-PJW3ENw-bFgg08KGPo8zQfSyRW36e58xhlqQ0pE1gg=s128-rw",
       "category": "Maps & Navigation",
-      "sources": 20,
+      "sources": 21,
       "top": [
         "bearinmind",
-        "Forsigh Waze",
-        "Dutch App"
+        "KazeXor",
+        "Forsigh Waze"
       ],
       "built_here": []
     },
@@ -27101,14 +25942,14 @@
       "built_here": []
     },
     {
-      "package": "com.weawow",
-      "file": "api/community/apps/com.weawow.json",
-      "name": "Weawow",
-      "icon": "https://play-lh.googleusercontent.com/mo_d82SnAfbPtjpR3nVHs-wBPZ2ByUyR_30SUxSoxDpD1DMjU7mPpnV5QD4O7dMMvKp5AgefBpb1yDtf2y7J=s128-rw",
-      "category": "Weather",
+      "package": "com.instantbits.cast.webvideo",
+      "file": "api/community/apps/com.instantbits.cast.webvideo.json",
+      "name": "Web Video Caster",
+      "icon": "https://play-lh.googleusercontent.com/WJ8t0dcoBL8_6BonyM6196e1MI7xZ0t6iE61HOqRdWmEoVWaOsgzP3eFfjLfH3MUJ4muEt2kDI7IbyGC8aCsVQ=s128-rw",
+      "category": "Video Players & Editors",
       "sources": 1,
       "top": [
-        "Doom"
+        "Zdrgon"
       ],
       "built_here": []
     },
@@ -27301,9 +26142,8 @@
       "name": "Widget 2026",
       "icon": "https://play-lh.googleusercontent.com/6lfvSlgq6RTEo1wVjrKVsAJCMf8L6CnJe4Gy_xXGE1thkpZTd1Lwh8Au7MGbN9mlO3CSRRK9ddDK8lqCA0Na0g=s128-rw",
       "category": "Personalization",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "Gracie"
       ],
       "built_here": []
@@ -27396,28 +26236,16 @@
       "built_here": []
     },
     {
-      "package": "com.windscribe.vpn",
-      "file": "api/community/apps/com.windscribe.vpn.json",
-      "name": "Windscribe VPN",
-      "icon": "https://play-lh.googleusercontent.com/Z6ZvnTAv7ujOMuuUmhJcsOwOdnrezJAMmdaSpXO1gvU56ZEZBT0dTiWSpp1DWuuEqshUrcbOhbyCeMuGLrl2pjQ=s128-rw",
-      "category": "Tools",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "com.windyty.android",
       "file": "api/community/apps/com.windyty.android.json",
       "name": "Windy",
       "icon": "https://play-lh.googleusercontent.com/u-KmXMFiH9SLeIpYeNBKzHrwRX3Fi53H4ij3240cuOqxnrMMTpb8n0bVEC25VzqTKU90m43l4UaBg8ahP9RcUg=s128-rw",
       "category": "Weather",
-      "sources": 5,
+      "sources": 4,
       "top": [
-        "Doom",
         "Fakh",
-        "Hoodles"
+        "Hoodles",
+        "pigfoot"
       ],
       "built_here": []
     },
@@ -27447,18 +26275,6 @@
       "built_here": []
     },
     {
-      "package": "com.wolfram.android.alphapro",
-      "file": "api/community/apps/com.wolfram.android.alphapro.json",
-      "name": "WolframAlpha",
-      "icon": "https://play-lh.googleusercontent.com/27jY2voB8CFgMexjvusccPuqJYdMLTSEwbb7aCP0TI-cegOvhExyRXmBqHUFwdiFU1A5ndDh9KKTxFUqf0vbBg=s128-rw",
-      "category": "Books & Reference",
-      "sources": 1,
-      "top": [
-        "Doom"
-      ],
-      "built_here": []
-    },
-    {
       "package": "com.wolt.android",
       "file": "api/community/apps/com.wolt.android.json",
       "name": "Wolt",
@@ -27467,18 +26283,6 @@
       "sources": 1,
       "top": [
         "Cavla"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "women.workout.female.fitness",
-      "file": "api/community/apps/women.workout.female.fitness.json",
-      "name": "Women Workout",
-      "icon": "https://play-lh.googleusercontent.com/bhH4e3iDFsx6CACqjeVZmIKdwNMjKr3FNTTKmvV5n4lpymGnW_n7vX15mXdHh-f-wiM-dJxxviVVsGsofcNKkQ=s128-rw",
-      "category": "Health & Fitness",
-      "sources": 1,
-      "top": [
-        "Doom"
       ],
       "built_here": []
     },
@@ -27512,9 +26316,8 @@
       "name": "Word",
       "icon": "https://play-lh.googleusercontent.com/UPPHK323_gvNZWTnmq_lgp_qrSXwdXI8aYNfqNF27MtuujT2YAytdueWIKncRh5YfNB_rfpCBfImzo95iYC1Fw=s128-rw",
       "category": "Productivity",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "Proteus"
       ],
       "built_here": []
@@ -27540,6 +26343,18 @@
       "sources": 1,
       "top": [
         "Wordfeud Word Finder"
+      ],
+      "built_here": []
+    },
+    {
+      "package": "com.zynga.words3",
+      "file": "api/community/apps/com.zynga.words3.json",
+      "name": "Words With Friends 2",
+      "icon": "https://play-lh.googleusercontent.com/lI-t4pa4GIHQV2x861Wpa3tektGFQcyoUIgDzvRNVUcalhtMh53r4kUGdi9Li_1bsLy-EVOJm81z8LMpn_mJ5hM=s128-rw",
+      "category": "Word",
+      "sources": 1,
+      "top": [
+        "Zdrgon"
       ],
       "built_here": []
     },
@@ -27922,8 +26737,8 @@
       "category": "Role Playing",
       "sources": 3,
       "top": [
-        "Lopikss",
         "REP-Julian",
+        "Lopikss",
         "REP-Julian"
       ],
       "built_here": []
@@ -28007,7 +26822,7 @@
       "name": "XYZ app",
       "icon": "",
       "category": "",
-      "sources": 20,
+      "sources": 19,
       "top": [
         "ImmortalZeus",
         "TikTok Lite",
@@ -28131,7 +26946,7 @@
       "category": "Tools",
       "sources": 1,
       "top": [
-        "Nyandex"
+        "Ser1-1y"
       ],
       "built_here": []
     },
@@ -28168,7 +26983,7 @@
       "sources": 3,
       "top": [
         "RU Apps",
-        "Nyandex",
+        "Ser1-1y",
         "yanmus"
       ],
       "built_here": []
@@ -28253,9 +27068,8 @@
       "name": "Yatri",
       "icon": "https://play-lh.googleusercontent.com/T45yBR6PwB4nu0ncKZ_L-LfLv5CwkpJkYiiI0mUlcyqjDk3nL5xk_ibg1SmPXcptRa3sD57x_mePxTdwQmd8z4Q=s128-rw",
       "category": "Travel & Local",
-      "sources": 2,
+      "sources": 1,
       "top": [
-        "Doom",
         "Proteus"
       ],
       "built_here": []
@@ -28694,7 +27508,7 @@
       "file": "api/community/apps/com.graymatrix.did.json",
       "name": "ZEE5 (Android TV)",
       "icon": "https://play-lh.googleusercontent.com/NyMT3ByjkBG1FhdFX9GSj_0mXLNIAuz_IZO8Xr9Noow6D4IQs-Srai9Hklad5gDasSv6F5tHYwsquk1mXErQ5A=s128-rw",
-      "category": "Entertainment",
+      "category": "",
       "sources": 3,
       "top": [
         "Chiggi",
@@ -28844,18 +27658,6 @@
       "sources": 1,
       "top": [
         "Abeja"
-      ],
-      "built_here": []
-    },
-    {
-      "package": "com.driverlicenseapp",
-      "file": "api/community/apps/com.driverlicenseapp.json",
-      "name": "Zutobi",
-      "icon": "https://play-lh.googleusercontent.com/pSj6PbRxSk3GnAsKavgmP2WZ08khY-SWmEpFwIs-jQLdBaacboM2nRCXYAdaW5Tr56AgZHUklUwdKuWig770=s128-rw",
-      "category": "Education",
-      "sources": 1,
-      "top": [
-        "Doom"
       ],
       "built_here": []
     },
