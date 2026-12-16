@@ -1,6 +1,14 @@
 {
- "checked_at": "2026-12-15T23:57:57Z",
+ "checked_at": "2026-12-16T04:43:53Z",
  "offered": {
+  "reddit-experimental": {
+   "version": "2026.50.0",
+   "tag": "26.12.16-morphe-dev"
+  },
+  "youtube-experimental": {
+   "version": "21.49.128",
+   "tag": "26.12.16-morphe-dev"
+  },
   "stremio-phone": {
    "version": "2.7.1",
    "tag": "26.12.15-subs"
@@ -17,14 +25,6 @@
    "version": "1.14.1",
    "tag": "26.12.15-ambient"
   },
-  "reddit-experimental": {
-   "version": "2026.50.0",
-   "tag": "26.12.15-morphe-dev"
-  },
-  "youtube-experimental": {
-   "version": "21.49.128",
-   "tag": "26.12.15-morphe-dev"
-  },
   "reddit": {
    "version": "2026.40.0",
    "tag": "26.12.14-morphe"
@@ -39,8 +39,5 @@
   }
  },
  "problems": [],
- "waiting": [
-  "reddit-experimental: MorpheApp/morphe-patches is at 2.7.0-dev.3, we offer 2.6.1-dev.1",
-  "youtube-experimental: MorpheApp/morphe-patches is at 2.7.0-dev.3, we offer 2.6.1-dev.1"
- ]
+ "waiting": []
 }
