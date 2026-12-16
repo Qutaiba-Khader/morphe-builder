@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-16T00:00:10Z",
+  "generated": "2026-12-16T15:02:11Z",
   "cli": "morphe-desktop-2.7.0-all.jar",
   "sources": {
     "github:MorpheApp/morphe-patches@dev": {
-      "patch_count": 316,
+      "patch_count": 318,
       "universal_patches": [
         "Change installer source",
         "Clone app",
@@ -284,7 +284,7 @@
             },
             {
               "name": "Smart loudness control",
-              "default": false
+              "default": true
             },
             {
               "name": "SoundProof",
@@ -590,6 +590,10 @@
             },
             {
               "name": "Hide layout components",
+              "default": true
+            },
+            {
+              "name": "Hide music playlists",
               "default": true
             },
             {
@@ -1123,6 +1127,10 @@
               "default": true
             },
             {
+              "name": "Hide viewed posts",
+              "default": true
+            },
+            {
               "name": "High quality avatars",
               "default": true
             },
@@ -1286,7 +1294,7 @@
         }
       },
       "url": "https://github.com/MorpheApp/morphe-patches",
-      "version": "v2.7.0-dev.3",
+      "version": "v2.7.0-dev.4",
       "spec": "dev",
       "used_by": [
         {
