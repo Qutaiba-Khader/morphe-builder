@@ -1,13 +1,13 @@
 {
- "checked_at": "2026-12-17T10:43:15Z",
+ "checked_at": "2026-12-17T10:49:28Z",
  "offered": {
   "reddit-experimental": {
    "version": "2026.50.0",
-   "tag": "26.12.16-morphe-dev"
+   "tag": "26.12.17-morphe-dev"
   },
   "youtube-experimental": {
-   "version": "21.49.128",
-   "tag": "26.12.16-morphe-dev"
+   "version": "21.50.522",
+   "tag": "26.12.17-morphe-dev"
   },
   "stremio-phone": {
    "version": "2.7.1",
@@ -39,8 +39,5 @@
   }
  },
  "problems": [],
- "waiting": [
-  "reddit-experimental: MorpheApp/morphe-patches is at 2.7.0-dev.5, we offer 2.7.0-dev.4",
-  "youtube-experimental: MorpheApp/morphe-patches is at 2.7.0-dev.5, we offer 2.7.0-dev.4"
- ]
+ "waiting": []
 }
