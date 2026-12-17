@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-16T15:02:11Z",
+  "generated": "2026-12-17T10:45:04Z",
   "cli": "morphe-desktop-2.7.0-all.jar",
   "sources": {
     "github:MorpheApp/morphe-patches@dev": {
-      "patch_count": 318,
+      "patch_count": 320,
       "universal_patches": [
         "Change installer source",
         "Clone app",
@@ -268,6 +268,10 @@
             },
             {
               "name": "Settings menu filter",
+              "default": true
+            },
+            {
+              "name": "Share links of other music services",
               "default": true
             },
             {
@@ -558,6 +562,10 @@
             },
             {
               "name": "Glass menus",
+              "default": true
+            },
+            {
+              "name": "Glass player control buttons",
               "default": true
             },
             {
@@ -1294,7 +1302,7 @@
         }
       },
       "url": "https://github.com/MorpheApp/morphe-patches",
-      "version": "v2.7.0-dev.4",
+      "version": "v2.7.0-dev.5",
       "spec": "dev",
       "used_by": [
         {
@@ -3383,6 +3391,8 @@
         },
         "com.naver.linewebtoon": {
           "versions": [
+            "26.121.2",
+            "26.102.1",
             "3.9.5"
           ],
           "patches": [
@@ -3701,7 +3711,7 @@
         }
       },
       "url": "https://github.com/arandomhooman/hoomans-morphe-patches",
-      "version": "v1.53.0",
+      "version": "v1.54.0",
       "spec": "latest",
       "used_by": [
         {
@@ -5256,7 +5266,7 @@
       ]
     },
     "github:rushiranpise/morphe-patches": {
-      "patch_count": 278,
+      "patch_count": 277,
       "universal_patches": [
         "Disable PairIP license check",
         "Fix Firebase after re-signing",
@@ -5603,17 +5613,6 @@
             }
           ]
         },
-        "com.app.social_gamebox": {
-          "versions": [
-            "1.4.3"
-          ],
-          "patches": [
-            {
-              "name": "Unlock Premium",
-              "default": true
-            }
-          ]
-        },
         "com.apple.trackerdetect": {
           "versions": [
             "1.2"
@@ -5627,7 +5626,7 @@
         },
         "com.appostrophe.scrl": {
           "versions": [
-            "1.32.1"
+            "1.33"
           ],
           "patches": [
             {
@@ -5748,7 +5747,7 @@
         },
         "com.calimoto.calimoto": {
           "versions": [
-            "2026.10.2"
+            "2026.10.4"
           ],
           "patches": [
             {
@@ -5792,7 +5791,7 @@
         },
         "com.changayaf.inmigreat": {
           "versions": [
-            "2.3.87"
+            "2.3.97"
           ],
           "patches": [
             {
@@ -6079,7 +6078,7 @@
         },
         "com.flightradar24free": {
           "versions": [
-            "11.13.0"
+            "11.16.1"
           ],
           "patches": [
             {
@@ -6134,7 +6133,7 @@
         },
         "com.google.android.apps.photos": {
           "versions": [
-            "7.98.0.1001971222"
+            "7.98.0.1007591100"
           ],
           "patches": [
             {
@@ -6265,7 +6264,7 @@
         },
         "com.jndapp.depth.live.wallpaper": {
           "versions": [
-            "2.1.07"
+            "2.1.08"
           ],
           "patches": [
             {
@@ -6309,7 +6308,7 @@
         },
         "com.kevinforeman.nzb360": {
           "versions": [
-            "25.2.1"
+            "25.2.2"
           ],
           "patches": [
             {
@@ -6372,7 +6371,7 @@
         },
         "com.life360.android.safetymapd": {
           "versions": [
-            "26.31.6"
+            "26.45.0"
           ],
           "patches": [
             {
@@ -6431,7 +6430,7 @@
         },
         "com.makeevapps.tagtracker": {
           "versions": [
-            "1.3.2"
+            "1.3.5"
           ],
           "patches": [
             {
@@ -6600,7 +6599,7 @@
         },
         "com.newsbreak.crimeradar": {
           "versions": [
-            "26.42.1"
+            "26.43.0"
           ],
           "patches": [
             {
@@ -6721,7 +6720,7 @@
         },
         "com.particlenews.newsbreak": {
           "versions": [
-            "26.43.0"
+            "26.43.1"
           ],
           "patches": [
             {
@@ -6960,7 +6959,7 @@
         },
         "com.socialnmobile.dictapps.notepad.color.note": {
           "versions": [
-            "4.8.8"
+            "4.9.4"
           ],
           "patches": [
             {
@@ -7147,7 +7146,7 @@
         },
         "com.twtapp": {
           "versions": [
-            "3.5.4"
+            "3.6.0"
           ],
           "patches": [
             {
@@ -8098,7 +8097,7 @@
         }
       },
       "url": "https://github.com/rushiranpise/morphe-patches",
-      "version": "v1.23.1",
+      "version": "v1.24.0",
       "spec": "latest",
       "used_by": [
         {
@@ -8672,9 +8671,6 @@
       "github:rushiranpise/morphe-patches"
     ],
     "com.apkmirror.helper.prod": [
-      "github:rushiranpise/morphe-patches"
-    ],
-    "com.app.social_gamebox": [
       "github:rushiranpise/morphe-patches"
     ],
     "com.appfactory.essence": [
