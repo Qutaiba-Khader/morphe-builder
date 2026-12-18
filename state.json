@@ -1,5 +1,10 @@
 {
- "problems": {},
+ "problems": {
+  "check-error:apk-codes": {
+   "first_seen": "2026-12-18T22:22:16Z",
+   "text": "1 published APKs could not be read, so the versionCode bar may be low: ['reddit-experimental-morphe-dev-v2026.49.0-all.apk']"
+  }
+ },
  "offers": {
   "reddit": {
    "text": "2026.40.0.2.6.0",

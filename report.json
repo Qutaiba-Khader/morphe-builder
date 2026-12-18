@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-18T21:59:57Z",
+ "checked_at": "2026-12-18T22:22:16Z",
  "offered": {
   "reddit-experimental": {
    "version": "2026.50.0",
@@ -39,5 +39,7 @@
   }
  },
  "problems": [],
- "waiting": []
+ "waiting": [
+  "1 published APKs could not be read, so the versionCode bar may be low: ['reddit-experimental-morphe-dev-v2026.49.0-all.apk']"
+ ]
 }
