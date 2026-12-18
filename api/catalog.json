@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-17T10:45:04Z",
+  "generated": "2026-12-18T10:18:03Z",
   "cli": "morphe-desktop-2.7.0-all.jar",
   "sources": {
     "github:MorpheApp/morphe-patches@dev": {
-      "patch_count": 320,
+      "patch_count": 323,
       "universal_patches": [
         "Change installer source",
         "Clone app",
@@ -641,6 +641,10 @@
               "default": true
             },
             {
+              "name": "Keyboard shortcuts",
+              "default": true
+            },
+            {
               "name": "Loop count",
               "default": true
             },
@@ -774,6 +778,10 @@
             },
             {
               "name": "Replay slower button",
+              "default": true
+            },
+            {
+              "name": "Restore home feed",
               "default": true
             },
             {
@@ -1275,6 +1283,10 @@
               "default": true
             },
             {
+              "name": "Swipe posts",
+              "default": true
+            },
+            {
               "name": "Swipe up for comments",
               "default": true
             },
@@ -1302,7 +1314,7 @@
         }
       },
       "url": "https://github.com/MorpheApp/morphe-patches",
-      "version": "v2.7.0-dev.5",
+      "version": "v2.7.0-dev.6",
       "spec": "dev",
       "used_by": [
         {
