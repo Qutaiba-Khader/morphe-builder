@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T16:00:31Z",
+  "generated": "2026-12-21T22:56:59Z",
   "repo": "Qutaiba-Khader/morphe-builder",
   "site": "https://qutaiba-khader.github.io/morphe-builder/",
   "releases": "https://github.com/Qutaiba-Khader/morphe-builder/releases",
@@ -46,7 +46,7 @@
       "brand": "subs",
       "signer": "7687718c8b2e96088ba64cfa833db63c9bb76ecf5c7dda62e65e05e37fb77603",
       "latest_version": "2.7.1",
-      "updated": "2026-12-15T07:18:26Z",
+      "updated": "2026-12-21T22:51:58Z",
       "versions": 7,
       "api": "api/apps/stremio-phone.json"
     },
@@ -57,7 +57,7 @@
       "brand": "ambient",
       "signer": "7687718c8b2e96088ba64cfa833db63c9bb76ecf5c7dda62e65e05e37fb77603",
       "latest_version": "1.14.1",
-      "updated": "2026-12-15T07:18:42Z",
+      "updated": "2026-12-21T22:51:50Z",
       "versions": 5,
       "api": "api/apps/stremio-tv-ambient.json"
     },
@@ -68,7 +68,7 @@
       "brand": "subs",
       "signer": "7687718c8b2e96088ba64cfa833db63c9bb76ecf5c7dda62e65e05e37fb77603",
       "latest_version": "1.14.1",
-      "updated": "2026-12-15T07:18:26Z",
+      "updated": "2026-12-21T22:51:58Z",
       "versions": 7,
       "api": "api/apps/stremio-tv.json"
     },
@@ -79,7 +79,7 @@
       "brand": "subs",
       "signer": "7687718c8b2e96088ba64cfa833db63c9bb76ecf5c7dda62e65e05e37fb77603",
       "latest_version": "1.14.1",
-      "updated": "2026-12-15T07:18:26Z",
+      "updated": "2026-12-21T22:51:58Z",
       "versions": 7,
       "api": "api/apps/stremio-tv-replace.json"
     },
@@ -112,7 +112,7 @@
       "brand": "morphe-dev",
       "signer": "7687718c8b2e96088ba64cfa833db63c9bb76ecf5c7dda62e65e05e37fb77603",
       "latest_version": "21.50.524",
-      "updated": "2026-12-20T15:33:47Z",
+      "updated": "2026-12-21T22:55:45Z",
       "versions": 17,
       "api": "api/apps/youtube-experimental.json"
     }
