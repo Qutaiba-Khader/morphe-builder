@@ -1,34 +1,13 @@
 {
- "problems": {
-  "ci-failed:build (morphe-dev) / run (Reddit-Experimental)": {
-   "first_seen": "2026-12-21T22:58:26Z",
-   "text": "the build failed: build (morphe-dev) / run (Reddit-Experimental)"
-  },
-  "patches-behind:reddit": {
-   "first_seen": "2026-12-22T10:55:57Z",
-   "text": "reddit: MorpheApp/morphe-patches is at 2.7.0, we offer 2.6.0"
-  },
-  "patches-behind:reddit-experimental": {
-   "first_seen": "2026-12-21T15:26:29Z",
-   "text": "reddit-experimental: MorpheApp/morphe-patches is at 2.7.0, we offer 2.7.0-dev.10"
-  },
-  "patches-behind:youtube": {
-   "first_seen": "2026-12-22T10:55:57Z",
-   "text": "youtube: MorpheApp/morphe-patches is at 2.7.0, we offer 2.6.0"
-  },
-  "patches-behind:youtube-experimental": {
-   "first_seen": "2026-12-22T10:55:57Z",
-   "text": "youtube-experimental: MorpheApp/morphe-patches is at 2.7.0, we offer 2.7.0-dev.12"
-  }
- },
+ "problems": {},
  "offers": {
   "reddit": {
-   "text": "2026.40.0.2.6.0",
+   "text": "2026.40.0.2.7.0",
    "version": "2026.40.0",
    "package": "com.reddit.frontpage"
   },
   "reddit-experimental": {
-   "text": "2026.51.0.2.7.0.10",
+   "text": "2026.51.0.2.7.0.9999",
    "version": "2026.51.0",
    "package": "com.reddit.frontpage.morphe"
   },
@@ -53,12 +32,12 @@
    "package": "com.zhiliaoapp.musically"
   },
   "youtube": {
-   "text": "21.35.448.2.6.0",
+   "text": "21.35.448.2.7.0",
    "version": "21.35.448",
    "package": "app.morphe.android.youtube"
   },
   "youtube-experimental": {
-   "text": "21.50.524.2.7.0.12",
+   "text": "21.50.524.2.7.0.9999",
    "version": "21.50.524",
    "package": "app.morphe.android.youtube.dev"
   },
