@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-21T11:29:17Z",
+  "generated": "2026-12-22T10:58:25Z",
   "cli": "morphe-desktop-2.8.0-all.jar",
   "sources": {
     "github:MorpheApp/morphe-patches@dev": {
-      "patch_count": 327,
+      "patch_count": 328,
       "universal_patches": [
         "Change installer source",
         "Clone app",
@@ -136,6 +136,10 @@
             },
             {
               "name": "Force portrait orientation",
+              "default": true
+            },
+            {
+              "name": "Gemini support for Android Auto",
               "default": true
             },
             {
@@ -554,10 +558,6 @@
             },
             {
               "name": "Force original audio",
-              "default": true
-            },
-            {
-              "name": "Force RenderNext",
               "default": true
             },
             {
@@ -1199,6 +1199,10 @@
               "default": true
             },
             {
+              "name": "Navigation icon size",
+              "default": true
+            },
+            {
               "name": "Navigation label size",
               "default": true
             },
@@ -1330,7 +1334,7 @@
         }
       },
       "url": "https://github.com/MorpheApp/morphe-patches",
-      "version": "v2.7.0-dev.10",
+      "version": "v2.7.0",
       "spec": "dev",
       "used_by": [
         {
@@ -1348,7 +1352,7 @@
       ]
     },
     "github:MorpheApp/morphe-patches": {
-      "patch_count": 311,
+      "patch_count": 328,
       "universal_patches": [
         "Change installer source",
         "Clone app",
@@ -1381,6 +1385,14 @@
             },
             {
               "name": "App refresh rate",
+              "default": true
+            },
+            {
+              "name": "Apple Music player",
+              "default": true
+            },
+            {
+              "name": "Ask Music",
               "default": true
             },
             {
@@ -1476,6 +1488,10 @@
               "default": true
             },
             {
+              "name": "Gemini support for Android Auto",
+              "default": true
+            },
+            {
               "name": "Glass menus",
               "default": true
             },
@@ -1506,6 +1522,10 @@
             {
               "name": "Jam queue sharing",
               "default": true
+            },
+            {
+              "name": "Manual song replacement",
+              "default": false
             },
             {
               "name": "Media notification controls",
@@ -1545,6 +1565,10 @@
             },
             {
               "name": "Playback speed",
+              "default": true
+            },
+            {
+              "name": "Player view count",
               "default": true
             },
             {
@@ -1592,6 +1616,10 @@
               "default": true
             },
             {
+              "name": "Save start time",
+              "default": true
+            },
+            {
               "name": "Scrobbling",
               "default": true
             },
@@ -1601,6 +1629,10 @@
             },
             {
               "name": "Settings menu filter",
+              "default": true
+            },
+            {
+              "name": "Share links of other music services",
               "default": true
             },
             {
@@ -1617,7 +1649,7 @@
             },
             {
               "name": "Smart loudness control",
-              "default": false
+              "default": true
             },
             {
               "name": "SoundProof",
@@ -1894,6 +1926,10 @@
               "default": true
             },
             {
+              "name": "Glass player control buttons",
+              "default": true
+            },
+            {
               "name": "Glass thumbnail badges",
               "default": true
             },
@@ -1923,6 +1959,10 @@
             },
             {
               "name": "Hide layout components",
+              "default": true
+            },
+            {
+              "name": "Hide music playlists",
               "default": true
             },
             {
@@ -1959,6 +1999,10 @@
             },
             {
               "name": "Hold gesture",
+              "default": true
+            },
+            {
+              "name": "Keyboard shortcuts",
               "default": true
             },
             {
@@ -2095,6 +2139,10 @@
             },
             {
               "name": "Replay slower button",
+              "default": true
+            },
+            {
+              "name": "Restore home feed",
               "default": true
             },
             {
@@ -2244,6 +2292,14 @@
               "default": true
             },
             {
+              "name": "Change start page",
+              "default": true
+            },
+            {
+              "name": "Chat bubbles",
+              "default": true
+            },
+            {
               "name": "Collapse all comments",
               "default": true
             },
@@ -2313,6 +2369,10 @@
             },
             {
               "name": "Disable screenshot popup",
+              "default": true
+            },
+            {
+              "name": "Disable swipe to delete notifications",
               "default": true
             },
             {
@@ -2448,6 +2508,10 @@
               "default": true
             },
             {
+              "name": "Hide viewed posts",
+              "default": true
+            },
+            {
               "name": "High quality avatars",
               "default": true
             },
@@ -2481,6 +2545,10 @@
             },
             {
               "name": "Media viewer fade",
+              "default": true
+            },
+            {
+              "name": "Navigation icon size",
               "default": true
             },
             {
@@ -2584,6 +2652,10 @@
               "default": true
             },
             {
+              "name": "Swipe posts",
+              "default": true
+            },
+            {
               "name": "Swipe up for comments",
               "default": true
             },
@@ -2611,7 +2683,7 @@
         }
       },
       "url": "https://github.com/MorpheApp/morphe-patches",
-      "version": "v2.6.0",
+      "version": "v2.7.0",
       "spec": "latest",
       "used_by": [
         {
@@ -2659,7 +2731,7 @@
         }
       },
       "url": "https://github.com/Qutaiba-Khader/stremio-ambient-patches",
-      "version": "v0.3.8",
+      "version": "v0.3.9",
       "spec": "latest",
       "used_by": [
         {
@@ -2691,7 +2763,7 @@
         }
       },
       "url": "https://github.com/Qutaiba-Khader/stremio-subs-patches",
-      "version": "v0.7.10",
+      "version": "v0.7.11",
       "spec": "latest",
       "used_by": [
         {
