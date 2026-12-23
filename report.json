@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-23T10:59:22Z",
+ "checked_at": "2026-12-23T11:09:57Z",
  "offered": {
   "reddit": {
    "version": "2026.40.0",
@@ -39,7 +39,5 @@
   }
  },
  "problems": [],
- "waiting": [
-  "1 published APKs could not be read, so the versionCode bar may be low: ['youtube-morphe-v21.30.216-all.apk']"
- ]
+ "waiting": []
 }
