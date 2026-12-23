@@ -1,7 +1,85 @@
 {
-  "generated": "2026-12-23T14:13:53Z",
+  "generated": "2026-12-23T21:04:47Z",
   "repo": "Qutaiba-Khader/morphe-builder",
   "apps": {
+    "reddit-experimental": {
+      "id": "reddit-experimental",
+      "name": "Reddit Experimental",
+      "package": "com.reddit.frontpage.morphe",
+      "brand": "morphe-dev",
+      "signer": "7687718c8b2e96088ba64cfa833db63c9bb76ecf5c7dda62e65e05e37fb77603",
+      "source_package": "com.reddit.frontpage",
+      "icon": "https://play-lh.googleusercontent.com/8FVS0kvM60JwqZWRNzBIlwrZZxJa8vpli8IWaaTo8QXRe1PHmCNJ8UpWoXkGPV3jKEaTY2OVAeYoisOnGJXY=s128-rw",
+      "patch_sources": [
+        "MorpheApp/morphe-patches"
+      ],
+      "version": "2026.51.0",
+      "tag": "26.12.23-morphe-dev",
+      "published": "2026-12-23T21:03:30Z",
+      "prerelease": true,
+      "release_url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/tag/26.12.23-morphe-dev",
+      "patches": [
+        {
+          "file": "MorpheApp/patches-2.8.0-dev.3.mpp",
+          "version": "2.8.0-dev.3"
+        }
+      ],
+      "cli": {
+        "file": "MorpheApp/morphe-desktop-2.8.0-all.jar",
+        "version": "2.8.0"
+      },
+      "files": [
+        {
+          "arch": "all",
+          "size": 95401932,
+          "sha256": "039933845ca1b81822aa4d7a829b1f88288a9cf0d52b404db2826680a2e38646",
+          "downloads": 0,
+          "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.12.23-morphe-dev/reddit-experimental-morphe-dev-v2026.51.0-all.apk",
+          "name": "reddit-experimental-morphe-dev-v2026.51.0-all.apk"
+        }
+      ],
+      "rebuilds": 3,
+      "update_version": "2026.51.0.2.8.0.3"
+    },
+    "youtube-experimental": {
+      "id": "youtube-experimental",
+      "name": "YouTube Experimental",
+      "package": "app.morphe.android.youtube.dev",
+      "brand": "morphe-dev",
+      "signer": "7687718c8b2e96088ba64cfa833db63c9bb76ecf5c7dda62e65e05e37fb77603",
+      "source_package": "com.google.android.youtube",
+      "icon": "https://play-lh.googleusercontent.com/QNmuZQc9I6Zbe3mWnSr0hycnENqGFCI5p3yE29Hkxtf22T0IWS6zTrpxULLyyjWpB7ONAXDsDQXnXcVWokl3eg=s128-rw",
+      "patch_sources": [
+        "MorpheApp/morphe-patches"
+      ],
+      "version": "21.50.524",
+      "tag": "26.12.23-morphe-dev",
+      "published": "2026-12-23T21:03:30Z",
+      "prerelease": true,
+      "release_url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/tag/26.12.23-morphe-dev",
+      "patches": [
+        {
+          "file": "MorpheApp/patches-2.8.0-dev.3.mpp",
+          "version": "2.8.0-dev.3"
+        }
+      ],
+      "cli": {
+        "file": "MorpheApp/morphe-desktop-2.8.0-all.jar",
+        "version": "2.8.0"
+      },
+      "files": [
+        {
+          "arch": "all",
+          "size": 153118551,
+          "sha256": "af441ad5d4d62637efef963a00f0af9b48920de6e93f9b1fab6b7bba986731e4",
+          "downloads": 0,
+          "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.12.23-morphe-dev/youtube-experimental-morphe-dev-v21.50.524-all.apk",
+          "name": "youtube-experimental-morphe-dev-v21.50.524-all.apk"
+        }
+      ],
+      "rebuilds": 4,
+      "update_version": "21.50.524.2.8.0.3"
+    },
     "reddit": {
       "id": "reddit",
       "name": "Reddit",
@@ -33,7 +111,7 @@
           "arch": "all",
           "size": 99248655,
           "sha256": "daf6c2793fe901df4110c6957585c8d39c60a9a07c949decfc727a82461f6464",
-          "downloads": 69,
+          "downloads": 76,
           "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.12.22-morphe/reddit-morphe-v2026.40.0-all.apk",
           "name": "reddit-morphe-v2026.40.0-all.apk"
         }
@@ -72,91 +150,13 @@
           "arch": "all",
           "size": 146420987,
           "sha256": "ea353ab0f0aab4a5a1ec9b5dd63b1b35872eb1462806a053de9d6b26ec14fc9c",
-          "downloads": 74,
+          "downloads": 82,
           "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.12.22-morphe/youtube-morphe-v21.35.448-all.apk",
           "name": "youtube-morphe-v21.35.448-all.apk"
         }
       ],
       "rebuilds": 3,
       "update_version": "21.35.448.2.7.0"
-    },
-    "reddit-experimental": {
-      "id": "reddit-experimental",
-      "name": "Reddit Experimental",
-      "package": "com.reddit.frontpage.morphe",
-      "brand": "morphe-dev",
-      "signer": "7687718c8b2e96088ba64cfa833db63c9bb76ecf5c7dda62e65e05e37fb77603",
-      "source_package": "com.reddit.frontpage",
-      "icon": "https://play-lh.googleusercontent.com/8FVS0kvM60JwqZWRNzBIlwrZZxJa8vpli8IWaaTo8QXRe1PHmCNJ8UpWoXkGPV3jKEaTY2OVAeYoisOnGJXY=s128-rw",
-      "patch_sources": [
-        "MorpheApp/morphe-patches"
-      ],
-      "version": "2026.51.0",
-      "tag": "26.12.22-morphe-dev",
-      "published": "2026-12-22T11:01:03Z",
-      "prerelease": true,
-      "release_url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/tag/26.12.22-morphe-dev",
-      "patches": [
-        {
-          "file": "MorpheApp/patches-2.8.0-dev.1.mpp",
-          "version": "2.8.0-dev.1"
-        }
-      ],
-      "cli": {
-        "file": "MorpheApp/morphe-desktop-2.8.0-all.jar",
-        "version": "2.8.0"
-      },
-      "files": [
-        {
-          "arch": "all",
-          "size": 95378364,
-          "sha256": "e8e111973d784242d1bb4c44434c00448dccd71c58d52cb92c21c4e958c6a1fd",
-          "downloads": 50,
-          "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.12.22-morphe-dev/reddit-experimental-morphe-dev-v2026.51.0-all.apk",
-          "name": "reddit-experimental-morphe-dev-v2026.51.0-all.apk"
-        }
-      ],
-      "rebuilds": 2,
-      "update_version": "2026.51.0.2.8.0.1"
-    },
-    "youtube-experimental": {
-      "id": "youtube-experimental",
-      "name": "YouTube Experimental",
-      "package": "app.morphe.android.youtube.dev",
-      "brand": "morphe-dev",
-      "signer": "7687718c8b2e96088ba64cfa833db63c9bb76ecf5c7dda62e65e05e37fb77603",
-      "source_package": "com.google.android.youtube",
-      "icon": "https://play-lh.googleusercontent.com/QNmuZQc9I6Zbe3mWnSr0hycnENqGFCI5p3yE29Hkxtf22T0IWS6zTrpxULLyyjWpB7ONAXDsDQXnXcVWokl3eg=s128-rw",
-      "patch_sources": [
-        "MorpheApp/morphe-patches"
-      ],
-      "version": "21.50.524",
-      "tag": "26.12.22-morphe-dev",
-      "published": "2026-12-22T11:01:03Z",
-      "prerelease": true,
-      "release_url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/tag/26.12.22-morphe-dev",
-      "patches": [
-        {
-          "file": "MorpheApp/patches-2.8.0-dev.1.mpp",
-          "version": "2.8.0-dev.1"
-        }
-      ],
-      "cli": {
-        "file": "MorpheApp/morphe-desktop-2.8.0-all.jar",
-        "version": "2.8.0"
-      },
-      "files": [
-        {
-          "arch": "all",
-          "size": 152946504,
-          "sha256": "71d4a855b9e9949470c14c1e09b769efcb5ec09a2e67c464b7e33f8ee50e7298",
-          "downloads": 50,
-          "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.12.22-morphe-dev/youtube-experimental-morphe-dev-v21.50.524-all.apk",
-          "name": "youtube-experimental-morphe-dev-v21.50.524-all.apk"
-        }
-      ],
-      "rebuilds": 3,
-      "update_version": "21.50.524.2.8.0.1"
     },
     "stremio-phone": {
       "id": "stremio-phone",
@@ -194,7 +194,7 @@
           "arch": "arm64-v8a",
           "size": 78672545,
           "sha256": "69b4cc3b780039b7b4399d8b175a3ad9c22aa3b4479a6084be68f0e0dd95d491",
-          "downloads": 87,
+          "downloads": 94,
           "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.12.21-subs/stremio-phone-clone-subs-v2.7.1-arm64-v8a.apk",
           "name": "stremio-phone-clone-subs-v2.7.1-arm64-v8a.apk"
         }
@@ -238,7 +238,7 @@
           "arch": "armeabi-v7a",
           "size": 74352180,
           "sha256": "b20dc3a8cee31c1072d312b6acabf43ebdaffd47e6a231e9e0b939caae83bcf7",
-          "downloads": 84,
+          "downloads": 91,
           "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.12.21-subs/stremio-tv-clone-subs-v1.14.1-armeabi-v7a.apk",
           "name": "stremio-tv-clone-subs-v1.14.1-armeabi-v7a.apk"
         }
@@ -277,7 +277,7 @@
           "arch": "armeabi-v7a",
           "size": 74278397,
           "sha256": "520300bd8a54978521eb61794564ce0f5ec8d5d5d7486ff3240cfa1d3573eaa9",
-          "downloads": 83,
+          "downloads": 90,
           "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.12.21-subs/stremio-tv-replacement-subs-v1.14.1-armeabi-v7a.apk",
           "name": "stremio-tv-replacement-subs-v1.14.1-armeabi-v7a.apk"
         }
@@ -326,7 +326,7 @@
           "arch": "armeabi-v7a",
           "size": 75028083,
           "sha256": "1397e5ae27b28341b9b2885bef940f7e8a18ce32ba85ebf53a049603744d2b11",
-          "downloads": 85,
+          "downloads": 92,
           "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.12.21-ambient/stremio-tv-ambient-ambient-v1.14.1-armeabi-v7a.apk",
           "name": "stremio-tv-ambient-ambient-v1.14.1-armeabi-v7a.apk"
         }
@@ -365,7 +365,7 @@
           "arch": "all",
           "size": 523671496,
           "sha256": "e233262e62d7202e4e1edd74e08475dfe5a810b43c2637cfb79e74e0eaf12d2f",
-          "downloads": 550,
+          "downloads": 557,
           "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.12.13-metra/tiktok-metra-v48.1.3-all.apk",
           "name": "tiktok-metra-v48.1.3-all.apk"
         }
