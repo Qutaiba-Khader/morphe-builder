@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T06:26:34Z",
+  "generated": "2026-12-23T11:08:37Z",
   "repo": "Qutaiba-Khader/morphe-builder",
   "id": "tiktok",
   "name": "TikTok",
@@ -27,7 +27,7 @@
           "arch": "all",
           "size": 523671496,
           "sha256": "e233262e62d7202e4e1edd74e08475dfe5a810b43c2637cfb79e74e0eaf12d2f",
-          "downloads": 525,
+          "downloads": 535,
           "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.12.13-metra/tiktok-metra-v48.1.3-all.apk",
           "name": "tiktok-metra-v48.1.3-all.apk"
         }
@@ -56,7 +56,7 @@
           "arch": "all",
           "size": 499793747,
           "sha256": "a7748220e4ee9198ff597fdc850d0ef5270ce8d13fb5353eb6fef19c6e78d448",
-          "downloads": 1327,
+          "downloads": 1331,
           "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.11.11-metra/tiktok-metra-v47.4.3-all.apk",
           "name": "tiktok-metra-v47.4.3-all.apk"
         }
@@ -84,7 +84,7 @@
           "arch": "all",
           "size": 603718114,
           "sha256": "d8c8eca96a01bc6b36ab81d22735e48ef8833c5dd1b8620ec1ef0f892e2e8a15",
-          "downloads": 591,
+          "downloads": 595,
           "url": "https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.11.03-metra/tiktok-metra-v46.2.3-all.apk",
           "name": "tiktok-metra-v46.2.3-all.apk"
         }
