@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-23T11:08:21Z",
+  "generated": "2026-12-24T11:09:13Z",
   "cli": "morphe-desktop-2.8.0-all.jar",
   "sources": {
     "github:MorpheApp/morphe-patches@dev": {
-      "patch_count": 330,
+      "patch_count": 334,
       "universal_patches": [
         "Change installer source",
         "Clone app",
@@ -657,6 +657,10 @@
               "default": true
             },
             {
+              "name": "Liquid glass",
+              "default": false
+            },
+            {
               "name": "Loop count",
               "default": true
             },
@@ -797,6 +801,10 @@
               "default": true
             },
             {
+              "name": "Restore old YouTube font",
+              "default": true
+            },
+            {
               "name": "Restore original titles",
               "default": true
             },
@@ -847,6 +855,10 @@
             {
               "name": "Shorts icon style",
               "default": true
+            },
+            {
+              "name": "Shorts seekbar position",
+              "default": false
             },
             {
               "name": "Skip silence",
@@ -1147,6 +1159,10 @@
               "default": true
             },
             {
+              "name": "Hide search bar logo",
+              "default": true
+            },
+            {
               "name": "Hide sidebar components",
               "default": true
             },
@@ -1342,7 +1358,7 @@
         }
       },
       "url": "https://github.com/MorpheApp/morphe-patches",
-      "version": "v2.8.0-dev.1",
+      "version": "v2.8.0-dev.3",
       "spec": "dev",
       "used_by": [
         {
@@ -3833,12 +3849,12 @@
       ]
     },
     "github:crimera/piko": {
-      "patch_count": 201,
+      "patch_count": 204,
       "universal_patches": [],
       "packages": {
         "com.instagram.android": {
           "versions": [
-            "456.0.0.53.78"
+            "458.0.0.58.163"
           ],
           "patches": [
             {
@@ -3859,6 +3875,10 @@
             },
             {
               "name": "Copy comment",
+              "default": true
+            },
+            {
+              "name": "Copy media comment",
               "default": true
             },
             {
@@ -3907,6 +3927,10 @@
             },
             {
               "name": "Disable explore",
+              "default": true
+            },
+            {
+              "name": "Disable feed auto-refresh",
               "default": true
             },
             {
@@ -3982,6 +4006,10 @@
               "default": true
             },
             {
+              "name": "Hide follow button",
+              "default": true
+            },
+            {
               "name": "Hide group creation button on sharesheet",
               "default": true
             },
@@ -4002,10 +4030,6 @@
               "default": true
             },
             {
-              "name": "Hide Reels follow button",
-              "default": true
-            },
-            {
               "name": "Hide reshare button",
               "default": true
             },
@@ -4019,10 +4043,6 @@
             },
             {
               "name": "Hide stories tray",
-              "default": true
-            },
-            {
-              "name": "Hide story follow button",
               "default": true
             },
             {
@@ -4050,15 +4070,11 @@
               "default": true
             },
             {
-              "name": "Mark as read after reply",
-              "default": true
-            },
-            {
               "name": "Mark chat as read manually",
               "default": true
             },
             {
-              "name": "More options on post",
+              "name": "More options",
               "default": true
             },
             {
@@ -4067,6 +4083,10 @@
             },
             {
               "name": "Open links externally",
+              "default": true
+            },
+            {
+              "name": "Open Reels on Following",
               "default": true
             },
             {
@@ -4133,10 +4153,10 @@
         },
         "com.twitter.android": {
           "versions": [
+            "12.53.0-prod.01",
+            "12.50.0-prod.01",
+            "12.49.0-prod.01",
             "12.48.1-prod.01",
-            "12.47.0-prod.01",
-            "12.46.1-prod.01",
-            "12.45.1-prod.01",
             "12.19.1-release.0"
           ],
           "patches": [
@@ -4505,6 +4525,10 @@
               "default": true
             },
             {
+              "name": "NewX: Hide profile Grok button",
+              "default": true
+            },
+            {
               "name": "NewX: Hide Spaces bar",
               "default": true
             },
@@ -4522,6 +4546,10 @@
             },
             {
               "name": "NewX: Inline download button",
+              "default": true
+            },
+            {
+              "name": "NewX: Native text selection menu",
               "default": true
             },
             {
@@ -4664,7 +4692,7 @@
         }
       },
       "url": "https://github.com/crimera/piko",
-      "version": "v3.12.0",
+      "version": "v3.13.0",
       "spec": "latest",
       "used_by": [
         {
