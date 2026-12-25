@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T18:55:58Z",
+  "generated": "2026-12-25T21:08:08Z",
   "repo": "Qutaiba-Khader/morphe-builder",
   "site": "https://qutaiba-khader.github.io/morphe-builder/",
   "releases": "https://github.com/Qutaiba-Khader/morphe-builder/releases",
@@ -24,7 +24,7 @@
       "brand": "Morphe",
       "signer": "7687718c8b2e96088ba64cfa833db63c9bb76ecf5c7dda62e65e05e37fb77603",
       "latest_version": "2026.40.0",
-      "updated": "2026-12-22T11:00:38Z",
+      "updated": "2026-12-25T21:06:26Z",
       "versions": 3,
       "api": "api/apps/reddit.json"
     },
@@ -101,7 +101,7 @@
       "brand": "Morphe",
       "signer": "7687718c8b2e96088ba64cfa833db63c9bb76ecf5c7dda62e65e05e37fb77603",
       "latest_version": "21.35.448",
-      "updated": "2026-12-22T11:00:38Z",
+      "updated": "2026-12-25T21:06:26Z",
       "versions": 5,
       "api": "api/apps/youtube.json"
     },
