@@ -1,13 +1,13 @@
 {
- "checked_at": "2026-12-25T11:14:48Z",
+ "checked_at": "2026-12-25T11:23:15Z",
  "offered": {
   "reddit-experimental": {
    "version": "2026.51.0",
-   "tag": "26.12.24-morphe-dev"
+   "tag": "26.12.25-morphe-dev"
   },
   "youtube-experimental": {
    "version": "21.50.524",
-   "tag": "26.12.24-morphe-dev"
+   "tag": "26.12.25-morphe-dev"
   },
   "reddit": {
    "version": "2026.40.0",
@@ -39,8 +39,5 @@
   }
  },
  "problems": [],
- "waiting": [
-  "reddit-experimental: MorpheApp/morphe-patches is at 2.8.0-dev.6, we offer 2.8.0-dev.5",
-  "youtube-experimental: MorpheApp/morphe-patches is at 2.8.0-dev.6, we offer 2.8.0-dev.5"
- ]
+ "waiting": []
 }
