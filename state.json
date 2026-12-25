@@ -1,5 +1,22 @@
 {
- "problems": {},
+ "problems": {
+  "patches-behind:reddit": {
+   "first_seen": "2026-12-25T13:49:32Z",
+   "text": "reddit: MorpheApp/morphe-patches is at 2.8.0, we offer 2.7.0"
+  },
+  "patches-behind:reddit-experimental": {
+   "first_seen": "2026-12-25T13:49:32Z",
+   "text": "reddit-experimental: MorpheApp/morphe-patches is at 2.8.0, we offer 2.8.0-dev.6"
+  },
+  "patches-behind:youtube": {
+   "first_seen": "2026-12-25T13:49:32Z",
+   "text": "youtube: MorpheApp/morphe-patches is at 2.8.0, we offer 2.7.0"
+  },
+  "patches-behind:youtube-experimental": {
+   "first_seen": "2026-12-25T13:49:32Z",
+   "text": "youtube-experimental: MorpheApp/morphe-patches is at 2.8.0, we offer 2.8.0-dev.6"
+  }
+ },
  "offers": {
   "reddit": {
    "text": "2026.40.0.2.7.0",
