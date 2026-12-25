@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-24T11:09:13Z",
+  "generated": "2026-12-25T11:18:25Z",
   "cli": "morphe-desktop-2.8.0-all.jar",
   "sources": {
     "github:MorpheApp/morphe-patches@dev": {
-      "patch_count": 334,
+      "patch_count": 332,
       "universal_patches": [
         "Change installer source",
         "Clone app",
@@ -147,10 +147,6 @@
               "default": true
             },
             {
-              "name": "GmsCore support",
-              "default": true
-            },
-            {
               "name": "Gradient effects",
               "default": true
             },
@@ -180,6 +176,10 @@
             },
             {
               "name": "Media notification controls",
+              "default": true
+            },
+            {
+              "name": "MicroG support",
               "default": true
             },
             {
@@ -228,10 +228,6 @@
             },
             {
               "name": "Playlist track tap action",
-              "default": true
-            },
-            {
-              "name": "PoToken provider",
               "default": true
             },
             {
@@ -585,10 +581,6 @@
               "default": true
             },
             {
-              "name": "GmsCore support",
-              "default": true
-            },
-            {
               "name": "Hide ads",
               "default": true
             },
@@ -658,7 +650,7 @@
             },
             {
               "name": "Liquid glass",
-              "default": false
+              "default": true
             },
             {
               "name": "Loop count",
@@ -674,6 +666,10 @@
             },
             {
               "name": "Media notification controls",
+              "default": true
+            },
+            {
+              "name": "MicroG support",
               "default": true
             },
             {
@@ -770,10 +766,6 @@
             },
             {
               "name": "Playlist search",
-              "default": true
-            },
-            {
-              "name": "PoToken provider",
               "default": true
             },
             {
@@ -1358,7 +1350,7 @@
         }
       },
       "url": "https://github.com/MorpheApp/morphe-patches",
-      "version": "v2.8.0-dev.3",
+      "version": "v2.8.0-dev.6",
       "spec": "dev",
       "used_by": [
         {
@@ -3256,7 +3248,7 @@
       ]
     },
     "github:arandomhooman/hoomans-morphe-patches": {
-      "patch_count": 64,
+      "patch_count": 65,
       "universal_patches": [],
       "packages": {
         "ak.alizandro.smartaudiobookplayer": {
@@ -3439,6 +3431,7 @@
         },
         "com.finch.finch": {
           "versions": [
+            "3.73.203",
             "3.73.179"
           ],
           "patches": [
@@ -3520,6 +3513,10 @@
             "3.9.5"
           ],
           "patches": [
+            {
+              "name": "Disable promo popups",
+              "default": true
+            },
             {
               "name": "Remove ads",
               "default": true
@@ -3835,7 +3832,7 @@
         }
       },
       "url": "https://github.com/arandomhooman/hoomans-morphe-patches",
-      "version": "v1.54.0",
+      "version": "v1.56.1",
       "spec": "latest",
       "used_by": [
         {
