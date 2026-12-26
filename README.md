@@ -37,8 +37,8 @@ Newer app versions with development patches. Each one installs **next to** its s
 
 | App | Download or auto-update |
 |---|---|
-| **Reddit Experimental**<br>`2026.51.0`<br><sub>2026-12-25</sub> | [![Download Reddit Experimental, 95 MB](https://img.shields.io/badge/Download-95%20MB-7c3aed?style=for-the-badge&logo=reddit&logoColor=white)](https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.12.25-morphe-dev/reddit-experimental-morphe-dev-v2026.51.0-all.apk) [![Add Reddit Experimental to Obtainium](https://img.shields.io/badge/Add%20to%20Obtainium-2563eb?style=for-the-badge&logo=obtainium&logoColor=white)][obt-reddit-experimental] |
-| **YouTube Experimental**<br>`21.50.524`<br><sub>2026-12-25</sub> | [![Download YouTube Experimental, 153 MB](https://img.shields.io/badge/Download-153%20MB-7c3aed?style=for-the-badge&logo=youtube&logoColor=white)](https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.12.25-morphe-dev/youtube-experimental-morphe-dev-v21.50.524-all.apk) [![Add YouTube Experimental to Obtainium](https://img.shields.io/badge/Add%20to%20Obtainium-2563eb?style=for-the-badge&logo=obtainium&logoColor=white)][obt-youtube-experimental] |
+| **Reddit Experimental**<br>`2026.51.0`<br><sub>2026-12-26</sub> | [![Download Reddit Experimental, 96 MB](https://img.shields.io/badge/Download-96%20MB-7c3aed?style=for-the-badge&logo=reddit&logoColor=white)](https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.12.26-morphe-dev/reddit-experimental-morphe-dev-v2026.51.0-all.apk) [![Add Reddit Experimental to Obtainium](https://img.shields.io/badge/Add%20to%20Obtainium-2563eb?style=for-the-badge&logo=obtainium&logoColor=white)][obt-reddit-experimental] |
+| **YouTube Experimental**<br>`21.50.524`<br><sub>2026-12-26</sub> | [![Download YouTube Experimental, 154 MB](https://img.shields.io/badge/Download-154%20MB-7c3aed?style=for-the-badge&logo=youtube&logoColor=white)](https://github.com/Qutaiba-Khader/morphe-builder/releases/download/26.12.26-morphe-dev/youtube-experimental-morphe-dev-v21.50.524-all.apk) [![Add YouTube Experimental to Obtainium](https://img.shields.io/badge/Add%20to%20Obtainium-2563eb?style=for-the-badge&logo=obtainium&logoColor=white)][obt-youtube-experimental] |
 
 [![Add every app to Obtainium](https://img.shields.io/badge/Add%20every%20app%20to%20Obtainium-2563eb?style=for-the-badge&logo=obtainium&logoColor=white)][obt:all] [![Older versions](https://img.shields.io/badge/Older%20versions-475569?style=for-the-badge&logo=github&logoColor=white)](https://qutaiba-khader.github.io/morphe-builder/)
 
@@ -48,18 +48,18 @@ Newer app versions with development patches. Each one installs **next to** its s
 | App | Channel | Package | Release | Patches | Obtainium endpoint |
 |---|---|---|---|---|---|
 | Reddit | stable | `com.reddit.frontpage` | [`26.12.25-morphe`](https://github.com/Qutaiba-Khader/morphe-builder/releases/tag/26.12.25-morphe) | `2.8.0` | [reddit.html](https://qutaiba-khader.github.io/morphe-builder/obtainium/reddit.html) |
-| Reddit Experimental | pre-release | `com.reddit.frontpage.morphe` | [`26.12.25-morphe-dev`](https://github.com/Qutaiba-Khader/morphe-builder/releases/tag/26.12.25-morphe-dev) | `2.8.0` | [reddit-experimental.html](https://qutaiba-khader.github.io/morphe-builder/obtainium/reddit-experimental.html) |
+| Reddit Experimental | pre-release | `com.reddit.frontpage.morphe` | [`26.12.26-morphe-dev`](https://github.com/Qutaiba-Khader/morphe-builder/releases/tag/26.12.26-morphe-dev) | `2.9.0-dev.1` | [reddit-experimental.html](https://qutaiba-khader.github.io/morphe-builder/obtainium/reddit-experimental.html) |
 | Stremio Phone Clone | stable | `com.stremio.one.subs.phone` | [`26.12.21-subs`](https://github.com/Qutaiba-Khader/morphe-builder/releases/tag/26.12.21-subs) | `0.7.11` + `2.6.0` | [stremio-phone.html](https://qutaiba-khader.github.io/morphe-builder/obtainium/stremio-phone.html) |
 | Stremio TV Ambient | stable | `com.stremio.one.ambient` | [`26.12.21-ambient`](https://github.com/Qutaiba-Khader/morphe-builder/releases/tag/26.12.21-ambient) | `0.3.9` + `0.7.11` + `2.6.0` | [stremio-tv-ambient.html](https://qutaiba-khader.github.io/morphe-builder/obtainium/stremio-tv-ambient.html) |
 | Stremio TV Clone | stable | `com.stremio.one.subs` | [`26.12.21-subs`](https://github.com/Qutaiba-Khader/morphe-builder/releases/tag/26.12.21-subs) | `0.7.11` + `2.6.0` | [stremio-tv.html](https://qutaiba-khader.github.io/morphe-builder/obtainium/stremio-tv.html) |
 | Stremio TV Replacement | stable | `com.stremio.one` | [`26.12.21-subs`](https://github.com/Qutaiba-Khader/morphe-builder/releases/tag/26.12.21-subs) | `0.7.11` | [stremio-tv-replace.html](https://qutaiba-khader.github.io/morphe-builder/obtainium/stremio-tv-replace.html) |
 | TikTok | stable | `com.zhiliaoapp.musically` | [`26.12.13-metra`](https://github.com/Qutaiba-Khader/morphe-builder/releases/tag/26.12.13-metra) | `0.11.0` | [tiktok.html](https://qutaiba-khader.github.io/morphe-builder/obtainium/tiktok.html) |
 | YouTube | stable | `app.morphe.android.youtube` | [`26.12.25-morphe`](https://github.com/Qutaiba-Khader/morphe-builder/releases/tag/26.12.25-morphe) | `2.8.0` | [youtube.html](https://qutaiba-khader.github.io/morphe-builder/obtainium/youtube.html) |
-| YouTube Experimental | pre-release | `app.morphe.android.youtube.dev` | [`26.12.25-morphe-dev`](https://github.com/Qutaiba-Khader/morphe-builder/releases/tag/26.12.25-morphe-dev) | `2.8.0` | [youtube-experimental.html](https://qutaiba-khader.github.io/morphe-builder/obtainium/youtube-experimental.html) |
+| YouTube Experimental | pre-release | `app.morphe.android.youtube.dev` | [`26.12.26-morphe-dev`](https://github.com/Qutaiba-Khader/morphe-builder/releases/tag/26.12.26-morphe-dev) | `2.9.0-dev.1` | [youtube-experimental.html](https://qutaiba-khader.github.io/morphe-builder/obtainium/youtube-experimental.html) |
 
 Every earlier build: the **All versions** button on the [website](https://qutaiba-khader.github.io/morphe-builder/), or `api/apps/<app>.json`.
 
-Our patch sources: 11 sources able to patch 308 apps, in the website's **Our sources** tab or [`data/catalog.json`](data/catalog.json).
+Our patch sources: 11 sources able to patch 306 apps, in the website's **Our sources** tab or [`data/catalog.json`](data/catalog.json).
 
 Patchable apps: 2637 apps from 1090 Morphe community patch sources, in the website's **[Patchable apps](https://qutaiba-khader.github.io/morphe-builder/#community)** tab, each with the lines to add it here.
 
