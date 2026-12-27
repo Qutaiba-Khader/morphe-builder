@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-26T10:47:51Z",
+  "generated": "2026-12-27T10:56:09Z",
   "cli": "morphe-desktop-2.8.0-all.jar",
   "sources": {
     "github:MorpheApp/morphe-patches@dev": {
-      "patch_count": 338,
+      "patch_count": 340,
       "universal_patches": [
         "Change installer source",
         "Clone app",
@@ -669,6 +669,10 @@
               "default": true
             },
             {
+              "name": "Live stream calendar",
+              "default": true
+            },
+            {
               "name": "Loop count",
               "default": true
             },
@@ -914,6 +918,10 @@
             },
             {
               "name": "Translate posts",
+              "default": true
+            },
+            {
+              "name": "Uncensor thumbnails",
               "default": true
             },
             {
@@ -1374,7 +1382,7 @@
         }
       },
       "url": "https://github.com/MorpheApp/morphe-patches",
-      "version": "v2.9.0-dev.1",
+      "version": "v2.9.0-dev.2",
       "spec": "dev",
       "used_by": [
         {
@@ -3850,7 +3858,7 @@
         }
       },
       "url": "https://github.com/arandomhooman/hoomans-morphe-patches",
-      "version": "v1.56.1",
+      "version": "v1.56.2",
       "spec": "latest",
       "used_by": [
         {

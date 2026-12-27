@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T06:21:50Z",
+  "generated": "2026-12-27T11:00:09Z",
   "repo": "Qutaiba-Khader/morphe-builder",
   "site": "https://qutaiba-khader.github.io/morphe-builder/",
   "releases": "https://github.com/Qutaiba-Khader/morphe-builder/releases",
@@ -34,9 +34,9 @@
       "package": "com.reddit.frontpage.morphe",
       "brand": "morphe-dev",
       "signer": "7687718c8b2e96088ba64cfa833db63c9bb76ecf5c7dda62e65e05e37fb77603",
-      "latest_version": "2026.51.0",
-      "updated": "2026-12-26T10:50:08Z",
-      "versions": 12,
+      "latest_version": "2026.52.0",
+      "updated": "2026-12-27T10:58:54Z",
+      "versions": 13,
       "api": "api/apps/reddit-experimental.json"
     },
     {
@@ -112,7 +112,7 @@
       "brand": "morphe-dev",
       "signer": "7687718c8b2e96088ba64cfa833db63c9bb76ecf5c7dda62e65e05e37fb77603",
       "latest_version": "21.50.524",
-      "updated": "2026-12-26T10:50:08Z",
+      "updated": "2026-12-27T10:58:54Z",
       "versions": 17,
       "api": "api/apps/youtube-experimental.json"
     }
