@@ -7,7 +7,7 @@
    "package": "com.reddit.frontpage"
   },
   "reddit-experimental": {
-   "text": "2026.52.0.2.9.0.2",
+   "text": "2026.52.0.2.9.0.3",
    "version": "2026.52.0",
    "package": "com.reddit.frontpage.morphe"
   },
@@ -37,8 +37,8 @@
    "package": "app.morphe.android.youtube"
   },
   "youtube-experimental": {
-   "text": "21.50.524.2.9.0.2",
-   "version": "21.50.524",
+   "text": "21.51.370.2.9.0.3",
+   "version": "21.51.370",
    "package": "app.morphe.android.youtube.dev"
   },
   "stremio-tv-ambient": {
