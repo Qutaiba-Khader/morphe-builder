@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-28T12:53:07Z",
+ "checked_at": "2026-12-28T22:29:59Z",
  "offered": {
   "reddit-experimental": {
    "version": "2026.52.0",
@@ -39,5 +39,10 @@
   }
  },
  "problems": [],
- "waiting": []
+ "waiting": [
+  "stremio-phone: Qutaiba-Khader/stremio-subs-patches is at 0.7.12, we offer 0.7.11",
+  "stremio-tv-ambient: Qutaiba-Khader/stremio-ambient-patches is at 0.3.10, we offer 0.3.9",
+  "stremio-tv-replace: Qutaiba-Khader/stremio-subs-patches is at 0.7.12, we offer 0.7.11",
+  "stremio-tv: Qutaiba-Khader/stremio-subs-patches is at 0.7.12, we offer 0.7.11"
+ ]
 }
