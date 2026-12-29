@@ -1,22 +1,5 @@
 {
- "problems": {
-  "patches-behind:stremio-phone": {
-   "first_seen": "2026-12-28T22:29:59Z",
-   "text": "stremio-phone: Qutaiba-Khader/stremio-subs-patches is at 0.7.12, we offer 0.7.11"
-  },
-  "patches-behind:stremio-tv": {
-   "first_seen": "2026-12-28T22:29:59Z",
-   "text": "stremio-tv: Qutaiba-Khader/stremio-subs-patches is at 0.7.12, we offer 0.7.11"
-  },
-  "patches-behind:stremio-tv-ambient": {
-   "first_seen": "2026-12-28T22:29:59Z",
-   "text": "stremio-tv-ambient: Qutaiba-Khader/stremio-ambient-patches is at 0.3.10, we offer 0.3.9"
-  },
-  "patches-behind:stremio-tv-replace": {
-   "first_seen": "2026-12-28T22:29:59Z",
-   "text": "stremio-tv-replace: Qutaiba-Khader/stremio-subs-patches is at 0.7.12, we offer 0.7.11"
-  }
- },
+ "problems": {},
  "offers": {
   "reddit": {
    "text": "2026.40.0.2.8.0",
@@ -29,17 +12,17 @@
    "package": "com.reddit.frontpage.morphe"
   },
   "stremio-phone": {
-   "text": "2.7.1.0.7.11",
+   "text": "2.7.1.0.7.12",
    "version": "2.7.1",
    "package": "com.stremio.one.subs.phone"
   },
   "stremio-tv": {
-   "text": "1.14.1.0.7.11",
+   "text": "1.14.1.0.7.12",
    "version": "1.14.1",
    "package": "com.stremio.one.subs"
   },
   "stremio-tv-replace": {
-   "text": "1.14.1.0.7.11",
+   "text": "1.14.1.0.7.12",
    "version": "1.14.1",
    "package": "com.stremio.one"
   },
@@ -59,7 +42,7 @@
    "package": "app.morphe.android.youtube.dev"
   },
   "stremio-tv-ambient": {
-   "text": "1.14.1.0.3.9",
+   "text": "1.14.1.0.3.10",
    "version": "1.14.1",
    "package": "com.stremio.one.ambient"
   }
