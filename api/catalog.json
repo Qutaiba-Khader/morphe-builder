@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-29T11:58:45Z",
+  "generated": "2026-12-30T11:31:30Z",
   "cli": "morphe-desktop-2.9.0-all.jar",
   "sources": {
     "github:MorpheApp/morphe-patches@dev": {
-      "patch_count": 346,
+      "patch_count": 351,
       "universal_patches": [
         "Change installer source",
         "Clone app",
@@ -168,7 +168,15 @@
               "default": true
             },
             {
+              "name": "Ignore audio focus",
+              "default": true
+            },
+            {
               "name": "Jam queue sharing",
+              "default": true
+            },
+            {
+              "name": "Liquid glass",
               "default": true
             },
             {
@@ -595,6 +603,10 @@
               "default": true
             },
             {
+              "name": "Glass refresh indicator",
+              "default": true
+            },
+            {
               "name": "Glass thumbnail badges",
               "default": true
             },
@@ -667,6 +679,10 @@
               "default": true
             },
             {
+              "name": "Ignore audio focus",
+              "default": true
+            },
+            {
               "name": "Keyboard shortcuts",
               "default": true
             },
@@ -720,6 +736,10 @@
             },
             {
               "name": "On-the-go player",
+              "default": true
+            },
+            {
+              "name": "Open channel from feed menu",
               "default": true
             },
             {
@@ -1408,7 +1428,7 @@
         }
       },
       "url": "https://github.com/MorpheApp/morphe-patches",
-      "version": "v2.9.0-dev.6",
+      "version": "v2.9.0-dev.7",
       "spec": "dev",
       "used_by": [
         {
