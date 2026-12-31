@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T11:31:30Z",
+  "generated": "2026-12-31T11:54:22Z",
   "cli": "morphe-desktop-2.9.0-all.jar",
   "sources": {
     "github:MorpheApp/morphe-patches@dev": {
@@ -1428,7 +1428,7 @@
         }
       },
       "url": "https://github.com/MorpheApp/morphe-patches",
-      "version": "v2.9.0-dev.7",
+      "version": "v2.9.0-dev.8",
       "spec": "dev",
       "used_by": [
         {
