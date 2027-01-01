@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T11:54:22Z",
+  "generated": "2027-01-01T12:08:07Z",
   "cli": "morphe-desktop-2.9.0-all.jar",
   "sources": {
     "github:MorpheApp/morphe-patches@dev": {
@@ -2895,7 +2895,7 @@
       ]
     },
     "github:RookieEnough/De-Vanced": {
-      "patch_count": 68,
+      "patch_count": 67,
       "universal_patches": [
         "Clone app"
       ],
@@ -3089,10 +3089,6 @@
             {
               "name": "Enable DCIM folders backup control",
               "default": false
-            },
-            {
-              "name": "Fix selected account persistence",
-              "default": true
             },
             {
               "name": "MicroG support",
@@ -3306,7 +3302,7 @@
         }
       },
       "url": "https://github.com/RookieEnough/De-Vanced",
-      "version": "v2.0.0",
+      "version": "v2.0.1",
       "spec": "latest",
       "used_by": [
         {
