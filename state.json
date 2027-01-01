@@ -1,14 +1,5 @@
 {
- "problems": {
-  "patches-behind:reddit-experimental": {
-   "first_seen": "2027-01-01T19:53:37Z",
-   "text": "reddit-experimental: MorpheApp/morphe-patches is at 2.9.0-dev.9, we offer 2.9.0-dev.8"
-  },
-  "patches-behind:youtube-experimental": {
-   "first_seen": "2027-01-01T19:53:37Z",
-   "text": "youtube-experimental: MorpheApp/morphe-patches is at 2.9.0-dev.9, we offer 2.9.0-dev.8"
-  }
- },
+ "problems": {},
  "offers": {
   "reddit": {
    "text": "2026.40.0.2.8.0",
@@ -16,7 +7,7 @@
    "package": "com.reddit.frontpage"
   },
   "reddit-experimental": {
-   "text": "2026.52.0.2.9.0.8",
+   "text": "2026.52.0.2.9.0.9",
    "version": "2026.52.0",
    "package": "com.reddit.frontpage.morphe"
   },
@@ -46,7 +37,7 @@
    "package": "app.morphe.android.youtube"
   },
   "youtube-experimental": {
-   "text": "21.51.370.2.9.0.8",
+   "text": "21.51.370.2.9.0.9",
    "version": "21.51.370",
    "package": "app.morphe.android.youtube.dev"
   },
