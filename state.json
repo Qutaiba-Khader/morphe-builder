@@ -1,5 +1,14 @@
 {
- "problems": {},
+ "problems": {
+  "patches-behind:reddit-experimental": {
+   "first_seen": "2027-01-01T19:53:37Z",
+   "text": "reddit-experimental: MorpheApp/morphe-patches is at 2.9.0-dev.9, we offer 2.9.0-dev.8"
+  },
+  "patches-behind:youtube-experimental": {
+   "first_seen": "2027-01-01T19:53:37Z",
+   "text": "youtube-experimental: MorpheApp/morphe-patches is at 2.9.0-dev.9, we offer 2.9.0-dev.8"
+  }
+ },
  "offers": {
   "reddit": {
    "text": "2026.40.0.2.8.0",
