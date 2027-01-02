@@ -1,12 +1,8 @@
 {
  "problems": {
-  "patches-behind:reddit-experimental": {
-   "first_seen": "2027-01-02T10:57:32Z",
-   "text": "reddit-experimental: MorpheApp/morphe-patches is at 2.9.0-dev.10, we offer 2.9.0-dev.9"
-  },
-  "patches-behind:youtube-experimental": {
-   "first_seen": "2027-01-02T10:57:32Z",
-   "text": "youtube-experimental: MorpheApp/morphe-patches is at 2.9.0-dev.10, we offer 2.9.0-dev.9"
+  "check-error:apk-codes": {
+   "first_seen": "2027-01-02T11:08:23Z",
+   "text": "1 published APKs could not be read, so the versionCode bar may be low: ['tiktok-metra-v47.4.3-all.apk']"
   }
  },
  "offers": {
@@ -16,7 +12,7 @@
    "package": "com.reddit.frontpage"
   },
   "reddit-experimental": {
-   "text": "2026.52.0.2.9.0.9",
+   "text": "2026.52.0.2.9.0.10",
    "version": "2026.52.0",
    "package": "com.reddit.frontpage.morphe"
   },
@@ -46,7 +42,7 @@
    "package": "app.morphe.android.youtube"
   },
   "youtube-experimental": {
-   "text": "21.51.370.2.9.0.9",
+   "text": "21.51.370.2.9.0.10",
    "version": "21.51.370",
    "package": "app.morphe.android.youtube.dev"
   },

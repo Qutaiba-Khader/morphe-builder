@@ -1,13 +1,13 @@
 {
- "checked_at": "2027-01-02T10:57:32Z",
+ "checked_at": "2027-01-02T11:08:23Z",
  "offered": {
   "reddit-experimental": {
    "version": "2026.52.0",
-   "tag": "27.01.01-morphe-dev"
+   "tag": "27.01.02-morphe-dev"
   },
   "youtube-experimental": {
    "version": "21.51.370",
-   "tag": "27.01.01-morphe-dev"
+   "tag": "27.01.02-morphe-dev"
   },
   "stremio-phone": {
    "version": "2.7.1",
@@ -40,7 +40,6 @@
  },
  "problems": [],
  "waiting": [
-  "reddit-experimental: MorpheApp/morphe-patches is at 2.9.0-dev.10, we offer 2.9.0-dev.9",
-  "youtube-experimental: MorpheApp/morphe-patches is at 2.9.0-dev.10, we offer 2.9.0-dev.9"
+  "1 published APKs could not be read, so the versionCode bar may be low: ['tiktok-metra-v47.4.3-all.apk']"
  ]
 }
