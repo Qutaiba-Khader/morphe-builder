@@ -1,9 +1,9 @@
 {
-  "generated": "2027-01-01T12:08:07Z",
-  "cli": "morphe-desktop-2.9.0-all.jar",
+  "generated": "2027-01-02T11:04:06Z",
+  "cli": "morphe-desktop-2.10.0-all.jar",
   "sources": {
     "github:MorpheApp/morphe-patches@dev": {
-      "patch_count": 351,
+      "patch_count": 356,
       "universal_patches": [
         "Change installer source",
         "Clone app",
@@ -456,6 +456,10 @@
             },
             {
               "name": "Custom player overlay opacity",
+              "default": true
+            },
+            {
+              "name": "Customize feed video menu order",
               "default": true
             },
             {
@@ -1061,6 +1065,14 @@
               "default": true
             },
             {
+              "name": "Customize search bar",
+              "default": true
+            },
+            {
+              "name": "Customize shapes and text",
+              "default": true
+            },
+            {
               "name": "Default video quality",
               "default": true
             },
@@ -1177,6 +1189,10 @@
               "default": true
             },
             {
+              "name": "Hide feed sections",
+              "default": true
+            },
+            {
               "name": "Hide home tabs",
               "default": true
             },
@@ -1194,10 +1210,6 @@
             },
             {
               "name": "Hide navigation buttons",
-              "default": true
-            },
-            {
-              "name": "Hide People also search for section",
               "default": true
             },
             {
@@ -1221,6 +1233,10 @@
               "default": true
             },
             {
+              "name": "Hide search sections",
+              "default": true
+            },
+            {
               "name": "Hide sidebar components",
               "default": true
             },
@@ -1230,10 +1246,6 @@
             },
             {
               "name": "Hide Trending shelves",
-              "default": true
-            },
-            {
-              "name": "Hide Videos for you shelf",
               "default": true
             },
             {
@@ -1298,6 +1310,10 @@
             },
             {
               "name": "Permanently disable NSFW content",
+              "default": true
+            },
+            {
+              "name": "Post button style",
               "default": true
             },
             {
@@ -1405,6 +1421,10 @@
               "default": true
             },
             {
+              "name": "Tab style",
+              "default": true
+            },
+            {
               "name": "Tablet grid feed",
               "default": true
             },
@@ -1428,7 +1448,7 @@
         }
       },
       "url": "https://github.com/MorpheApp/morphe-patches",
-      "version": "v2.9.0-dev.8",
+      "version": "v2.9.0-dev.10",
       "spec": "dev",
       "used_by": [
         {
